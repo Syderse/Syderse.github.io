@@ -781,6 +781,14 @@ caption {
   text-decoration: underline;
 }
 
+/* Virgule entre deux appels collés (single.html) : même corps et même
+   hauteur que les appels, hors du lien, couleur du texte. */
+.sidenote-sep {
+  font-size: 0.7em;
+  line-height: 0;
+  vertical-align: super;
+}
+
 /* Variante commentaire : appel en rouge profond pour distinguer la voix. */
 .sidenote-call--comment {
   color: var(--link);

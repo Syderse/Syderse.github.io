@@ -76,9 +76,12 @@
   <a class="toc-btn" href="#sommaire">plan ↑</a>
 {{ end }}
 
-{{/* --- CONTENU — ne pas toucher à .Content ------------------------------- */}}
+{{/* --- CONTENU — ne pas toucher à .Content ------------------------------- 
+     Seule exception, hors texte : deux sidenotes collées (la fin de l'une
+     ouvre aussitôt la suivante, sans aucun texte entre) reçoivent une virgule
+     en exposant entre leurs appels, « ⁴,⁵ », pour ne pas se lire 45. */}}
 <article class="measure article-prose{{ if .Params.memoire }} memoire{{ end }}">
-  {{ .Content }}
+  {{ replace .Content `</span><span class="sidenote-ref">` `</span><span class="sidenote-sep" aria-hidden="true">,</span><span class="sidenote-ref">` | safeHTML }}
 </article>
 
 {{/* --- PIÈCE JOINTE PDF — objet à trame, n'apparaît que si la page en porte un */}}
