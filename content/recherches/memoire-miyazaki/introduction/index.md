@@ -135,7 +135,7 @@ Le mémoire se déroule en trois temps. On commence par porter notre attention s
 
 [^30]: <span class="smallcaps">Zhang</span> Cynthia, « “To See With Eyes Unclouded”: Nonhuman Selves and Semiosis in “Princess Mononoke” », *Ecozon@: European Journal of Literature, Culture and Environment*, vol. 15, n<sup>o</sup> 1, 2024, p. 55‑72.
 
-[^31]: <span class="smallcaps">Ogihara-Schuck</span>, *Miyazaki’s Animism Abroad*, *op. cit.*, p. 13. On essaiera le plus souvent possible de partir des photogrammes tirés de notre corpus plutôt que des écrits et entretiens de l’auteur.
+[^31]: <span class="smallcaps">Ogihara-Schuck</span> Eriko, *Miyazaki’s Animism Abroad: The Reception of Japanese Religious Themes by American and German Audiences*, McFarland, 2014, p. 13. On essaiera le plus souvent possible de partir des photogrammes tirés de notre corpus plutôt que des écrits et entretiens de l’auteur.
 
 [^32]: <span class="smallcaps">Wright</span>, « Forest Spirits, Giant Insects and World Trees », *art. cit.*
 
@@ -143,7 +143,7 @@ Le mémoire se déroule en trois temps. On commence par porter notre attention s
 
 [^34]: <span class="smallcaps">Zagalia</span> Blaise, « Le bestiaire fantastique dans la trilogie japonaise », *Eclipses*, vol. L’Enfance de l’Art, n<sup>o</sup> 45, 2009, p. 30.
 
-[^35]: <span class="smallcaps">Miyazaki</span> Hayao, *Orikaeshiten*, *op. cit.* ; trad. angl. *Turning Point*, p. 99. *Précision terminologique :* Miyazaki utilise le terme spécifique « ダイダラボッチ » (*Daidarabocchi*) pour désigner le géant légendaire, mais insiste sur sa volonté de ne pas illustrer un « 神話 » (*shinwa*, mythe officiel). Il revendique une réécriture (« *katachi wo kaeru* », changer la forme) pour créer une nouvelle cosmogonie autonome.
+[^35]: <span class="smallcaps">Miyazaki</span> Hayao, *Orikaeshiten: 1997-2008*, Tokyo : Iwanami Shoten, 2008 ; trad. angl. *Turning Point: 1997-2008*, San Francisco : VIZ Media, 2014, p. 99. *Précision terminologique :* Miyazaki utilise le terme spécifique « ダイダラボッチ » (*Daidarabocchi*) pour désigner le géant légendaire, mais insiste sur sa volonté de ne pas illustrer un « 神話 » (*shinwa*, mythe officiel). Il revendique une réécriture (« *katachi wo kaeru* », changer la forme) pour créer une nouvelle cosmogonie autonome.
 
 [^36]: On reprend ici la formule et l'idée générale de l'exposition de 1993 : « Copier créer : de Turner à Picasso, 300 oeuvres inspirées par les maîtres du Louvre », montée sous la direction de Jean-Pierre <span class="smallcaps">Cuzin</span>.
 
