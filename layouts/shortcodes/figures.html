@@ -1,0 +1,19 @@
+{{- /* SHORTCODE : FIGURES
+- Pose côte à côte (grille de deux colonnes, empilées sur écran étroit) les
+  images markdown qu'il entoure, chacune rendue en figure par le render hook
+  d'image avec sa propre légende :
+
+  {{< figures >}}
+  ![légende](fig-002.jpg)
+
+  ![légende](fig-003.jpg)
+  {{< /figures >}}
+
+- Diptyques et planches de quatre (2 × 2) du mémoire Miyazaki.
+- Signale au hook la demi-largeur d'affichage (sizes) par .Page.Store.
+*/ -}}
+{{- .Page.Store.Set "fig-sizes" "(min-width: 45em) 21em, 100vw" -}}
+<div class="figures">
+{{ .Inner | .Page.RenderString (dict "display" "block") }}
+</div>
+{{- .Page.Store.Delete "fig-sizes" -}}

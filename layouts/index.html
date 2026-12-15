@@ -38,7 +38,7 @@
         {{ range $i, $m := site.Menus.main }}
           {{ $page := site.GetPage $m.URL }}
           {{ $count := 0 }}
-          {{ with $page }}{{ $count = len (where site.RegularPages "Section" .Section) }}{{ end }}
+          {{ with $page }}{{ $count = len (partial "functions/pieces.html" (where site.RegularPages "Section" .Section)) }}{{ end }}
           <li class="card section-card sec-{{ trim $m.URL "/" | urlize }}">
             <a href="{{ $m.URL }}" class="section-link">
               <span class="section-no" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>
@@ -54,7 +54,7 @@
     {{/* --- Nouvelles entrées : la carte la plus large (textes, vidéos, sons) --- */}}
     <section class="card home-latest" aria-labelledby="latest-h">
       <h2 class="card-h" id="latest-h">Nouvelles entrées</h2>
-      {{ $posts := where site.RegularPages "Section" "in" $contentSections }}
+      {{ $posts := partial "functions/pieces.html" (where site.RegularPages "Section" "in" $contentSections) }}
       {{ $posts = where $posts "Draft" false }}
       {{/* Tri par mise en ligne : publishDate si renseigné (projet ancien publié après coup), sinon date. */}}
       {{ $posts = sort $posts "PublishDate" "desc" | first 12 }}

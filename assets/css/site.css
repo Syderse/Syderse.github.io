@@ -273,10 +273,10 @@ dd {
   margin-inline-start: 1.5em;
 }
 
-/* --- Liens : toujours soulignés, jamais délavés -------------------------- */
+/* --- Liens : couleur du texte, toujours soulignés ; violet une fois visités. */
 
 a {
-  color: var(--link);
+  color: var(--fg);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
@@ -327,11 +327,12 @@ a.broken-link::after {
   font-size: 0.75em;
 }
 
-/* --- Citations : filet à gauche, couleur du texte ------------------------ */
+/* --- Citations détachées : retrait égal des deux côtés, corps un cran plus
+   petit, sans filet (convention de l'édition savante). */
 
 blockquote {
-  border-left: 3px solid var(--rule);
-  padding-left: 1em;
+  margin-inline: min(2.5em, 6vw);
+  font-size: 0.95em;
   font-style: italic;
 }
 
@@ -740,11 +741,12 @@ caption {
 
 /* --- Sidenotes Tufte, CSS pur (P09) -----------------------------------------
    Appel numéroté en exposant ; note repliée par défaut, ouverte au clic via une
-   case à cocher cachée (technique :checked, zéro JS). Sur écran étroit la note
-   s'insère en bloc dans le fil de lecture ; sur grand écran (≥ 76rem) elle
-   flotte dans la marge, à droite ou à gauche en alternance. Deux variantes :
-   « note » (sobre) et « comment » (voix de commentaire, libellé petites caps).
-   Différenciation par filet, italique et casse — jamais par un gris. */
+   case à cocher cachée (technique :checked, zéro JS). Sur grand écran (≥ 76rem)
+   elle flotte dans la marge, à droite ou à gauche en alternance ; sur écran
+   étroit elle se glisse sous la ligne de l'appel. Deux variantes : « note »
+   (sobre) et « comment » (voix de commentaire, libellé petites caps), cochée
+   d'office pour être ouverte dans la marge. Différenciation par filet,
+   italique et casse — jamais par un gris. */
 
 /* Le conteneur reste en ligne et n'altère pas le flux du texte. */
 .sidenote-ref {
@@ -761,15 +763,17 @@ caption {
   pointer-events: none;
 }
 
-/* L'appel : exposant cliquable, contraste franc (jamais gris). */
+/* L'appel : exposant cliquable, contraste franc (jamais gris). Même formule
+   que les appels de note (sup[id^="fnref"], plus bas) : chiffre du texte à
+   0,7 em, espace fine avant, plus fine après, souligné au survol seulement. */
 .sidenote-call {
   cursor: pointer;
-  font-family: var(--mono);
   font-size: 0.7em;
+  font-variant-numeric: lining-nums;
   line-height: 0;
   vertical-align: super;
   color: var(--accent);
-  padding: 0 0.15em;
+  padding-inline: 0.12em 0.06em;
   user-select: none;
 }
 
@@ -777,16 +781,19 @@ caption {
   text-decoration: underline;
 }
 
+/* Virgule entre deux appels collés (single.html) : même corps et même
+   hauteur que les appels, hors du lien, couleur du texte. */
+.sidenote-sep {
+  font-size: 0.7em;
+  line-height: 0;
+  vertical-align: super;
+}
+
 /* Variante commentaire : appel en rouge profond pour distinguer la voix. */
 .sidenote-call--comment {
   color: var(--link);
 }
 
-/* Note ouverte : l'appel se souligne franchement (repère visuel de l'état). */
-.sidenote-toggle:checked + .sidenote-call {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-}
 
 /* Focus clavier visible : la case cachée reçoit le focus, on stylise l'appel. */
 .sidenote-toggle:focus-visible + .sidenote-call {
@@ -799,14 +806,34 @@ caption {
   display: none;
 }
 
-/* État ouvert — défaut (écran étroit) : bloc inséré dans le fil de lecture. */
-.sidenote-toggle:checked ~ .sidenote {
-  display: block;
-  margin: 0.7em 0;
-  padding: 0.5em 0.9em;
-  border-left: 2px solid var(--rule);
-  font-size: 0.92em;
-  line-height: 1.5;
+/* Écran étroit : tout est replié d'office, commentaires compris (leur case
+   cochée pour la marge s'y lit à l'envers : un toucher ouvre). La note ouverte
+   flotte en pleine largeur : elle se place sous la ligne de l'appel et le
+   paragraphe reprend après elle, sans ligne étirée ni ponctuation orpheline. */
+@media (width < 76rem) {
+  .sidenote-toggle:checked ~ .sidenote--note,
+  .sidenote-toggle:not(:checked) ~ .sidenote--comment {
+    display: block;
+    float: left;
+    clear: both;
+    width: 100%;
+    margin: 0.35em 0 0.7em;
+    padding: 0.4em 0 0.4em 0.9em;
+    border-left: 2px solid var(--rule);
+    font-size: 0.92em;
+    line-height: 1.5;
+    text-align: left;
+    hyphens: auto;
+  }
+  .sidenote-toggle:not(:checked) ~ .sidenote--comment {
+    border-left-color: var(--link);
+  }
+  /* Note ouverte : l'appel se souligne franchement (repère de l'état). */
+  .sidenote-toggle:checked + .sidenote-call--note,
+  .sidenote-toggle:not(:checked) + .sidenote-call--comment {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
 }
 
 /* Numéro de note : petit aplat d'encre (jaune pour la note, rose pour le commentaire). */
@@ -824,12 +851,6 @@ caption {
    petites capitales mono, filet et numéro en rouge. */
 .sidenote--comment {
   font-style: italic;
-}
-
-/* Filet rouge pour la voix de commentaire (scopé sous :checked pour primer le
-   filet par défaut, de spécificité supérieure). */
-.sidenote-toggle:checked ~ .sidenote--comment {
-  border-left-color: var(--link);
 }
 
 .sidenote--comment .sidenote-num {
@@ -852,7 +873,13 @@ caption {
    pour ne jamais déborder horizontalement. `clear` empêche tout chevauchement
    entre notes ouvertes successives, sans le moindre JS. */
 @media (min-width: 76rem) {
+  .sidenote-toggle:checked + .sidenote-call {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+
   .sidenote-toggle:checked ~ .sidenote {
+    display: block;
     float: right;
     clear: right;
     width: 12rem;
@@ -883,29 +910,29 @@ caption {
   }
 }
 
-/* --- Bouton flottant « plan » + panneau TOC ----------------------------------
-   JS révèle le bouton (hidden → visible) et crée le panneau dynamiquement.
-   Sans JS : le <details> statique en haut de l'article reste la seule entrée.
-   Placement bas-gauche pour éviter la barre de défilement et les sidenotes
-   droites (les plus fréquentes). Sidenotes gauches ouvertes : chevauchement
-   rare, bref, non bloquant — les deux éléments restent utilisables. */
+/* --- Lien flottant « plan ↑ » ----------------------------------------------
+   Ramène au sommaire ouvert en tête d'article (#sommaire), sans JS ni panneau.
+   Bas-gauche, à l'écart de la barre de défilement et des sidenotes droites. */
 
 .toc-btn {
   position: fixed;
-  bottom: 1.5rem;
-  left: 1.5rem;
+  bottom: 1.25rem;
+  left: 1.25rem;
   z-index: 20;
-  font-family: var(--serif);
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-variant: small-caps;
   letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 0.5rem 0.9rem;
   background: var(--bg);
   color: var(--fg);
+  text-decoration: none;
   border: 2px solid var(--rule);
   box-shadow: 4px 4px 0 var(--p-ciel);
-  padding: 0.55rem 1.1rem;
-  cursor: pointer;
-  line-height: 1;
+}
+
+.toc-btn:visited {
+  color: var(--fg);
 }
 
 .toc-btn:hover,
@@ -913,41 +940,6 @@ caption {
   background: var(--fg);
   color: var(--bg);
   outline: none;
-}
-
-.toc-float-panel {
-  position: fixed;
-  bottom: 4rem;
-  left: 1.5rem;
-  z-index: 20;
-  max-width: min(18rem, calc(42vw - 2rem));
-  max-height: calc(80vh - 4rem);
-  overflow-y: auto;
-  background: var(--bg);
-  border: 2px solid var(--rule);
-  box-shadow: 4px 4px 0 var(--p-ciel);
-  padding: 0.75rem 1rem;
-  font-size: 0.875rem;
-  line-height: 1.5;
-}
-
-.toc-float-panel nav ol,
-.toc-float-panel nav ul {
-  margin: 0;
-  padding-left: 1.2em;
-}
-
-.toc-float-panel nav li {
-  margin: 0.2em 0;
-}
-
-.toc-float-panel nav a {
-  color: var(--fg);
-  text-decoration: underline;
-}
-
-.toc-float-panel nav a:hover {
-  color: var(--link);
 }
 
 /* --- Corps de l'article : paragraphes justifiés avec césures ------------------ */
@@ -1000,7 +992,7 @@ caption {
   background: none;
   padding: 0;
   cursor: pointer;
-  color: var(--link);
+  color: var(--fg);
   font-family: inherit;
   font-size: inherit;
   text-decoration: underline;
@@ -2083,23 +2075,9 @@ caption {
 .wide > .article-header,
 .wide > .fiche,
 .wide > .article-sommaire,
-.wide > .article-toc,
 .wide > .article-footer {
   max-width: calc(var(--measure) - 2rem);
   margin-inline: auto;
-}
-
-/* Plan sans JS : un cadre franc replié. */
-.article-toc {
-  margin-bottom: 2rem;
-  padding: 0.4rem 0.8rem;
-  border: 1.5px solid var(--rule);
-  font-size: 0.9rem;
-}
-.article-toc summary {
-  font-family: var(--mono);
-  font-size: 0.78rem;
-  cursor: pointer;
 }
 
 /* Titres dans la prose : lourds, sans encre, pour ne pas crier. */
@@ -2179,6 +2157,23 @@ caption {
   font-size: 0.72rem;
 }
 
+/* Appels de note (goldmark) : chiffre à 0,7 em qui n'écarte pas les lignes,
+   espace fine avant, plus fine après ; pas de soulignement (il revient au
+   survol), la place en exposant suffit à signaler le lien. */
+sup[id^="fnref"] {
+  font-size: 0.7em;
+  font-variant-numeric: lining-nums;
+  line-height: 0;
+  padding-inline: 0.12em 0.06em;
+}
+.footnote-ref {
+  text-decoration: none;
+}
+.footnote-ref:hover,
+.footnote-ref:focus {
+  text-decoration: underline;
+}
+
 /* Notes de bas de page (goldmark) : petit corps, détachées par l'espace. */
 .footnotes {
   margin-top: 3.5rem;
@@ -2186,6 +2181,78 @@ caption {
 }
 .footnotes hr {
   display: none;
+}
+
+/* Figures numérotées (render hook d'image) : des contenus, pas des objets.
+   Ni cadre ni ombre ; légende en petit corps sous l'image. Diptyques et
+   planches ({{< figures >}}) : deux colonnes, empilées sur écran étroit. */
+.figure {
+  margin-block: 1.75rem;
+}
+.figure img {
+  margin-inline: auto;
+}
+.figure figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.fig-n {
+  white-space: nowrap; /* « Fig. 24. » ne se coupe pas, espace normale */
+}
+.figures {
+  display: grid;
+  gap: 1.25rem;
+  margin-block: 1.75rem;
+}
+.figures .figure {
+  margin: 0;
+}
+@media (min-width: 36em) {
+  .figures {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+/* Mémoire (params.memoire) : conventions d'un texte savant.
+   Citations longues en romain (l'italique y reste lisible : titres d'œuvres,
+   mots étrangers) ; bibliographie sans puces, en retrait suspendu ;
+   intertitres de troisième rang en italique. */
+.memoire blockquote {
+  font-style: normal;
+}
+/* Appels de note : l'exposant n'écarte plus les lignes. */
+.memoire sup {
+  line-height: 0;
+}
+.memoire h4 {
+  font-style: italic;
+  font-weight: normal;
+}
+/* Sommaire détaillé d'une pièce en plusieurs parties (list.html,
+   sommaire: true) : parties en corps plus grand, intertitres dessous. */
+.sommaire {
+  max-width: var(--measure);
+  margin-inline: auto;
+}
+.sommaire-parties {
+  list-style: none; /* les titres portent déjà leur numéro (I, II, III) */
+  padding-inline-start: 0;
+}
+.sommaire-parties > li + li {
+  margin-top: 1rem;
+}
+.sommaire-partie {
+  font-size: 1.15em;
+}
+.sommaire ul {
+  margin-top: 0.35rem;
+}
+.memoire #bibliographie ~ ul {
+  list-style: none;
+  padding-inline-start: 1.5em;
+  text-indent: -1.5em;
 }
 
 /* --- Variantes de section ----------------------------------------------------
@@ -2246,7 +2313,9 @@ caption {
   margin: 0;
 }
 
+/* Sommaire ouvert en tête d'article (toutes sections), cible du lien « plan ↑ ». */
 .article-sommaire {
+  scroll-margin-top: 1rem;
   margin: 0 0 2.25rem;
   padding: 0.8rem 1rem;
   border: 2px solid var(--rule);

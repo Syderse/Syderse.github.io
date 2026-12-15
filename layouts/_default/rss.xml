@@ -9,6 +9,7 @@
 {{- if .IsHome -}}
   {{- $pages = where site.RegularPages "Section" "in" (slice "solutions-imaginaires" "ondes-pixels" "recherches") -}}
 {{- end -}}
+{{- $pages = partial "functions/pieces.html" $pages -}}
 {{- $dated := slice -}}
 {{- range $pages }}{{ if not .PublishDate.IsZero }}{{ $dated = $dated | append . }}{{ end }}{{ end -}}
 {{- $pages = sort $dated "PublishDate" "desc" | first 50 -}}

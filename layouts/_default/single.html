@@ -19,7 +19,10 @@
      et sauf toc: false dans le front matter (pages courtes). */}}
 {{ $hasToc := and (ne .Params.toc false) (strings.Contains .TableOfContents "<li") }}
 {{/* Poids lisible de la pièce jointe PDF, s'il y en a une. */}}
-{{ $pdf := .Resources.GetMatch "*.pdf" }}
+{{/* Partie d'un mémoire (params.memoire) : la notice et le PDF sont ceux du
+     mémoire entier, porté par la page parente. */}}
+{{ $n := cond (and .Params.memoire (not .IsSection)) .Parent . }}
+{{ $pdf := $n.Resources.GetMatch "*.pdf" }}
 {{ $pdfSize := "" }}
 {{ with $pdf }}
   {{ $ko := div (len .Content) 1024 }}
@@ -47,37 +50,38 @@
   <aside class="fiche card" aria-label="Notice">
     <p class="fiche-h">notice</p>
     <dl class="fiche-dl">
-      {{ with .Params.authors }}<dt>auteur</dt><dd>{{ delimit . ", " " et " }}</dd>{{ end }}
-      {{ with .Date }}{{ if not .IsZero }}<dt>réalisé</dt><dd><time datetime="{{ .Format "2006-01-02" }}">{{ time.Format ":date_long" . }}</time></dd>{{ end }}{{ end }}
-      {{ if and (not .PublishDate.IsZero) (ne (.PublishDate.Format "2006-01-02") (.Date.Format "2006-01-02")) }}<dt>en ligne</dt><dd><time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ time.Format ":date_long" .PublishDate }}</time></dd>{{ end }}
-      {{ with .Params.tags }}<dt>mots-clés</dt><dd>{{ partial "tag-labels.html" (dict "tags" . "class" "fiche-tags") }}</dd>{{ end }}
+      {{ if ne $n $ }}{{ $parts := $n.RegularPages.ByWeight }}{{ range $i, $p := $parts }}{{ if eq $p $ }}<dt>partie</dt><dd>{{ add $i 1 }} sur {{ len $parts }} de <a href="{{ $n.RelPermalink }}">{{ partial "functions/titre.html" $n }}</a></dd>{{ end }}{{ end }}{{ end }}
+      {{ with $n.Params.authors }}<dt>auteur</dt><dd>{{ delimit . ", " " et " }}</dd>{{ end }}
+      {{ with $n.Date }}{{ if not .IsZero }}<dt>réalisé</dt><dd><time datetime="{{ .Format "2006-01-02" }}">{{ time.Format ":date_long" . }}</time></dd>{{ end }}{{ end }}
+      {{ if and (not $n.PublishDate.IsZero) (ne ($n.PublishDate.Format "2006-01-02") ($n.Date.Format "2006-01-02")) }}<dt>en ligne</dt><dd><time datetime="{{ $n.PublishDate.Format "2006-01-02" }}">{{ time.Format ":date_long" $n.PublishDate }}</time></dd>{{ end }}
+      {{ with $n.Params.tags }}<dt>mots-clés</dt><dd>{{ partial "tag-labels.html" (dict "tags" . "class" "fiche-tags") }}</dd>{{ end }}
       {{ with $pdf }}<dt>document</dt><dd><a href="{{ .RelPermalink }}" target="_blank" rel="noopener">PDF</a>, {{ replace $pdfSize " " "&nbsp;" | safeHTML }}</dd>{{ end }}
     </dl>
   </aside>
 {{ end }}
 
-{{/* --- PLAN : fallback <details> (no-JS) + bouton flottant (JS) -----------
-     Recherches : le sommaire reste ouvert en tête, pas de bouton flottant. */}}
-{{ if $hasToc }}{{ with .TableOfContents }}
-  {{ $toc := . | replaceRE `HAHAHUGOSHORTCODE-?\d+s\d+HBHB` "" | safeHTML }}
-  {{ if $savant }}
-    <nav class="article-sommaire" aria-label="Sommaire">
-      <p class="fiche-h">sommaire</p>
-      {{ $toc }}
-    </nav>
-  {{ else }}
-  <details class="article-toc">
-    <summary>plan</summary>
-    <nav aria-label="Table des matières">{{ $toc }}</nav>
-  </details>
-  <button class="toc-btn" id="toc-btn" hidden
-          aria-label="Ouvrir le plan" aria-expanded="false">plan</button>
-  {{ end }}
-{{ end }}{{ end }}
+{{/* --- SOMMAIRE : ouvert en tête, sur deux rangs à partir du plus haut
+     intertitre présent (h1 dans les carnets, h2 ailleurs : pas de rang vide).
+     Le lien flottant « plan ↑ » y ramène, sans JS ; le retour du navigateur
+     ramène au passage quitté. */}}
+{{ if $hasToc }}
+  {{ $min := 6 }}
+  {{ range .Fragments.HeadingsMap }}{{ if lt .Level $min }}{{ $min = .Level }}{{ end }}{{ end }}
+  {{ $toc := .Fragments.ToHTML $min (add $min 1) false | replaceRE `HAHAHUGOSHORTCODE-?\d+s\d+HBHB` "" | safeHTML }}
+  {{/* ToHTML rend son propre <nav> : le cadre n'en ajoute pas un second. */}}
+  <div class="article-sommaire" id="sommaire">
+    <p class="fiche-h">sommaire</p>
+    {{ $toc }}
+  </div>
+  <a class="toc-btn" href="#sommaire">plan ↑</a>
+{{ end }}
 
-{{/* --- CONTENU — ne pas toucher à .Content ------------------------------- */}}
-<article class="measure article-prose">
-  {{ .Content }}
+{{/* --- CONTENU — ne pas toucher à .Content ------------------------------- 
+     Seule exception, hors texte : deux sidenotes collées (la fin de l'une
+     ouvre aussitôt la suivante, sans aucun texte entre) reçoivent une virgule
+     en exposant entre leurs appels, « ⁴,⁵ », pour ne pas se lire 45. */}}
+<article class="measure article-prose{{ if .Params.memoire }} memoire{{ end }}">
+  {{ replace .Content `</span><span class="sidenote-ref">` `</span><span class="sidenote-sep" aria-hidden="true">,</span><span class="sidenote-ref">` | safeHTML }}
 </article>
 
 {{/* --- PIÈCE JOINTE PDF — objet à trame, n'apparaît que si la page en porte un */}}
@@ -93,8 +97,3 @@
 {{ end }}
 
 {{ end }}
-
-{{/* --- JS bouton plan flottant (uniquement si TOC existe) ------------------ */}}
-{{ define "scripts" }}{{ if and (ne .Params.toc false) (strings.Contains .TableOfContents "<li") (ne .Section "recherches") }}
-{{ partial "functions/inline-script.html" "toc" }}
-{{ end }}{{ end }}
