@@ -29,7 +29,7 @@
     {{- $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) -}}
   {{- end -}}
 <img src="{{ $img.RelPermalink }}"{{ if gt (len $set) 1 }} srcset="{{ delimit $set ", " }}" sizes="{{ $sizes }}"{{ end }} width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
-<figcaption>Fig.&nbsp;{{ $n }}. {{ .Text | safeHTML }}</figcaption>
+<figcaption><span class="fig-n">Fig. {{ $n }}.</span> {{ .Text | safeHTML }}</figcaption>
 </figure>
 {{- else -}}
   {{- if .IsBlock }}<p>{{ end -}}

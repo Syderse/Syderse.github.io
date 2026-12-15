@@ -2203,6 +2203,9 @@ caption {
   font-size: 0.9rem;
   line-height: 1.4;
 }
+.fig-n {
+  white-space: nowrap; /* « Fig. 24. » ne se coupe pas, espace normale */
+}
 .figures {
   display: grid;
   gap: 1.25rem;
