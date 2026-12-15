@@ -21,7 +21,7 @@ icon: "🐛"
 color: "green"
 
 image:
-  filename: featured.jpg
+  filename: featured.png
   focal_point: "Smart"
   caption: "Crédit image : Studio Ghibli"
 ---
