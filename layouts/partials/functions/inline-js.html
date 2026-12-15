@@ -114,6 +114,14 @@
         wrap.appendChild(s);
         return;
       }
+      if (d.embedType === "audio") {
+        var a = document.createElement("audio");
+        a.controls = true; a.autoplay = true; a.preload = "none";
+        a.src = d.embedSrc;
+        a.title = d.embedTitle || document.title;
+        wrap.replaceChild(a, btn);
+        return;
+      }
       var f = document.createElement("iframe");
       f.src = d.embedSrc;
       f.title = d.embedTitle || document.title;

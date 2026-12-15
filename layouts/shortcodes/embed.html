@@ -7,7 +7,8 @@
   - Audio : façade en forme de lecteur (▶ rond, type, titre, « écouter »).
     Au clic, l'iframe (ou le script + conteneur redcircle) la remplace.
   Paramètres :
-    type   youtube | spotify | acast | redcircle   (obligatoire)
+    type   youtube | spotify | acast | redcircle | audio   (obligatoire ;
+           audio = fichier mp3 direct, lu par un <audio> natif)
     id     identifiant (vidéo YouTube, ou épisode redcircle pour la classe)
     src    URL complète (iframe, ou src du script redcircle)
     title  libellé affiché sur la façade (audio : titre de la page par défaut)
@@ -25,7 +26,8 @@
       "youtube" "vidéo"
       "spotify" "podcast"
       "acast" "podcast"
-      "redcircle" "podcast") $type -}}
+      "redcircle" "podcast"
+      "audio" "émission") $type -}}
 {{- with $label | default "média" -}}{{- $label = . -}}{{- end -}}
 {{- /* URL réelle selon le type */ -}}
 {{- $url := $src -}}

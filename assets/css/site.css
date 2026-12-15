@@ -2874,6 +2874,13 @@ caption {
   border: 0;
 }
 
+/* Lecteur natif (mp3 direct) : contrôles du navigateur, pleine largeur. */
+.embed--audio audio {
+  display: block;
+  width: 100%;
+  height: 3rem; /* le height: auto de la base l'écrase à zéro */
+}
+
 /* --- Forum Patafoin (P20) : forum Supabase isolé, restylé sur le socle ------
    Fils de discussion en <details>, formulaires sobres. Aucun gris : méta et
    texte secondaire se distinguent par la taille, la casse, le mono et les
