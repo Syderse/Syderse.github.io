@@ -762,15 +762,17 @@ caption {
   pointer-events: none;
 }
 
-/* L'appel : exposant cliquable, contraste franc (jamais gris). */
+/* L'appel : exposant cliquable, contraste franc (jamais gris). Même formule
+   que les appels de note (sup[id^="fnref"], plus bas) : chiffre du texte à
+   0,7 em, espace fine avant, plus fine après, souligné au survol seulement. */
 .sidenote-call {
   cursor: pointer;
-  font-family: var(--mono);
   font-size: 0.7em;
+  font-variant-numeric: lining-nums;
   line-height: 0;
   vertical-align: super;
   color: var(--accent);
-  padding: 0 0.15em;
+  padding-inline: 0.12em 0.06em;
   user-select: none;
 }
 
@@ -2178,6 +2180,23 @@ caption {
   margin-left: 0.4em;
   font-family: var(--mono);
   font-size: 0.72rem;
+}
+
+/* Appels de note (goldmark) : chiffre à 0,7 em qui n'écarte pas les lignes,
+   espace fine avant, plus fine après ; pas de soulignement (il revient au
+   survol), la place en exposant suffit à signaler le lien. */
+sup[id^="fnref"] {
+  font-size: 0.7em;
+  font-variant-numeric: lining-nums;
+  line-height: 0;
+  padding-inline: 0.12em 0.06em;
+}
+.footnote-ref {
+  text-decoration: none;
+}
+.footnote-ref:hover,
+.footnote-ref:focus {
+  text-decoration: underline;
 }
 
 /* Notes de bas de page (goldmark) : petit corps, détachées par l'espace. */
