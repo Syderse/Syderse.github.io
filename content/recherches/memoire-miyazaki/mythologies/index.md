@@ -260,7 +260,7 @@ Ce rapprochement suggère l’appartenance du *Shishi-gami* à la famille des *k
 
 ![Planche de *Mud Men* où les protagonistes fuient l'apparition d'un géant](fig-135.jpg)
 
-![Le Shishi-gami avance sous sa forme de deidarabotchi vers le cœur de la forêt](fig-136.webp)
+![Le Shishi-gami avance sous sa forme de deidarabotchi vers le cœur de la forêt](fig-136.jpg)
 
 {{< /figures >}}
 

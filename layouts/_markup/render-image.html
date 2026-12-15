@@ -4,8 +4,6 @@
   -> <figure id="fig-24"> + <img> WebP redimensionné (720 / 1200 px de large,
   srcset), width/height, lazy, alt = légende en texte brut ;
   <figcaption>Fig. 24 — légende</figcaption>.
-- WebP animé (fig-NNN.webp) : servi tel quel, avec l'image fixe
-  fig-NNN-fixe.jpg pour prefers-reduced-motion (<picture>, sans JS).
 - Toute autre image garde le rendu Goldmark par défaut (<img>, dans un <p>
   si elle est seule) : rien ne change ailleurs sur le site.
 - sizes : pleine colonne de lecture, ou demi-colonne dans {{< figures >}}
@@ -16,28 +14,21 @@
 {{- if not (or $u.IsAbs (strings.HasPrefix $u.Path "/")) -}}
   {{- $res = .Page.Resources.Get $u.Path -}}
 {{- end -}}
-{{- $m := cond (and $res .IsBlock) (findRESubmatch `^fig-(\d+)\.(jpg|png|webp)$` (path.Base $u.Path)) slice -}}
+{{- $m := cond (and $res .IsBlock) (findRESubmatch `^fig-(\d+)\.(jpg|png)$` (path.Base $u.Path)) slice -}}
 {{- if $m -}}
   {{- $n := int (strings.TrimLeft "0" (index (index $m 0) 1)) -}}
   {{- $alt := .PlainText -}}
   {{- $sizes := .Page.Store.Get "fig-sizes" | default "(min-width: 45em) 42em, 100vw" -}}
 <figure class="figure" id="fig-{{ $n }}">
-  {{- if eq $res.MediaType.SubType "webp" -}}
-    {{- $fixe := .Page.Resources.Get (printf "fig-%03d-fixe.jpg" $n) -}}
-<picture>
-    {{- with $fixe }}<source media="(prefers-reduced-motion: reduce)" srcset="{{ (.Resize (printf "%dx webp q75" (cond (gt .Width 720) 720 .Width))).RelPermalink }}">{{ end -}}
-<img src="{{ $res.RelPermalink }}" width="{{ $res.Width }}" height="{{ $res.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async"></picture>
-  {{- else -}}
-    {{- /* 720 px (lecture 1x, demi-colonne 2x), puis la largeur source
-         (1200 au plus, déjà réduite avant le dépôt) pour les écrans 2x. */ -}}
-    {{- $img := $res.Resize (printf "%dx webp q75" (cond (gt $res.Width 720) 720 $res.Width)) -}}
-    {{- $set := slice (printf "%s %dw" $img.RelPermalink $img.Width) -}}
-    {{- if gt $res.Width 720 -}}
-      {{- $r := $res.Resize (printf "%dx webp q75" $res.Width) -}}
-      {{- $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) -}}
-    {{- end -}}
-<img src="{{ $img.RelPermalink }}"{{ if gt (len $set) 1 }} srcset="{{ delimit $set ", " }}" sizes="{{ $sizes }}"{{ end }} width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+  {{- /* 720 px (lecture 1x, demi-colonne 2x), puis la largeur source
+       (1200 au plus, déjà réduite avant le dépôt) pour les écrans 2x. */ -}}
+  {{- $img := $res.Resize (printf "%dx webp q75" (cond (gt $res.Width 720) 720 $res.Width)) -}}
+  {{- $set := slice (printf "%s %dw" $img.RelPermalink $img.Width) -}}
+  {{- if gt $res.Width 720 -}}
+    {{- $r := $res.Resize (printf "%dx webp q75" $res.Width) -}}
+    {{- $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) -}}
   {{- end -}}
+<img src="{{ $img.RelPermalink }}"{{ if gt (len $set) 1 }} srcset="{{ delimit $set ", " }}" sizes="{{ $sizes }}"{{ end }} width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
 <figcaption>Fig. {{ $n }} — {{ .Text | safeHTML }}</figcaption>
 </figure>
 {{- else -}}
