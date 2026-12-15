@@ -327,11 +327,12 @@ a.broken-link::after {
   font-size: 0.75em;
 }
 
-/* --- Citations : filet à gauche, couleur du texte ------------------------ */
+/* --- Citations détachées : retrait égal des deux côtés, corps un cran plus
+   petit, sans filet (convention de l'édition savante). */
 
 blockquote {
-  border-left: 3px solid var(--rule);
-  padding-left: 1em;
+  margin-inline: min(2.5em, 6vw);
+  font-size: 0.95em;
   font-style: italic;
 }
 
@@ -2218,12 +2219,11 @@ caption {
 }
 
 /* Mémoire (params.memoire) : conventions d'un texte savant.
-   Citations longues en romain, un cran plus petites (l'italique y reste
-   lisible : titres d'œuvres, mots étrangers) ; bibliographie sans puces,
-   en retrait suspendu ; intertitres de troisième rang en italique. */
+   Citations longues en romain (l'italique y reste lisible : titres d'œuvres,
+   mots étrangers) ; bibliographie sans puces, en retrait suspendu ;
+   intertitres de troisième rang en italique. */
 .memoire blockquote {
   font-style: normal;
-  font-size: 0.95em;
 }
 /* Appels de note : l'exposant n'écarte plus les lignes. */
 .memoire sup {
