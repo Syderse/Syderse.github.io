@@ -26,7 +26,9 @@ L'épisode est à retrouver aussi [sur le site de *Metaclassique*](https://metac
 
 Coordination : _David Christoffel_
 
-Montage : _Mathieu Allag_, assisté d'_Henri Le Goff_
+Script : _Mathieu Allag_
+
+Montage : _Mathieu Allag_, assisté par _Henri Le Goff_
 
 Avec : _Pauline Klaus, Erasme Rouxel, Edouard Forster, Mathieu Allag, Henri Le Goff, Vega, Lou Bonkowski, Levana Bordas, Melina Malheurty, Lou Perrin, Mona Tchepiega, Matteo Joyce, Constantin Ory-Lavollée, Mathias Vigouroux_
 
