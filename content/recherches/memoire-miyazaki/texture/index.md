@@ -15,11 +15,11 @@ Le répertoire des formes animales de l’auteur semble se distinguer par son ca
 
 ### Bestiaire-matière : une anatomie du merveilleux
 
-<!-- fig 67 | image68.jpeg | Couverture du livre de Steyer, Anatomie comparée des espèces imaginaires (2019) -->
+![Couverture du livre de Steyer, Anatomie comparée des espèces imaginaires (2019)](fig-067.jpg)
 
 Pour le titre de cette partie, on utilise le verbe *incarner* en son sens littéral de donner chair, prendre chair. Jean-Sébastien Steyer a entrepris une démarche intéressante en faisant *l’Anatomie comparée des espèces imaginaires* (2019) \[Figure 67\]. Il a mis son savoir-faire de paléontologue au service de la mise à nue des créatures fantastiques. Il l’a fait pour Totoro car Miyazaki lui-même ne l’avait pas fait (une telle scène aurait fait tâche dans ce film onirique qui se déploie à travers les regards de l’enfance). Mais dans bien des films, Miyazaki va au-delà de l’apparence externe de son bestiaire pour montrer l’intériorité. On ne parle pas d’intériorité psychologique, mais bien de boyaux, de viscères, de dépouilles, de restes, de sang et d’ossements - chose rare, encore une fois, dans des œuvres destinées à un jeune public. Pourquoi exposer ainsi la substance des créatures imaginaires ?
 
-<!-- fig 68 | image69.jpeg | Dessin de Totoro par Mei à l’issue de leur première rencontre dans la forêt -->
+![Dessin de Totoro par Mei à l’issue de leur première rencontre dans la forêt](fig-068.jpg)
 
 On pourrait peut-être hiérarchiser la *force d'être* d'une représentation. Par exemple, un dessin de chien possède une présence moins tangible qu'une image cinématographique silencieuse ; elle-même moins *réelle* qu'une image accompagné du bruit qu’il fait quand il respire qu’il aboie ; qui cède le pas à l'expérience sensorielle directe d'un chien vivant - sa chaleur, les battements de son cœur sous sa peau, son odeur après quelques roulades dans l’herbe mouillée. Dans cette perspective, et sans vouloir s’enfoncer dans le gore, un chien fictionnel éviscéré dont on voit le sang et les organes ajoute une couche d’être supplémentaire à l’animal. Quand Mei dessine Totoro \[Figure 68\], même si le résultat est comique, dans cette logique cumulative, elle ajoute une strate à l’existence fictionnelle de la créature.
 
@@ -29,35 +29,41 @@ Cependant, cette stratégie va bien au-delà d'une simple accumulation de couche
 
 Une telle intention détonnerait par rapport au reste des propos déclarés par l’auteur et par rapport aux interprétations de ses fables écologiques. Cela contredirait ses tentatives de réenchantement et de décentrement. On pose alors l’hypothèse qu’à l’inverse, Miyazaki, loin de disséquer pour objectiver, accentue la matérialité de ses créatures pour incarner le merveilleux.
 
-<!-- diptyque -->
-<!-- fig 69 | image70.png | Nago dissout jusqu'à l'os, dans une flaque de sang noir, devant Ii-sama la chamane qui prie pour l'apaisement de son âme -->
-<!-- fig 70 | image71.png | Plan rapproché sur la qualité de la chair bouillante de Nago au moment où celui-ci se décompose -->
-<!-- /diptyque -->
+{{< figures >}}
 
-<!-- fig 71 | image72.jpeg | Plan rapproché sur le crâne du Dieu-guerrier qui se liquéfie dans le sang. Extrait de Nausicaä -->
+![Nago dissout jusqu'à l'os, dans une flaque de sang noir, devant Ii-sama la chamane qui prie pour l'apaisement de son âme](fig-069.jpg)
+
+![Plan rapproché sur la qualité de la chair bouillante de Nago au moment où celui-ci se décompose](fig-070.jpg)
+
+{{< /figures >}}
+
+![Plan rapproché sur le crâne du Dieu-guerrier qui se liquéfie dans le sang. Extrait de Nausicaä](fig-071.jpg)
 
 *Princesse Mononoké* s'ouvre sur la décomposition spectaculaire de Nago *tatari-gami*. On l’a dit, sa fureur le consume littéralement : les vers noirs qui le recouvrent semblent aspirer sa substance, et révèlent progressivement sa structure osseuse avant qu'il ne s'effondre en un squelette inerte. Le processus n'est pas éludé ; il est montré couche par couche. La matière corrompue ronge pour ainsi dire son essence divine. Le *kami* n’échappe pas à la matière. De même, dans *Nausicaä*, le Dieu-Guerrier, incubé hâtivement par les Tolmèques semble avoir une chair instable. Son corps se décompose à mesure qu'il déploie sa puissance destructrice. Il se liquéfie dans une bouillie organique et sanglante : on voit successivement sa chair sanguinolente, ses tissus musculaires puis os.
 
-<!-- diptyque -->
-<!-- fig 72 | image73.jpeg | Premier échange de regard en Ashitaka et San qui aspire le sang de Moro à l'endroit où la balle est rentrée dans sa chair -->
-<!-- fig 73 | image74.png | Mahito est repoussé par les entrailles exubérantes du poisson qu'il vient d'ouvrir -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Premier échange de regard en Ashitaka et San qui aspire le sang de Moro à l'endroit où la balle est rentrée dans sa chair](fig-072.jpg)
+
+![Mahito est repoussé par les entrailles exubérantes du poisson qu'il vient d'ouvrir](fig-073.jpg)
+
+{{< /figures >}}
 
 Les créatures sont ouvertes, au sens où des parties internes sont exposées ou manipulées par des personnages. Par exemple, San est en train d'extraire une balle du flanc de la louve Moro lorsque Ashitaka la voit pour la première fois. Elle a la main plongée dans sa chair, puis elle recrache au sol le sang sombre et corrompu de sa mère adoptive. Il y a un autre exemple dans la filmographie qui illustre encore mieux le propos. Dans *Le Garçon et le Héron*, dans la scène où Kiriko apprend à Mahito à pêcher, ils attrapent un poisson (aussi peu identifiable que ceux qui peuplent la mer de *Ponyo*), une sorte d’hybride gigantesque qui a des nageoires à l’ossature d’ailes, dans lesquelles sont incrustés des yeux. Mais au-delà de sa morphologie, nous sommes surtout intéressés par le moment où Mahito tente de le vider. La scène est grotesque, la taille de l’incision faite par le jeune garçon est inversement proportionnelle à la montagne de viscères et de boyaux sanglants qui jaillissent sans fin, semble-t-il, jusqu’à mettre le jeune protagoniste au sol. L’enchainement est carnavalesque, et la vitalité exubérante de la créature vient souligner à nouveau que même si la séquence se déroule dans un monde imaginaire (en abyme, en plus, en l’occurrence), les créatures y sont *organiques*, peut-être même plus que jamais.
 
-<!-- fig 74 | image75.png | Kiriko goûte le ragoût de poisson -->
+![Kiriko goûte le ragoût de poisson](fig-074.jpg)
 
-<!-- fig 75 | image76.jpeg | Chihiro fait face à Kaonashi après qu'il a fait fuir l'ensemble des employés et clients des bains -->
+![Chihiro fait face à Kaonashi après qu'il a fait fuir l'ensemble des employés et clients des bains](fig-075.jpg)
 
 Notons que le poisson en question finit en ragoût \[Figure 74\]. Cela nous permet d’introduire une autre dimension de la matérialité du bestiaire : celle de ressource, de consommable. Dans *Chihiro*, les parents de l'héroïne, pour s'être goinfrés sans respect d'une nourriture interdite, sont transformés en cochons \[Figure 76\], et sur eux plane la menace constante d’être dévorés. Ils sont ramenés au statut de bétail. L’évolution de Kaonashi en monstre affamé \[Figure 75\] transforme les autres créatures des bains en nourriture potentielle, puisqu’on le voit en engloutir à plusieurs reprises.
 
-<!-- fig 76 | image77.jpeg | Chihiro découvre ses parents transformés en cochons -->
+![Chihiro découvre ses parents transformés en cochons](fig-076.jpg)
 
 On ne manque pas d’en profiter pour ajouter que le bestiaire est souvent un objet de consommation. Le poisson finit en ragoût, les parents de Chihiro deviennent des cochons menacés d’être mangés, alors même qu’ils se sont eux-mêmes goinfrés de viandes dont ils n’ont pas questionné la source \[Figure 76\].
 
 Parfois, légère variation, la matière animale est une ressource. Dans *Nausicaä*, la carapace et la cornée des Ômus, ces insectes géants vénérés, sont récupérées après leur mort (ou leur mue au début du film) pour fabriquer des outils et des armes - épées indestructibles, cockpit pour le vaisseau de combat de la vallée du vent \[Figure 43\]. Leur matière sacrée est réintégrée dans le cycle utilitaire des humains. Dans *Le Garçon et le Héron*, Mahito se fabrique des flèches avec une des plumes magiques du Héron. Cette plume dévie la trajectoire des flèches en vol (ce qui n'est pas sans rappeler la marque du *tatari-gami* de Nago sur le bras d'Ashitaka et son influence similaire sur les flèches tirées par ce dernier). Cette dimension consumériste ou utilitaire renforce l'idée que ces êtres, même divins ou merveilleux, appartiennent pleinement au monde matériel. Ils sont fréquemment réinscrits dans les chaînes alimentaires et/ou artéfactuelles.
 
-<!-- fig 77 | image78.png | San porte Ashitaka jusque sur l'île sacrée du Shishi-gami ; gros plan sur son pied qui se pose sur un os de très grande de taille -->
+![San porte Ashitaka jusque sur l'île sacrée du Shishi-gami ; gros plan sur son pied qui se pose sur un os de très grande de taille](fig-077.jpg)
 
 La mort des créatures, leur *inanimation*, ne signe pas toujours la fin de leur existence filmique. En effet, l’animateur parsème les paysages de restes squelettiques, de traces tangibles de vies passées. Le lac du *Shishi-gami* dans *Princesse Mononoké*, sorte de sanctuaire sacré au cœur de la forêt, est jonché d'ossements démesurés, cimetière silencieux d'anciennes créatures ou de *kami* dont la vie a peut-être été absorbée par le Dieu-Cerf lui-même. La mort n'est pas abstraite ; elle laisse des reliques matérielles. Le film montre les cadavres encore fumants des sangliers d'Okkoto après leur charge suicidaire contre les humains. Dans ces moments, le bestiaire existe par d’autres sens, notamment l’odorat : Ashitaka se couvre le nez, son élan Yakkuru manifeste son dégoût face à l'odeur des dépouilles. Dans *Nausicaä*, lors de l’exploration initiale de la forêt, c’est l’exploration de la mue d’Omu à laquelle est accordé le plus important temps d’écran. Avant même d’en voir un vivant, on est confronté à un vestige encore frais de la créature. Cela donne lieu à une exposition approfondie du *creature design* de ce colosse sacré, selon des modalités que nous avons déjà largement abordées.
 
@@ -77,11 +83,11 @@ L’événement sonore qui introduit Nago *tatari-gami* dans le générique de *
 
 Le ton est donné dès le prologue. Le film ne va pas développer un bestiaire enchanté. Commence une fuite en avant pour comprendre ce qu’est ce monstre. On pourrait dire qu’il s’agit d’une synecdoque sonore puisqu’une une partie audible suggère un tout invisible et imaginé. L’apparition visuelle intégrale est retardée de trois minutes. Le son n'est pas qu'un indice neutre, c’est une « qualité d’événement »[^6]. Il constitue déjà une révélation partielle et texturée de la nature du monstre. Il s’agit là d’une rhétorique de représentation du monstre assez classique. Comme la pulsion scopique est retenue, le son qualifie une matière organique invisible. On entend d’abord un grognement rauque diffus mêlé au bruit du vent, puis des arbres qui tombent et un début de grouillis visqueux, et enfin, un appendice de vers qui tombe. Ce travail de mise en scène permet soit, de décupler l’intensité de l’apparition retardée, soit de remettre en question le regard qu’on porte sur le monstre dans le cas où l’apparition n’est pas à la hauteur de ce qui a été amorcé[^7]. Ici, on retient le premier cas. Par ce jeu sur la présence-absence, Miyazaki semble avoir fait appel à l’imagination amplificatrice des spectateurs pour renforcer l’effet produit par ce monstrueux *kami* enragé. Dès le départ, il est question d’incarner l’invisible. Le contraste est d’emblée saisissant avec la phrase du prologue : « Depuis des temps immémoriaux, c’était là que vivaient les dieux ». Pour bien des spectateurs, ce n’est ni l’image ni le son d’un dieu/*kami*.
 
-<!-- fig 78 | image79.jpeg | Le corps de Nausicaä vibre après qu'elle a donné un coup d'épée à la mue extrêmement rigide de l'Omu -->
+![Le corps de Nausicaä vibre après qu'elle a donné un coup d'épée à la mue extrêmement rigide de l'Omu](fig-078.jpg)
 
 Le son est également un outil exploratoire de la matérialité des créatures et les films de l’auteur prouvent à maintes reprises qu’il peut médier un rapport charnel avec le bestiaire. De la même manière qu’on donne à voir des attributs, Miyazaki donne à entendre des qualités. Considérons par exemple le moment où Nausicaä interagit avec la carapace d’un Omu. Le son ne fait pas qu'accompagner l'action ; il transmet une qualité tactile - la dureté, la résonance, la résistance de la matière. Le son devient un vecteur de connaissance sensible. Il donne une compréhension quasi-physique de la créature, médiatisée par l'ouïe. On *entend* la solidité. Si la réverbération qui se prolonge dans le corps de Nausicaä a quelque chose de drôle, elle permet en fait d’amplifier la fascination pour la matière. Le cinéaste élève ses créatures au rang d'entités sacrées, non pas par une abstraction spirituelle, mais paradoxalement par une insistance sur leur matérialité, leur force, leur résistance, leurs attributs physiques extraordinaires. Enfin, miser sur plusieurs canaux sensoriels accentue le phénomène d’immersion et la capacité d’absorption de son monde imaginaire.
 
-<!-- fig 79 | image80.jpeg | Plan rapproché sur la patte griffue de Totoro qui se gratte le pelage -->
+![Plan rapproché sur la patte griffue de Totoro qui se gratte le pelage](fig-079.jpg)
 
 En contrepoint de l’apparition effrayante du *tatari-gami* au début de *Mononoké*, le procédé de montrer-cacher est repris dans *Totoro* de façon comique, au moment de la scène muette où Totoro rejoint les deux jeunes filles qui attendent le bus sous la pluie. Le même procédé (le son précède l’image, et celle-ci commence par se focaliser sur une partie du corps seulement) est utilisé, mais la nature du son (la créature se gratte nonchalamment le derrière \[Figure 79\]) et le contexte changent radicalement l'effet. Ce contrepoint met le doigt sur la flexibilité de ce procédé qui est décliné plusieurs fois par l’animateur. Ses effets dépendent de la qualité des événements sonores en jeu.
 
@@ -91,48 +97,57 @@ Même si la notion de *texture* semble faire référence à des objets ou des ph
 
 Au-delà de leur existence très incarnée, les créatures qui peuplent les mondes de Hayao Miyazaki manifestent une présence aussi diffuse qu’insistante à travers une vaste gamme d'artefacts et d'éléments décoratifs. Cette omniprésence ne relève pas de la simple illustration ; elle constitue un continuum ornemental et artéfactuel où la forme des créatures s'inscrit dans la matière et dans la texture, le design et l'architecture, jusqu’à brouiller les frontières entre le vivant, le représenté et le décor. On pourrait penser qu’il s’agit seulement d’une collection de motifs. Mais ces motifs sont chargés de fonctions et de potentiels qui dépassent leur fonction décorative immédiate. Il faut maintenant déplier les strates, depuis la représentation explicite jusqu'à l'intégration organique.
 
-<!-- fig 80 | image81.png | Serpent à deux têtes, étendard de la flotte Tolmèque, héraldique, sans doute une technique de relief en métal repoussé et ciselé incrusté dans du tissu. -->
+![Serpent à deux têtes, étendard de la flotte Tolmèque, héraldique, sans doute une technique de relief en métal repoussé et ciselé incrusté dans du tissu.](fig-080.jpg)
 
 La première strate de ce continuum réside dans la représentation de créatures sur des supports variés, comme des emblèmes ou des ornements. Prenons par exemple l'étendard de la flotte tolmèque \[Figure 80\] dans *Nausicaä de la vallée du vent*, qui arbore un serpent-dragon bicéphale en métal repoussé sur fond rouge sang. Il ne s'agit pas seulement d'un symbole héraldique de puissance militaire. Cette image inscrit l’idée d’agressivité prédatrice au cœur même de l'identité et de la technologie Tolmèque. Le serpent représenté ici a une fonction symbolique, au sens où il caractérise les espaces et les individus alentour, ainsi que l’imaginaire Tolmèque autour de l’agressivité et de la prédation.
 
-<!-- fig 81 | image82.jpeg | Colonnes ornées de la demeure de Yubaba dans Chihiro où on aperçoit à la volée des dragons asiatiques -->
+![Colonnes ornées de la demeure de Yubaba dans Chihiro où on aperçoit à la volée des dragons asiatiques](fig-081.jpg)
 
 Parfois, à un second niveau, les ornements ont une valeur proleptique auquel cas leur lien à la narration n’est pas que symbolique : elles constituent un cahot qui rompt la linéarité de la narration (uniquement pour qui le remarque et fait le lien) du récit, ou, plus simplement, elles montrent des créatures à venir. Autrement dit, on pourrait parler d’ornement clin d’œil. Par exemple, au moment où Chihiro est happée jusqu’à Yubaba et traverse la demeure à toute vitesse, on perçoit furtivement des colonnes richement ornées à la manière de vases laqués traditionnels. Sur ces derniers \[Figure 81\], on voit un dragon asiatique au milieu des flots. Ce clin d’oeil anticipe l’apparition d’Haku sous sa forme de dragon, mais le fait de l’apercevoir n’a rien d’essentiel.
 
-<!-- fig 82 | image83.png | Plan rapproché sur une représentation textile ornementale de l'être de la prophétie de Nausicaä -->
+![Plan rapproché sur une représentation textile ornementale de l'être de la prophétie de Nausicaä](fig-082.jpg)
 
 Parfois, les objets de cette catégorie assument des charges plus importantes. Le bas-relief textile dans la maison communautaire de la Vallée du Vent représente une prophétie \[Figure 82\]. Il a une fonction mémorielle, et son sens est détenu par la doyenne du village. Un sauveur vêtu de bleu avec un phénix sur son épaule droite est sensé rétablir la paix au moment d’un grand cataclysme. L’image participe d’un récit fondateur et d’une espérance collective. On s’attend davantage, en tant qu’il s’agit d’une prophétie déclarée, à ce qu’elle ait une valeur proleptique. Et en effet, Nausicaä (une femme, et non un homme) trempée du sang bleu des Ômus leur fera face lors de leur charge pour détruire le Dieu-guerrier (avec Teto sur son épaule en guise de phénix, comme indiqué dans la prophétie).
 
-<!-- fig 83 | image84.jpeg | Chihiro est debout à côté d'une statue rakan (revisitée par Miyazaki) couverte de mousse -->
+![Chihiro est debout à côté d'une statue rakan (revisitée par Miyazaki) couverte de mousse](fig-083.jpg)
 
 Au troisième niveau, on trouve des représentations 3D, souvent statuaires. Ces formes occupent un espace ambigu entre l'objet d'art, le marqueur spatial (marque la frontière d’un espace sacré, marque l’imaginaire des habitants d’un lieu, marque un événement passé important) ou mémoriel, et une potentielle entité en dormance.
 
-<!-- diptyque -->
-<!-- fig 84 | image85.jpeg | Dans l'étrange prairie qui sépare le monde réel du monde des bains, on voit des bouts de sculptures anciennes poindre du sol -->
-<!-- fig 85 | image86.jpeg | Mei de nuit, intimidée, découvre une statue de Jizō Bosatsu dans un hokora -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Dans l'étrange prairie qui sépare le monde réel du monde des bains, on voit des bouts de sculptures anciennes poindre du sol](fig-084.jpg)
+
+![Mei de nuit, intimidée, découvre une statue de Jizō Bosatsu dans un hokora](fig-085.jpg)
+
+{{< /figures >}}
 
 Les statues énigmatiques aux allures de *rakan* près du tunnel dans *Le Voyage de Chihiro* fonctionnent comme des gardiens de seuil. Elles imprègnent l'entrée du monde des esprits d'une présence silencieuse et ancestrale[^8]. Les statues *rakan* traditionnelles montrent des disciples du Bouddha sous forme humaine, généralement âgés, avec des expressions individualisées mais qui restent dans le spectre humain. Ici, plus la protagoniste avance, plus les statues sont animalisées, tirées vers des créatures qu’on ne saurait identifier \[Figure 84\]. Elles redoublent les signes forêt, gué et pont, tunnel pour marquer l’entrée dans un espace sacré. Comme le montre l’image où Mei entraperçoit une statue de Jizō Bosatsu dans un *hokora* \[Figure 85\], le cinéaste apprécie cet usage du patrimoine sculpté japonais, auquel il redonne sa force sacrée par le dispositif[^9]. Le plan en plongée surplombe la petite Mei, seule porteuse d’une couleur vive dans cet interstice sombre et isolé, face à chien/loup guère rassurant.
 
-<!-- diptyque -->
-<!-- fig 86 | image87.jpeg | Des squelettes de Dieu-guerriers recouverts par la Fukai ponctuent le paysage -->
-<!-- fig 87 | image88.png | Des statues géantes comme sorties du fond des âges surplombent Shuna qui campe à leurs pieds. Image extraite de Le voyage de Shuna (1983). -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Des squelettes de Dieu-guerriers recouverts par la Fukai ponctuent le paysage](fig-086.jpg)
+
+![Des statues géantes comme sorties du fond des âges surplombent Shuna qui campe à leurs pieds. Image extraite de Le voyage de Shuna (1983).](fig-087.jpg)
+
+{{< /figures >}}
 
 Le Dieu-guerrier fossilisé de *Nausicaä* \[Figure 86\] représente, quant à lui, le vestige monumental d'une puissance organique et technologique passée, oscillant entre la menace latente pétrifiée, et l’ouverture d’un film sur la nostalgie et la poétique de la ruine. Il n’est pas sans rappeler les géants de pierre du livre illustré *Le voyage de Shuna*, soit un an avant le film *Nausicaä*). Le plan \[Figure 87\] dans lequel ces derniers apparaissent insistait encore plus sur la différence d’échelle et sur un passé technologique peuplé d’humanoïdes guerriers qu’on peine presque à associer à des humains.
 
-<!-- fig 88 | image89.png | Le Héron en train de passer de l'état de statue à l'état de créature animée dans Le Garçon et le Héron -->
+![Le Héron en train de passer de l'état de statue à l'état de créature animée dans Le Garçon et le Héron](fig-088.jpg)
 
-<!-- fig 89 | image90.jpeg | Le mascaron qui garde l'entrée de la demeure de Yubaba dans Chihiro -->
+![Le mascaron qui garde l'entrée de la demeure de Yubaba dans Chihiro](fig-089.jpg)
 
-<!-- fig 90 | image91.jpeg | Le robot gardien-jardinier de Laputa -->
+![Le robot gardien-jardinier de Laputa](fig-090.jpg)
 
 On trouve un quatrième niveau d’intégration, par exemple dans *Le Garçon et le Héron*. La capacité du Héron à se muer en statue de pierre avant de reprendre vie et couleur comme si de rien n’était \[Figure 88\] met en scène de manière spectaculaire la *fluidité ontologique* fondamentale du bestiaire miyazakien. La statue n’est plus un état final purement représentatif, mais une phase possible dans le cycle d’existence d’une créature. Cette instabilité matérielle, particulièrement à la frontière des mondes (comme l’entrée de la tour où tout semble susceptible de passer à l’état liquide, les êtres comme les objets), sape la dichotomie facile entre animé et inerte, suggérant que toute forme statufiée pourrait receler une créature vivante métamorphosée. La créature/statue n’est pas forcément figée - elle est peut-être simplement en pause. Encore une fois, le phénomène n’est pas isolé. On pense au mascaron de Yubaba \[Figure 89\] dans *Le voyage de Chihiro*, à l’épouvantail dans *Le château ambulant*, ou au soldat-robot du *Château dans le ciel* \[Figure 90\] qui est parfois activé, auquel cas il est un personnage, et parfois inanimé, auquel cas c’est une statue sur laquelle la nature a regagné ses droits, dans laquelle il s’intègre comme un vieil artéfact d’un autre temps.
 
-<!-- diptyque -->
-<!-- fig 91 | image92.png | Un vaisseau Dork en vue frontale, dont les traits semblent animaux (gueule ou bec). Extrait de Nausicaä manga, 7,214 -->
-<!-- fig 92 | image93.png | Vue du tombeau de Shuwa. Extrait du manga, 7,212 -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Un vaisseau Dork en vue frontale, dont les traits semblent animaux (gueule ou bec). Extrait de Nausicaä manga, 7,214](fig-091.jpg)
+
+![Vue du tombeau de Shuwa. Extrait du manga, 7,212](fig-092.jpg)
+
+{{< /figures >}}
 
 À la fin, dans une perspective biomimétique, il y a *l’artéfact-créature*, paroxysme de ce continuum. Lorsque les artefacts eux-mêmes adoptent explicitement la forme ou les principes structurels des créatures, la frontière est brouillée. Les aéronefs miyazakiens offrent de multiples exemples : le Möwe de *N*ausicaä évoque un insecte ou un oiseau, les vaisseaux Dork \[Figure 91\] aux allures d'arthropodes cuirassés, ou encore les ornithoptères du *Château dans le Ciel* et le château aux pattes de gallinacé du *Château ambulant*. Ces machines ne sont pas seulement décorées de motifs animaux ; leur design même, leur aérodynamisme ou leur mode de locomotion s'inspirent ou imitent le vivant. Le cas paroxystique est sans doute le Tombeau de Shuwa \[Figure 92\], décrit comme une architecture véritablement organique, une masse vivante et palpitante. Ici, la distinction entre artefact et organisme s'effondre presque totalement. L'architecture n'imite plus seulement le vivant, elle est (ou semble être) vivante, poussant la logique du continuum à son extrême : l'objet technique devient créature, la créature devient habitat.
 
@@ -152,13 +167,13 @@ Cette tendance à la marginalisation d’un merveilleux enclavé atteint un degr
 
 Enfin, *Le Garçon et le Héron* (2023) pousse cette logique à son apogée. Les conditions sont maximales. Le merveilleux est intériorisé comme un refuge psychologique. Seuls ceux d’une certaine lignée peuvent entendre la voix du maître de la tour. Mais cette arche elle-même est instable. L’histoire se passe pendant la guerre, donc un peu avant *Totoro*. Le monde merveilleux de la tour fonctionne comme un monde imaginaire parallèle, composé d'éléments recombinés du réel dans lequel le spectateur est initialement introduit. La ligne de séparation entre les deux mondes est assez hermétique. Exception faite du Héron médiateur, sorte de Charon qui conduit le Mahito dans cet ailleurs, les créatures merveilleuses ne peuvent pas exister en dehors. La frontière est marquée au point que si une de ces créatures passe d’un univers à l’autre, il y a une conversion immédiate : les perruches anthropomorphes et magiques qui s’échappent par la porte sont normalisées, ramenées à un état biologique réel dans un processus de métamorphose rapide. Il y a une inversion spatiale notable. Plus le protagoniste progresse, plus il s'enfonce dans les souterrains. Il ne s'agit plus d'une ascension comme dans *Le château dans le Ciel*, d'une progression linéaire horizontale comme dans *Shuna* ou *Princesse Mononoké*, mais d'un enfoncement dans les profondeurs. On comprend que ce monde a une fonction de refuge. Refuge face au traumatisme (mort de la mère, guerre, relation difficile avec la belle-mère dans un nouvel environnement amer) et à une réalité décevante, de son intégration dans la nouvelle école où il se fait harceler, à la fadeur de la nourriture. Bref, le bestiaire merveilleux est devenu une construction mentale précaire, une soupape imparfaite avec laquelle le réel ne peut plus interagir[^15]. La continuité est rompue.
 
-<!-- fig 93 | image94.jpeg | Les singes demandent aux loups le corps d'Ashitaka pour le dévorer -->
+![Les singes demandent aux loups le corps d'Ashitaka pour le dévorer](fig-093.jpg)
 
 Maintenant que cette dynamique générale est déroulée, revenons à notre corpus pour analyser plus précisément ses manifestations. Une fois ces critères établis, l'analyse comparée des principales factions animales révèle différents stades sur une pente de déclin. On peut déceler des temporalités internes à l’œuvre et s’apercevoir que chaque faction constitue une étape plus ou moins avancée d’une décadence du merveilleux. Les créatures perdent leur statut divin, elles perdent les caractéristiques magiques qui les plaçaient au-dessus du simple état biologique.
 
 Au stade le plus avancé de la sécularisation, on trouve les singes[^16]. Ils apparaissent la nuit \[Figure 93\], ce qui permet d’atténuer graphiquement leurs particularismes sous de sombres silhouettes grises et noires - ils sont tout proches de la palette chromatique du bestiaire domestique. Ils n’ont pas de chef, plus aucun *kami* à la tête de la tribu. Ils parlent une langue bâtarde, hachée, et simplifiée. Leur intelligence est diminuée, raison pour laquelle ils n’adaptent pas leur stratégie vouée à l’échec qui consiste à replanter des arbres qui sont détruits par les humains dans la foulée. En revanche, il semble difficile de dire par rapport à quoi ils sont diminués, par rapport à quel état antérieur, étant donné qu’il n’est pas montré dans le film. San fait pourtant signe vers cet état lorsqu’elle s’écrie : « Que s'est-il passé pour que la tribu des singes change ainsi ? ».
 
-<!-- fig 94 | image95.jpeg | Illustration des shōjō par Matthew Meyers pour la base de donnée [yokai.com](https://yokai.com/shoujou/?srsltid=AfmBOooJamAv8VeRaKB_YvwrYNEqdSCkPrLvkHyMe2FPt6ZQPyokL_oC) -->
+![Illustration des shōjō par Matthew Meyers pour la base de donnée [yokai.com](https://yokai.com/shoujou/?srsltid=AfmBOooJamAv8VeRaKB_YvwrYNEqdSCkPrLvkHyMe2FPt6ZQPyokL_oC)](fig-094.jpg)
 
 Leur nom dans le script japonais, *shōjō* fait écho à une famille folklorique du répertoire japonais. Le terme vient du chinois *xīng* qui signifie « vivacité »[^17]. En japonais, *shōjō* peut se traduire par « orang-outan » ou « gros buveur ». Leurs cheveux écarlates les rendent facilement reconnaissables. Ils passent leur journée sur des plages, où ils se délectent de leur ivresse, chantent, dansent et profitent de la vie ; ils sont doux et pacifiques, curieux des humains, farceurs. Dans l’ensemble donc, ce sont des créatures joviales. Soit, tout l’opposé des *shōjō* représentés par Miyazaki qui sont sombres, agressifs, bornés et spécistes. Pourquoi faire signe vers cette absence, cette perte ? Pourquoi convoquer un univers folklorique par le nom, univers que la représentation contredit totalement ? Probablement afin de marquer la perte et la détérioration. Reprendre une figure folklorique bien instituée et fortement caractérisée par un sentiment (ici, la joie) pour la déformer radicalement et lui faire exprimer l’opposé de ce sentiment dessine une trajectoire de décadence. Ces êtres merveilleux sont devenus des singes mauvais.
 
@@ -166,10 +181,13 @@ Ensuite viennent les sangliers. Okkoto apparaît survolé par des charognards, e
 
 À première vue, le clan des loups, mené par la majestueuse Moro, pourrait sembler incarner le merveilleux encore intact, la force divine farouche en pleine possession de ses moyens. Moro parle avec éloquence, elle est imposante et possède des attributs surnaturels comme ses deux queues. Elle représente la nature sauvage, indomptée et pourtant sage. Cependant, un examen plus attentif révèle que la graine de la décadence, la cause même de la sécularisation et du retour au biologique qui frappe les autres clans, a déjà commencé à germer en elle. Le signe point dans ses yeux : la sclère de Moro est rouge, injectée de la même haine qui consume les sangliers et qui anime la malédiction du *tatari-gami*. Cette haine, née de la souffrance infligée par les humains (la balle logée dans son flanc) et de la destruction de son territoire, la ronge de l'intérieur. À la racine, nous avons déjà identifié \[I.A.1\] que la haine apparaît comme la force corruptrice qui attaque l'essence même des créatures merveilleuses, le tirant vers la violence, la souffrance et, ultimement, la réification.
 
-<!-- diptyque -->
-<!-- fig 95 | image96.png | Mei découvre un.e susuwatari plus lent.e que les autres qui flotte dans les airs dans le grenier -->
-<!-- fig 96 | image97.jpeg | Les susuwatari, qui ont désormais des pattes, portent des morceaux de charbon -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Mei découvre un.e susuwatari plus lent.e que les autres qui flotte dans les airs dans le grenier](fig-095.jpg)
+
+![Les susuwatari, qui ont désormais des pattes, portent des morceaux de charbon](fig-096.jpg)
+
+{{< /figures >}}
 
 Ce schéma de transformation et de perte de statut n'est pas un cas isolé dans l'œuvre de Miyazaki, mais une tendance observable chez d'autres créatures récurrentes. Prenons l'exemple des *susuwatari*, ou noiraudes. Dans *Mon Voisin Totoro*, ce sont des esprits fugaces et inoffensifs qui peuplent les recoins oubliés, presque une manifestation de l'imagination enfantine (« comme dans mon livre d'images » dit Mei lorsque son père les désigne). Dans *Le Voyage de Chihiro*, ces mêmes entités sont contraintes au travail forcé. Elles acheminent le charbon dans la chaudière de Kamaji - elles sont intégrées au système économique des bains.
 
@@ -191,12 +209,17 @@ Les singes déclarent : « On veut sa force pour chasser humains ». Absorbe
 
 Étudions, par exemple, ce qui s’apparente aux mécanismes d’évolution des créatures, et tentons d’en abstraire un propos quant à la pensée de l’auteur. Les sangliers de Princesse Mononoké, par exemple, explicitent un processus évolutif. Okkoto déclare : « Nous sommes de plus en plus petits et de plus en plus stupides. Bientôt, nous ne serons que du vulgaire gibier ». La pression humaine les ferait rétrécir, et cette descente dans l’échelle des tailles au sein du bestiaire, on l’a vu, est souvent le signe d’une réification des créatures merveilleuses, de la perte de leur magie.
 
-<!-- planche-4 -->
-<!-- fig 97 | image98.jpeg | Les minonohashi du livre dessiné Le voyage de Shuna (1983) -->
-<!-- fig 98 | image99.jpeg | Les minonohashi de Laputa dans Le Château dans le ciel -->
-<!-- fig 99 | image100.jpeg | Les minonohashi dans le manga Nausicaä (1982-1994) -->
-<!-- fig 100 | image101.jpeg | Un minonohashi dans La forêt des Cèdres de Princesse Mononoké (1997) -->
-<!-- /planche-4 -->
+{{< figures >}}
+
+![Les minonohashi du livre dessiné Le voyage de Shuna (1983)](fig-097.jpg)
+
+![Les minonohashi de Laputa dans Le Château dans le ciel](fig-098.jpg)
+
+![Les minonohashi dans le manga Nausicaä (1982-1994)](fig-099.jpg)
+
+![Un minonohashi dans La forêt des Cèdres de Princesse Mononoké (1997)](fig-100.jpg)
+
+{{< /figures >}}
 
 Cette corrélation taille/puissance magique traverse le bestiaire et les films. Il est une espèce qui en subit chronologiquement et visuellement les effets : les *minonohashi*. C’est une espèce reparaissante, mais chaque réapparition décline les formes d’un déclin, de telle sorte que la récurrence développe en soi un propos évolutif. Dans les figures ci-dessus, on a rangé les *minonohashi* dans l’ordre chronologique d’apparition dans l’œuvre de l’animateur. Ce sont de petits mammifères fictifs, reconnaissables à leurs quatre yeux rouges, et à leur queue de castor striée de noir et de blanc. Chronologiquement, on les découvre dans *Le Voyage de Shuna* en 1983. Ils émergent d’une sorte d’océan primordial au bord du monde, que Miyazaki a rempli de créatures tirées du répertoire paléontologique \[Figure 97\]. Trois ans plus tard, dans *Le château dans le ciel*, on les retrouve au bord d’une source d’eau de Laputa. Ils ont été drastiquement réduits en taille et ressemblent davantage à de petits rongeurs \[Figure 98\]. Quelques années plus tard, vers la fin de la publication du manga Nausicaä, on les retrouve dans le sanctuaire édénique et au regard de la flore alentour, ils semblent avoir rétréci de nouveau \[Figure 99\]. En 1997, dans le film *Princesse Mononoké*, on en aperçoit un, furtivement, au cours de la séquence finale, au moment où les êtres vivants fuient l’arrivée des chasseurs déguisés en ours \[Figure 100\]. Il est à peine plus grand que les rats qui détalent à son côté, et on hésiterait presque à l’étiqueter *minonohashi* tant il semble proche des rats au côté desquels il fuit. Les *minonohashi* ont descendu toute l’échelle des tailles de l’univers miyazakien.
 
@@ -208,7 +231,7 @@ Ce mécanisme est encore mieux problématisé dans *Le Garçon et le Héron*. L'
 
 Au moment de mourir, le vieux pélican dit : « si notre espèce a été amenée dans cet enfer, c’est pour manger les *warawara* ». Autrement dit, ils ont subi une adaptation forcée dans une « mer maudite », une introduction dans un écosystème pour lequel ils étaient inappropriés. « Dans cette mer il y avait peu de poissons. Mes semblables mouraient de fin ». Ils n’ont pas réussi à s’échapper, et la dégénérescence a commencé : « Nos petits ont fini par ne plus savoir voler ». Cela rappelle le discours d’Okkoto sur la perte de puissance des sangliers de Mononoké. On peut reformuler de la manière suivante : ils semblent incapables d'intégrer les potentialités transformatrices du merveilleux ou de gravir l'échelle merveilleuse miyazakienne. Cette impasse est confirmée lorsqu’ils franchissent la porte qui les ramène au monde réel. Ce sont les seules créatures de l’autre monde dont la forme ne change pas. Ils sont restés imperméables à la magie transformatrice. Ils incarnent l'échec adaptatif. C’est l’illustration parfaite des dysfonctionnements d’un écosystème créé artificiellement, dépourvu d’auto-régulation naturelle.
 
-<!-- fig 101 | image102.png | Les perruches sont en train de cuisiner un festin -->
+![Les perruches sont en train de cuisiner un festin](fig-101.jpg)
 
 Himiko nous apprend : « le grand maître en a amené ici \[des perruches\] et elles ont proliféré ». Tout comme les pélicans, donc, elles ont été artificiellement introduites. Mais au contraire de ces derniers, elles se sont adaptées pour former une société prospère. Politiquement, cela a pris la forme d’une organisation fasciste, expansionniste, dirigée par un Duc qu’elles vénèrent. Une grande partie de leur temps d’écran consiste en des scènes de repas \[Figure 101\]. On peut supposer que leur accès à ces ressources abondantes leur a permis de se transformer progressivement en créatures merveilleuses. Mais il serait plus juste, au regard de leur apparence, de les qualifier de créatures grotesques voire monstrueuses. Elles ressemblent à des oiseaux dont l’apparence a été caricaturalement rapprochée de l’humanoïde et dont le bec est redoublé d’un groin de cochon.
 
@@ -220,13 +243,13 @@ Quoi qu’il en soit, elles ont gravi l’échelle des formes merveilleuses. Pou
 
 ### L’invisible et la réinvention des formes anciennes
 
-<!-- fig 102 | image103.jpeg | Morphologie d'un kodama de près -->
+![Morphologie d'un kodama de près](fig-102.jpg)
 
 On va commencer par dresser la généalogie de la créature pour voir comment Miyazaki l’a composée à partir du folklore. L’hypothèse est que les *kodama* créent une fracture douce avec la réalité et qu’en cela, le régime de merveilleux qu’ils instaurent n’est pas le même que celui introduit par des figures plus grandioses comme le *Shishi-gami*, les Ômus ou les *tatari-gami*.
 
 Les *kodama* de *Princesse Mononoké* sont de petits êtres blancs, ils ont un corps de bébé humanoïde. La morphologie de chaque individu est la déclinaison d’un schéma commun : un corps, et un visage où sont disposés trois orifices béants, ou plus grossièrement, deux ronds blancs sur pattes \[Figure 102\].
 
-<!-- fig 103 | image104.png | La Parade nocturne illustrée des cent démons, Toriyama Sekien, représentation d'un kodama, 1776 -->
+![La Parade nocturne illustrée des cent démons, Toriyama Sekien, représentation d'un kodama, 1776](fig-103.jpg)
 
 Miyazaki a choisi de ne pas reprendre grand-chose du folklore existant. En vérité, la première mention dans le *Kojiki* section VI d’une entité similaire, le Dieu des arbres, *Kuku-no-chi-no-kami*, n’est ni illustrée, ni généreusement décrite[^32]. Et il en va de même lorsque le mot lui-même apparaît pour la première fois dans un livre du Xe siècle, le *Wamyō Ruijushō*, *Les noms japonais des choses,* un ancien dictionnaire. Dans le *Genji Monogatari*, *Le Dit du Genji,* écrit au début du XIème siècle, et attribué à l’écrivaine Murasaki Shikibu, les *kodama* sont décrits comme des gobelins ou des lutins qui habitent dans les arbres. Une première forme est évoquée à l’écrit, mais sans illustration. À ce stade, les *kodama* sont des *kami*, et ils ne perdront ce statut pour devenir des *yōkai* qu’au cours de la période Edo (1603-1868), période à laquelle ils commencent à avoir une forme humaine. Toriyama Sekien invente l’iconographie dans son livre *Gazu Hyakki Yagyō*, *La Parade nocturne illustrée des cent démons*, compilé dans la seconde moitié du XIXème siècle. On y voit \[Figure 103\] une vieille femme courbée, elle a de longs cheveux rêches, et est enveloppée dans un *kimono*. Rien à voir avec les espiègles petits bébés de *Princesse Mononoké*.
 
@@ -236,21 +259,27 @@ L’animateur a opté pour une apparence opposée à celle choisie par Sekien. U
 
 Premièrement, l’adaptation a fui l’humain au profit de l’étrangeté. Dans sa tentative de faire de la forêt un ailleurs, l’animateur a élaboré une forme unique. On serait tenté de dire qu’elle est spontanément attachante à la vue du résultat, mais celui-ci n’est pas représentatif des étapes initiales et intermédiaires.
 
-<!-- diptyque -->
-<!-- fig 104 | image105.png | Une des premières versions des kodama aperçues dans des photogrammes du documentaire *How Princess Mononoke was Born* (2001) -->
-<!-- fig 105 | image106.png | Une des premières versions des kodama aperçues dans des photogrammes du documentaire *How Princess Mononoke was Born* (2001) -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Une des premières versions des kodama aperçues dans des photogrammes du documentaire *How Princess Mononoke was Born* (2001)](fig-104.jpg)
+
+![Une des premières versions des kodama aperçues dans des photogrammes du documentaire *How Princess Mononoke was Born* (2001)](fig-105.jpg)
+
+{{< /figures >}}
 
 On voit que les traits du *kodama* sont moins arrondis et moins souples \[Figure 104\]. L’expression est moins rassurante. Leur regard écarquillé, et leur sclère teintée de rouge à la manière de Moro ne les placent pas autant en marge des autres créatures. Ils ressemblent à des tarsiers des Philippines et leur présence inquiète[^34]. Dans la seconde esquisse, Miyazaki a accentué leur aspect humanoïde. Ils n’ont plus des corps de bébés mais d’adolescents élancés \[Figure 105\].
 
-<!-- fig 106 | image107.jpeg | Illustration stylisée d'une tête d'extraterrestre, sticker -->
+![Illustration stylisée d'une tête d'extraterrestre, sticker](fig-106.jpg)
 
 Leurs formes plus en longueur rappellent la représentation des aliens petits hommes blancs dans la culture pop \[Figure 106\]. Cela n’est pas étonnant si on maintient que l’intention était de dépayser et de soumettre un visuel profondément mystérieux qui évoque une origine spatio-temporelle lointaine et non-identifiable.
 
-<!-- diptyque -->
-<!-- fig 107 | image108.png | Extrait d'une planche de *Mud Men* (1981) de Daijirō Morohoshi, tiré de *Sur la piste de Princesse Mononoké* de Laura <span class="smallcaps">Montero Plata</span>, Paris : Ynnis éditions, 2023 -->
-<!-- fig 108 | image109.jpeg | Daijirō Morohoshi au milieu de la tribu des Mud Men d'Océanie à Asaro en Papouasie-Nouvelle-Guinée -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Extrait d'une planche de *Mud Men* (1981) de Daijirō Morohoshi, tiré de *Sur la piste de Princesse Mononoké* de Laura <span class="smallcaps">Montero Plata</span>, Paris : Ynnis éditions, 2023](fig-107.jpg)
+
+![Daijirō Morohoshi au milieu de la tribu des Mud Men d'Océanie à Asaro en Papouasie-Nouvelle-Guinée](fig-108.jpg)
+
+{{< /figures >}}
 
 Enfin, si on remonte plus encore en amont, dans le manga *Mud Men* (1981) de Daijirō Morohoshi on trouve une des inspirations visuelles de l’animateur. On voit un personnage qui a tout de l’humain si ce n’est la sorte de masque monstrueux et grimaçant qui remplace son visage \[Figure 107\]. Même si le masque est composé en suivant le même principe que celui du visage des *kodama*, l’impression diffère grandement. Sur la planche choisie, la présence discrète, et dans un coin semble prédatrice par contraste avec le visage clair de la jeune fille qui n’a pas encore remarquer cette apparition. En fait, l’auteur de *Mud Men* a repris l’apparence des masques des membres de la tribu du même nom lors d’un voyage à Asaro en Papouasie-Nouvelle-Guinée \[Figure 108\].
 
@@ -296,7 +325,7 @@ Dans sa dernière œuvre, *Le Garçon et le Héron* (2023), l'introduction du sp
 
 Si l’auteur développe des lois universelles au sens où elles régissent plusieurs de ses mondes imaginaires, on peut parler de cosmologie, au sens de grandes lois sur lesquelles est fondé l’ordonnancement de son monde (à l’échelle de toute son œuvre). À ce titre, le mécanisme évolutif n’est pas le seul à intégrer les lois de plusieurs films. Miyazaki met en scène à deux reprises un mythe des origines de la vie par l’intermédiaire du petit bestiaire, du petit peuple merveilleux : les *kodama* et les *warawara*.
 
-<!-- fig 109 | image110.jpeg | Eboshi tient la tête du Shishi-gami qu'elle vient de décapiter, et les kodama pleuvent sans vie -->
+![Eboshi tient la tête du Shishi-gami qu'elle vient de décapiter, et les kodama pleuvent sans vie](fig-109.jpg)
 
 Dans *Princesse Mononoké*, Ashitaka, lors de sa première rencontre avec un *kodama*, dit à un bouvier des Forges : « \[Leur présence\] est un signe que la forêt est en bonne santé ». Pour le confirmer par la réciproque, au moment où la forêt est au plus mal, c’est-à-dire au moment où le *Shishi-gami* est décapité par Dame Eboshi, il pleut des *kodama* sans vie \[Figure 109\]. Leur chute est d’autant plus pathétique qu’elle n’est pas liée à la gravité, elle est lente, ils coulent le long de l’écran et elle n’est arrêtée que par leur liquéfaction dans le sol. Hélène Vial retrouve une image analogue de la connexion des petites entités à la forêt dans son ensemble dans les *Métamorphoses* d’Ovide, à ceci près que le résultat est exactement opposé à celui du dénouement de *Princesse Mononoké*[^40]. Le roi Éaque rêve que son royaume soit aussi peuplé et aussi vigoureux que le royaume des fourmis de l’île d’Égine. Il est écrit au livre VII, 634-642 :
 
@@ -304,12 +333,15 @@ Dans *Princesse Mononoké*, Ashitaka, lors de sa première rencontre avec un *ko
 
 Le parallèle est riche entre l’épisode de la naissance des Myrmidons, et celui de la mort des *kodama*. Dès que le *Shishi-gami* est décapité, le ciel s’obscurcit immédiatement ; dans le texte « la nuit a déployé ses voiles ». De même, Ovide fait écho à un paragraphe précédent où le chêne frémissait, on repense chez Miyazaki à la scène où les *kodama* plein de clameurs enthousiastes accueillent et célèbrent la venue du *deidarabotchi*, et où les arbres sont comme secoués de spasmes. Mais si l’encadrement du phénomène présente des similitudes chez Miyazaki et chez Ovide, à la fin, les conséquences s’opposent. Dans un cas il s’agit d’une génération : des hommes-fourmis naissent ; dans l’autre, les esprits de la forêt meurent. En ce qui nous concerne, il s’agissait seulement de montrer que ces deux conclusions opposées se rejoignent dans le lien qu’entretient ce petit peuple avec l’âme d’une forêt dans son ensemble. Leur vitalité est connectée à celle de l’ensemble de la forêt. Voilà un développement qui enrichit notre propos précédent sur les unités sentientes et la nature vitaliste.
 
-<!-- diptyque -->
-<!-- fig 110 | image111.png | Les warawara montent au ciel en spirale. Photogramme extrait du film Le Garçon et le Héron -->
-<!-- fig 111 | image112.jpeg | Les kodama grimpent à la cime des Cèdres pour assister à la venue du Deidarabotchi -->
-<!-- /diptyque -->
+{{< figures >}}
 
-<!-- fig 112 | image113.png | Les susuwatari s'envolent au ciel le long du grand camphrier de Totoro -->
+![Les warawara montent au ciel en spirale. Photogramme extrait du film Le Garçon et le Héron](fig-110.jpg)
+
+![Les kodama grimpent à la cime des Cèdres pour assister à la venue du Deidarabotchi](fig-111.jpg)
+
+{{< /figures >}}
+
+![Les susuwatari s'envolent au ciel le long du grand camphrier de Totoro](fig-112.jpg)
 
 On a dit cosmologie, mais l’auteur met aussi en scène une cosmogonie de la vie, au sens d’un récit mythique qui propose une représentation des origines de la vie – toujours via ces petits peuples. Les *kodama*, on l’a dit, sont des jeunes âmes, des expressions premières de la conscience sylvestre, des manifestations de la puissance génésique de la nature. Les *warawara* (*Le Garçon et le Héron*, 2023) semblent assumer une même fonction. Kiriko les introduit comme un état des âmes des créatures vivantes de notre monde avant leur incarnation. Ils représentent un état antérieur à la différentiation des êtres, une vie homogène gaie (ils portent cette qualité directement dans leur nom, qui signifie *rire*[^42].) et innocente. En donnant forme à ces deux espèces de petits peuples, Miyazaki donne forme à un état primordial des formes de vie de son bestiaire. Afin de représenter cette sorte de mythe des origines, il utilise une image récurrente, celle de l’ascension (en spirale). Une fois au ciel du monde imaginaire souterrain \[Figure 110\], une fois à la cime des cèdres \[Figure 111\]. Dans son dernier film, ils s’élèvent en mimant la structure d’une spirale à double hélice qui rappelle la structure de l’ADN[^43], forme qui redouble leur statut d’unité primaire de vie potentielle. On retrouve un schéma similaire dans *Mon voisin Totoro* au moment où les *susuwatari* s’envolent dans le ciel au-dessus de la forêt, mais aucun autre élément ne vient alimenter l’idée que ces petits êtres jouent également un rôle à l’origine des formes de vie de leur univers, donc on ne s’avancera pas davantage. Toujours est-il qu’au sein du bestiaire, les entités du petit peuple sont des « bio-indicateurs »[^44] du niveau de vitalité des écosystèmes fictionnels.
 
@@ -319,7 +351,7 @@ Pourtant, à l’issue d’un premier visionnage, ce n’est pas ce qui saute au
 
 En matière de petites scènes comiques, dans *Mon voisin Totoro*, il y a les *susuwatari*, des boules de suie qui vivent en groupe dans les recoins des maisons abandonnés ; on les retrouve dans le *Voyage de Chihiro*, cette fois-ci magiquement créées pour servir de main d’œuvre au bon fonctionnement des Bains ; dans le *Garçon et le Héron*, on découvre les *warawara.* Les *kodama* de *Princesse Mononoké* font partie de ce petit peuple comique. Alors qu’Ashitaka, Yakkuru et les bouviers s’enfoncent dans la forêt, les *kodama* les épient curieusement et animent les marges des plans, tout en les guidant. Ils font des cabrioles et ils sautillent à tout-va. Dans leur attirail de gentils farceurs, arrêtons-nous sur leurs imitations.
 
-<!-- fig 113 | image114.png | Les kodama miment moqueusement Ashitaka qui transporte difficilement un habitant des Forges blessé sur son dos -->
+![Les kodama miment moqueusement Ashitaka qui transporte difficilement un habitant des Forges blessé sur son dos](fig-113.jpg)
 
 Le *kodama* qui guide le convoi s’arrête de temps à autre et joue l’épuisement, sans perdre son sourire, pour se moquer d’un Ashitaka essoufflé par la charge du blessé qu’il transporte dans ce chemin escarpé. Un duo mime la scène \[Figure 113\] : un premier *kodama* en porte un second, en tirant une mine abattue qui ne leur est pas familière, taquinant un Ashitaka dans la difficulté. On s’y arrête, car Miyazaki semble avoir détourné une propriété traditionnelle du *kodama*. En effet, dans les textes, il est fréquent que le mot *kodama* soit remplacé par un équivalent : *yama-biko* qui signifie *écho de la montagne*[^46]. L’écho serait en réalité le murmure des *kodama* qui répèteraient les mots des voyageurs en riant. Mais, ayant fait le choix de ne pas les doter d’un langage verbal, l’animateur a transformé l’écho sonore du folklore en un écho visuel autrement plus drôle : les *kodama* miment outrageusement tout ce qu’ils voient. Les petites créatures ont un comportement enfantin et candide qui rappelle l’idée d’une nature joyeuse.
 
@@ -333,29 +365,41 @@ Si nos analyses précédentes sur la matérialité des éléments, la texture so
 
 Le phénomène du personnage reparaissant a longuement été étudié en littérature, notamment dans l'œuvre de Balzac. À partir du *Père Goriot*, l'auteur fait circuler une troupe de plus de quatre cents personnages pour faire de ses nombreux romans « un seul livre sans limites »[^49]. Il a été plus récemment théorisé pour décrire ce qui a été nommé le *Star System* d’Osamu Tezuka, c’est-à-dire la manière dont certains personnages reviennent d’un manga à l’autre avec le même design, mais de nouveaux costumes[^50]. Chez Miyazaki, cette logique de réemploi littéral ne s'applique pas aux humains (bien que des archétypes physionomiques persistent : la vieille femme sage/sorcière, le jeune homme ingénu, etc), mais elle est frappante chez les créatures. Une observation attentive révèle que certaines entités semblent traverser les frontières diégétiques. Elles ignorent la clôture des récits. Il ne s'agit pas ici de simples clins d'œil (*cameos*) destinés à gratifier l'érudition du spectateur. La créature ne semble pas « jouer » un rôle différent d'un film à l'autre ; on dira plutôt qu’elle persiste biologiquement. Elle survit à la fin d'un film pour réapparaître dans un autre, témoignant de la possibilité d'un méta-monde unifié par une histoire évolutive commune : une phylogenèse imaginaire, une généalogie des espèces créées. On peut alors considérer le bestiaire comme la carotte glaciaire grâce à laquelle on peut tenter de relier ces univers entre eux.
 
-<!-- diptyque -->
-<!-- fig 114 | image115.png | Teto lèche le doigt de Nausicaä qu'il vient de mordre jusqu'au sang au moment de leur première rencontre -->
-<!-- fig 115 | image116.jpeg | Teto sur l'épaule gauche du robot gardien-jardinier de Laputa -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Teto lèche le doigt de Nausicaä qu'il vient de mordre jusqu'au sang au moment de leur première rencontre](fig-114.jpg)
+
+![Teto sur l'épaule gauche du robot gardien-jardinier de Laputa](fig-115.jpg)
+
+{{< /figures >}}
 
 Le cas le plus emblématique est celui du renard-écureuil (*kitsune-risu*). Cette chimère, hybride au pelage rayé brun et orange et aux yeux verts, fusionne la morphologie du petit mammifère fouisseur, la queue touffue de l'écureuil et les oreilles du fennec. Elle révèle un trait d'union entre *Nausicaä de la Vallée du Vent* (1984) et *Le Château dans le ciel* (1986). L'analyse comparée de son statut révèle bien plus qu'une répétition de design ou un simple choix de production lié à la vente de peluches : elle suggère une mutation profonde du rapport à l’animal entre les deux univers filmiques. Dans *Nausicaä*, la créature est nommée Teto, et elle joue un rôle dramatique central. La séquence de sa rencontre avec l'héroïne s'apparente à un rituel de sang. Lorsque le maître Yupa offre l'animal sauvage à Nausicaä, celui-ci, terrorisé, mord violemment le doigt qui se tend vers lui. La réaction de Nausicaä définit l'éthique miyazakienne : elle accepte la douleur, laisse le sang couler et apaise l'animal. Cette morsure est, pour ainsi dire, un acte de langage : il signale que l'animal est un sujet. Le pacte qui se scelle est une alliance. Teto, individualisé par son nom, devient un compagnon spirituel indéfectible qui ne quitte plus l'épaule de l'héroïne. Or, lorsque nous retrouvons cette exacte espèce dans *Le Château dans le ciel* deux ans plus tard, le contexte écologique a changé. Le cinéaste, encore plongé dans l'univers de la Vallée du Vent via la publication du manga, transfère la créature mais modifie son statut ontologique, c'est-à-dire qu'il change sa nature. Les renards-écureuils prolifèrent désormais dans les jardins suspendus de Laputa et s'ébattent sur les épaules du robot-jardinier. Ici, ils ne sont plus des individus nommés, mais une population, un détail du décor paradisiaque. Ils ne mordent plus car, dans cette utopie préservée de la souillure humaine, ils ont perdu leur peur, et par là même, leur densité caractérielle.
 
-<!-- diptyque -->
-<!-- fig 116 | image117.jpeg | Sheeta et Pazu parcourent un livre illustré où on voit un personnage qui rappelle l'être bleu de la prophétie de Nausicaä [Figure 117] -->
-<!-- fig 117 | image118.png | Le bas-relief textile où est représentée la prophétie de Nausicaä -->
-<!-- /diptyque -->
+{{< figures >}}
 
-<!-- diptyque -->
-<!-- fig 118 | image119.png | Image de la tapisserie du générique de Nausicaä où un des vaisseaux volant ressemble à Laputa -->
-<!-- fig 119 | image120.jpeg | Sheeta et Pazu découvrent une image de Laputa dans un livre illustré -->
-<!-- /diptyque -->
+![Sheeta et Pazu parcourent un livre illustré où on voit un personnage qui rappelle l'être bleu de la prophétie de Nausicaä [Figure 117]](fig-116.jpg)
+
+![Le bas-relief textile où est représentée la prophétie de Nausicaä](fig-117.jpg)
+
+{{< /figures >}}
+
+{{< figures >}}
+
+![Image de la tapisserie du générique de Nausicaä où un des vaisseaux volant ressemble à Laputa](fig-118.jpg)
+
+![Sheeta et Pazu découvrent une image de Laputa dans un livre illustré](fig-119.jpg)
+
+{{< /figures >}}
 
 Cette continuité biologique est renforcée par de troublants échos iconographiques qui suggèrent que les deux films partagent une même histoire ancienne. Dans le générique de *Nausicaä*, une tapisserie dépeint l'histoire de l'humanité perdue : on y aperçoit clairement une île volante, sorte d'arche semblable à Laputa, dont la chute précipite le cataclysme.
 
-<!-- diptyque -->
-<!-- fig 120 | image121.jpeg | Nausicaä enfant, des fleurs à la main, marche dans un champ de blé -->
-<!-- fig 121 | image122.jpeg | Sheeta a un souvenir d'enfance dans lequel elle pleure au milieu d’une steppe jaune balayée par le vent -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Nausicaä enfant, des fleurs à la main, marche dans un champ de blé](fig-120.jpg)
+
+![Sheeta a un souvenir d'enfance dans lequel elle pleure au milieu d’une steppe jaune balayée par le vent](fig-121.jpg)
+
+{{< /figures >}}
 
 De même, les deux récits sont hantés par une image identique, issue du conte *La princesse qui aimait les insectes* : le rêve de la jeune fille dans un champ de blé doré. Nausicaä, dans son songe, revit un souvenir d'enfance où elle protégeait un bébé Omu dans ces champs ; Sheeta, emprisonnée, se remémore une séquence visuellement similaire[^51]. Ces correspondances visuelles permettent de tisser un lien organique : Laputa serait le vestige de la civilisation industrielle mythique dont l'effondrement a engendré le monde toxique de Nausicaä. Cette espèce de petite taille serait le témoin invariable de cette trajectoire civilisationnelle.
 
@@ -366,6 +410,8 @@ La continuité transfilmique repose également sur le « petit peuple » avec le
 Enfin, il convient d'aborder la clé de voûte de cette architecture, celle qui lie *Princesse Mononoké* à *Mon Voisin Totoro*. Cette connexion, longtemps débattue sur les forums de passionnés, repose sur l'hypothèse d'une spéciation historique, où une espèce se serait transformée pour en donner une autre : le *kodama* serait la forme ancestrale du Totoro. Cette théorie n'est pas qu'une vue de l'esprit. Elle a été prudemment confirmée par la production elle-même. Toshio Okada rapporte que c’est l’animatrice Makiko Futaki qui a suggéré à Miyazaki d'ajouter un dernier *kodama* à la fin du film, en lui demandant : « Est-ce qu’on peut dire que ce *kodama* est Totoro ? ». Une idée que le réalisateur a immédiatement adoptée[^53]. Si l'on suit cette logique, les Totoros vus en 1988 sont des *kodama* à un stade d'évolution ultérieur. Cette théorie se heurte à une friction chronologique : on apprend dans un album officiel publié à la suite du film que le Roi de la Forêt serait né au VIIe siècle, soit bien avant l'époque de *Princesse Mononoké*[^54]. En conséquence, si *Princesse Mononoké* se déroule durant l'ère Muromachi (1336-1573), Totoro ne peut pas être le dernier *kodama* perçu dans le film. Mais ces détails comptent moins que la cohérence symbolique que cette filiation instaure. Pour survivre à la mort du grand Dieu-Cerf et à la sécularisation du monde, les esprits ont dû s'adapter. Ils ont perdu leur translucidité spectrale pour acquérir de la fourrure et de la rondeur ; ils sont passés du statut d'esprit élémentaire à celui de mammifère magique. Cette transformation traduit un changement de régime complet, un changement de régime théologique. Dans *Princesse Mononoké*, la nature est transcendante, lointaine et effrayante. Les *kodama* forment une insouciante masse impersonnelle qui observe le drame humain. C’était le temps où la nature inspirait une terreur sacrée. Des siècles plus tard, la nature est devenue immanente, et bienveillante. Totoro est un voisin, il est individualisé et doux. C'est le temps du charme magique.
 
 La suggestion de la continuité entre les esprits de la forêt des deux films suggère une domestication progressive du sacré ; elle produit un sens. La continuité biologique du bestiaire, validée par les créateurs eux-mêmes, devient une preuve matérielle de l'unité temporelle de l'œuvre ghiblienne. Le bestiaire ne sert pas seulement à peupler l'espace ; il contribue à structurer le temps long du mythe (Partie III).
+
+*Sauf mention contraire, les images tirées des films et des mangas de Hayao Miyazaki sont © Studio Ghibli.*
 
 [^1]: Réification : transformer une idée ou un être vivant en chose inerte.
 

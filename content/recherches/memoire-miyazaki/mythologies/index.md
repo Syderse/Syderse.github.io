@@ -97,7 +97,7 @@ Comme annoncé, la fusion des deux *kami* des deux versions du *Kojiki* et du *N
 
 #### L’affrontement de Minamoto no Yorimitsu et de la tsuchi-gumo dans Le Dit des Heike (XIIIe siècle)
 
-<!-- fig 122 | image123.jpeg | Rouleau illustrant l’affrontement entre Minamoto no Yorimitsu et une *Tsuchi-gumo*, attribué à Tosa Nagataka, XIVème siècle -->
+![Rouleau illustrant l’affrontement entre Minamoto no Yorimitsu et une *Tsuchi-gumo*, attribué à Tosa Nagataka, XIVème siècle](fig-122.jpg)
 
 Le premier mythe raconte l'affrontement entre Minamoto no Yorimitsu, l'un des quatre guerriers légendaires de la période Muromachi, et la *tsuchi-gumo* \[Figure 122\]. On retrouve cette légende dans *Le Dit des Heike*, un texte médiéval de littérature guerrière compilé au XIIIe siècle[^30]. Voici l’extrait où le Minamoto no Yorimitsu et son compagnon Tsuna aperçoivent le monstre pour la première fois :
 
@@ -115,7 +115,7 @@ Le second mythe de référence pour la *tsuchi-gumo* appartient à la famille fo
 
 > Du haut du mont Mikani, le guerrier aperçoit deux énormes lumières qui se dirigent vers lui : ce sont les yeux du mille-pattes. Hidesato tira trois flèches jusqu'à ce que les lumières s'éteignent et que la bête meure En levant les yeux vers le mont Mi*kami* il vit deux ou trois mille torches flamboyantes \[les pattes de la bête\] descendre du haut du mont Hira. Elles roulaient et se balançaient comme si la montagne elle-même était en effervescence[^37].
 
-<!-- fig 123 | image124.png | Le tatari-gami dévale le flanc de la montagne en poursuivant Ashitaka et détruit tout sur son passage -->
+![Le tatari-gami dévale le flanc de la montagne en poursuivant Ashitaka et détruit tout sur son passage](fig-123.jpg)
 
 Outre les motifs récurrents de la taille, des yeux lumineux et de la multiplicité des appendices, un détail crucial apparaît : « l'effervescence » de la montagne elle-même. Miyazaki semble opérer ici une transposition cinétique de cette description textuelle. Lors de la charge du *tatari-gami* \[Figure 123\] la caméra tremblante et la dévastation de la végétation le long de la pente traduisent visuellement la mise en mouvement du paysage par la fureur du monstre.
 
@@ -123,10 +123,13 @@ Enfin, la modalité d’exécution de l’être l’hybride est presque la même
 
 > Lorsque la créature fut à portée, il tendit son arc de toutes ses forces et tira sur ce qui semblait être le milieu de son front. Les deux ou trois mille torches qu'il avait vues s'éteignirent toutes en même temps. \[…\]. Puisque le monstre avait été aussi puissant, Hidesato se demanda s'il ne chercherait pas un jour à se venger [^38].
 
-<!-- diptyque -->
-<!-- fig 124 | image125.png | La première flèche décochée par Ashitaka plante l'œil rouge du tatari-gami -->
-<!-- fig 125 | image126.jpeg | La seconde flèche d'Ashitaka se plante entre les deux yeux de Nago -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![La première flèche décochée par Ashitaka plante l'œil rouge du tatari-gami](fig-124.jpg)
+
+![La seconde flèche d'Ashitaka se plante entre les deux yeux de Nago](fig-125.jpg)
+
+{{< /figures >}}
 
 Pour être précis, Ashitaka tire d’abord dans un des yeux du monstre \[Figure 124\], puis, comme dans le récit épique, entre les deux yeux de Nago, ce qui le délivre de la gangue maudite \[Figure 125\]. Les deux yeux brasillants du *tatari-gami* s'éteignent instantanément, puis Nago perd la vie lentement. Cependant, là où le texte se conclut sur la crainte d’une vengeance, l’anime commence par la transmission d’une malédiction physique qui concrétise le présage du *kami* : « Vous allez goûter ma souffrance et ma haine ».
 
@@ -142,14 +145,17 @@ Cet imbroglio sémantique et historique ne semble pas fortuit. Il réinsère les
 
 Cette complexité est au cœur de Princesse Mononoké, où la guerre oppose les esprits de la forêt, menés par le duo San et Moro, au village des Forges (Tatara-ba) de Dame Eboshi. Plutôt que de présenter un conflit manichéen, Miyazaki ancre les deux factions dans une origine mythologique commune, celle de la déesse Kanayago. Nous posons l'hypothèse que cette hybridation des sources est une stratégie narrative et visuelle délibérée visant à mettre en forme l'impasse éthique (environnementale) décrite dans la citation ci-dessus, et à déconstruire les oppositions simplistes.
 
-<!-- fig 126 | image127.png | La tête de Moro s'élance dans les airs pour dévorer Dame Eboshi -->
+![La tête de Moro s'élance dans les airs pour dévorer Dame Eboshi](fig-126.jpg)
 
 Le village des Forges est peuplé par les Tatara, nom qui désigne historiquement la pratique et le lieu de la sidérurgie japonaise[^46]. La déesse tutélaire de cette industrie est Kanayago, descendue du panthéon shintō pour disséminer les techniques sidérurgiques dans la province d'Izumo. Un détail de sa légende est fondamental : Kanayago hait les loups (*yama-inu*), car un membre de l’espèce l'aurait jadis dévorée. Miyazaki transpose ce mythe dans la confrontation finale entre Moro et Dame Eboshi \[Figure 126\]. La tête de la déesse-louve se détache de son corps pour sectionner le bras d'Eboshi, dirigeante des Forges et avatar de Kanayago. Notons que dans le film, c’est la balle tirée d’Eboshi qui conduit lentement Moro à la mort. Elles se sont entre-détruites.
 
-<!-- diptyque -->
-<!-- fig 127 | image128.png | Extrait du documentaire *How Princess Mononoke was Born*, réalisé par Toshio Uratani -->
-<!-- fig 128 | image129.jpeg | San est à califourchon sur le dos de Moro, dans la même position que Kanayago sur sa monture -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Extrait du documentaire *How Princess Mononoke was Born*, réalisé par Toshio Uratani](fig-127.jpg)
+
+![San est à califourchon sur le dos de Moro, dans la même position que Kanayago sur sa monture](fig-128.jpg)
+
+{{< /figures >}}
 
 Parallèlement, Miyazaki utilise l'iconographie traditionnelle de Kanayago comme modèle direct pour le duo adverse. La déesse est souvent représentée à califourchon sur un renard blanc à deux queues et on sait grâce au documentaire *How Princess Mononoke was Born* (2001) que Miyazaki a étudié ces représentations \[Figure 127\]. La reprise a des allures de citation directe \[Figure 128\] : la posture, la direction du regard, le bâton de la déesse/la lance de San, et surtout la monture - un grand quadrupède blanc à deux queues - créent une homologie visuelle et compositionnelle.
 
@@ -202,13 +208,13 @@ Miyazaki a replacé l’histoire au Japon, mais c’est toujours une évolution 
 
 Du reste, on peut s’arrêter sur quelques points plus précis de la réécriture et de l’adaptation de ce mythe en animation par Miyazaki.
 
-<!-- fig 129 | image130.png | *Photogramme du moment où la seconde balle de dame Eboshi atteint le cou du Shishi-gami alors qu'il entame sa transformation en Deidarabotchi* -->
+![*Photogramme du moment où la seconde balle de dame Eboshi atteint le cou du Shishi-gami alors qu'il entame sa transformation en Deidarabotchi*](fig-129.jpg)
 
 > Gilgamesh, en entendant son cher ami, a repris ses esprits. Il hurla, souleva sa gigantesque hache, la balança, la planta dans le cou d'Humbaba, le sang jaillit, la hache mordit à nouveau la chair et les os, le monstre chancela, ses yeux roulèrent, et au troisième coup de hache, il bascula comme un cèdre et s'écrasa sur le sol[^65].
 
 Tout d’abord, Miyazaki a refusé le combat héroïque et le registre épique. Certes, comme Humbaba, le *Shishi-gami* est tué en plusieurs coups : la première balle le traverse mais ne lui arrache qu’un sourire. La seconde l’atteint à un moment de vulnérabilité et le décapite, « le sang jaillit ». Mais la seule riposte du *Shishi-gami*, si on peut appeler cela une riposte, a lieu lorsqu’il tente d’empêcher le tir de Dame Eboshi en obstruant son arme avec des végétaux[^66]. Ce sont les autres *kami*, Moro et Okkoto qui ont assumé la fonction guerrière de la nature, et qui ont mené la guerre. L’Esprit de la Forêt se maintient tout du long dans une attitude de contemplation passive, il est tenu hors du cycle de la haine et de la violence. Dans l'épopée sumérienne, tuer Humbaba est un exploit héroïque qui permet de civiliser le monde et de bâtir Uruk. C'est la victoire de la culture sur la nature sauvage. Dans *Mononoké*, le meurtre du *Shishi-gami* est une catastrophe, une amputation ontologique, un régicide qui ne produit que de la boue stérile.
 
-<!-- fig 130 | image131.png | L'instant qui suit la décapitation du Shishi-gami, une boule noire et visqueuse sort de son corps qui se défait mollement -->
+![L'instant qui suit la décapitation du Shishi-gami, une boule noire et visqueuse sort de son corps qui se défait mollement](fig-130.jpg)
 
 Par rapport à ce que nous disions dans la partie précédente sur le fait d’incarner les créatures jusqu’aux intestins, on est ici étonné que Miyazaki n’en ait pas profité, contrairement au récit mésopotamien, pour faire jaillir les entrailles du *kami*.
 
@@ -216,7 +222,7 @@ Par rapport à ce que nous disions dans la partie précédente sur le fait d’i
 
 Au contraire, le corps du *kami* tombe comme tombe un costume \[Figure 130\]. L’animateur n’a cette fois-ci pas choisi d’incarner l’être sacré dans une matérialité organique. Jusqu’au bout, il maintient sa texture éthérée.
 
-<!-- fig 131 | image132.png | Ashitaka ouvre la boîte métallique qui contenait la tête du Shishi-gami -->
+![Ashitaka ouvre la boîte métallique qui contenait la tête du Shishi-gami](fig-131.jpg)
 
 Quoi qu’il en soit, ni l’image de la tête du Dieu-Cerf inerte dans les mains de Dame Eboshi \[Figure 109\], ni son apparence livide, sans couleurs \[Figure 131\] au moment où Ashitaka récupère la tête, ne font écho aux « horribles yeux rouges au regard fixe » de la créature qui a fraîchement perdu la vie. Là encore, Miyazaki a davantage choisi, dans sa caractérisation du *kami*, de ne pas composer un démon, un hybride monstrueux. Cela ne l’empêche pas, en revanche, d’enclencher un cataclysme.
 
@@ -226,7 +232,7 @@ Le ruissellement du sang du gardien dans la vallée qu’il protégeait prend de
 
 ### Le *Shishi-gami* : figure du syncrétisme
 
-<!-- fig 132 | image133.jpeg | Vue de profil du Shishi-gami, alors qu'il est en marge de la discussion entre les loups et les sangliers -->
+![Vue de profil du Shishi-gami, alors qu'il est en marge de la discussion entre les loups et les sangliers](fig-132.jpg)
 
 Pour terminer cette étude de l’Esprit de la forêt, il est indispensable de se confronter pleinement à la complexité de la créature inventée par Miyazaki. Cette dernière polarise la tension entre le particulier et l’universel. Elle est le fruit d’une certaine pratique du syncrétisme qui révèle l’aspiration de l’auteur à fragiliser la rhétorique nationaliste sur l’homogénéité culturelle japonaise. Plus que jamais, malgré la hauteur de cette ambition, on constate l’aspect de *bricolage mythologique*, de fabrique artisanale dont procède une part du bestiaire de l’auteur. Deux conditions étaient réunies pour permettre à Miyazaki de donner à forme à cet être multiculturel. La première relève de la plasticité du shintoïsme.
 
@@ -242,39 +248,45 @@ Cette soupape, cette respiration, lui a permis de surmonter son rejet du fonds c
 
 Cependant, comme le précise cette dernière déclaration, il conserve une grande marge d’indépendance par rapport aux emprunts. Il semble que ce déclic soit en partie à l’origine de la forme culturellement agglutinante du *Shishi-gami*. Sans plus tourner autour du pot, analysons cette forme.
 
-<!-- fig 133 | image134.jpeg | Figure babylonienne en terre cuite représentant le démon Humbaba, -2004 / -1595, découvert en Irak -->
+![Figure babylonienne en terre cuite représentant le démon Humbaba, -2004 / -1595, découvert en Irak](fig-133.jpg)
 
-<!-- fig 134 | image36.jpeg | Le Kaimeijū dans *Mud Men* (1981) de Daijiro Moroboshi -->
+![Le Kaimeijū dans *Mud Men* (1981) de Daijiro Moroboshi](fig-134.jpg)
 
 Commençons par le visage humain du *kami*. Humbaba, l’esprit gardien de la Forêt des Cèdres dans L’Épopée de Gilgamesh est parfois représenté sous forme humaine \[*Figure 133*\]. Le manga *Mud Men* (1981) de Daijiro Moroboshi, représente également un hybride avec des attributs humains, notamment le visage. Cette comparaison est une porte d’entrée vers de possibles emprunts aux corpus chinois. Le Kaimeijū \[Figure 134\], parfois appelé bête de Kaiming, est une créature divine décrite dans le *Livre des monts et des mers*, un compendium de données géographiques et de mythes de l’Antiquité chinoise[^72]. Voilà un premier lien établi avec une référence extra-nippone. On l’avait dit lors de notre étude de l’anthropomorphisme : la bête a un corps de tigre, ainsi qu’un visage humain entouré d’autres petits visages humains. Elle partage avec le *Shishi-gami* non seulement une morphologie déconcertante, mais aussi une fonction analogue de gardien : il protège la colline de Kunlun, capitale terrestre du Divin Empereur.
 
 Ce rapprochement suggère l’appartenance du *Shishi-gami* à la famille des *kirin*, des créatures composites fabuleuses issues de la mythologie chinoise. En effet, le *kirin* a généralement le corps d’un cerf, et la queue d’un bœuf. Celle du Dieu-Cerf ressemble à une queue de bélier. Cette créature est également riche en couleurs, son pelage comporte souvent des nuances de bleu, de rouge, de jaune et de blanc. Le *kirin* est l’incarnation de l’harmonie. Sa démarche est régulière, il ne fait pas un pas sans avoir regardé auparavant où il va mettre le pied et ne détruit rien sous son sabot[^73]. Pareillement, le *Shishi-gami* est d’une quiétude sans faille. Il paraît si léger et régulier qu’il peut marcher sur l’eau \[Figure 132\].
 
-<!-- diptyque -->
-<!-- fig 135 | image135.png | Planche de *Mud Men* où les protagonistes fuient l'apparition d'un géant -->
-<!-- fig 136 | image136.gif | Le Shishi-gami avance sous sa forme de deidarabotchi vers le cœur de la forêt -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Planche de *Mud Men* où les protagonistes fuient l'apparition d'un géant](fig-135.jpg)
+
+![Le Shishi-gami avance sous sa forme de deidarabotchi vers le cœur de la forêt](fig-136.webp)
+
+{{< /figures >}}
 
 Mais peut-être serait-il plus avisé de chercher du côté de l’Océanie étant donnée le nombre de reprises de *Mud Men* qui ont été identifiées. Par exemple, on retrouve l’imagerie de la \[Figure 135\] où un géant masqué qui surplombe une forêt s’avance frontalement vers le spectateur dans la \[Figure 136\] où le Deidarabotchi marche frontalement vers la caméra simulée. Tous deux ont le corps parcouru de marques et d’arabesques.
 
-<!-- diptyque -->
-<!-- fig 137 | image137.png | Représentation de Kokopelli dans le jeu de plateau du même nom, dessin de Markus Erdt, publié par Queen Games, 2021 -->
-<!-- fig 138 | image138.gif | Le Dieu-Cerf sous sa forme gigantesque de deidarabotchi, vue de profil -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Représentation de Kokopelli dans le jeu de plateau du même nom, dessin de Markus Erdt, publié par Queen Games, 2021](fig-137.jpg)
+
+![Le Dieu-Cerf sous sa forme gigantesque de deidarabotchi, vue de profil](fig-138.jpg)
+
+{{< /figures >}}
 
 On trouve aussi des pistes du côté du continent américain quant à la forme du géant. On remarque de nombreuses correspondances avec une divinité aux fonctions analogues chez les Hopis : Kokopelli \[Figure 122\]. Elles sont d’ordre visuel : les appendices ou plumes de Kokopelli rappellent les volutes translucides qui suivent le sillage du géant \[Figure 123\], et tous deux arborent sur leur corps des motifs géométriques et des arabesques. Elles sont aussi d’ordre structurel. Kokopelli symbolise la fertilité, il se promène avec des graines qu’il sème sur son chemin et auxquelles il insuffle un souffle de vie en jouant de la flûte. Mais ce n’est vraisemblablement pas l’inspiration directe du pouvoir de générer la vie sur laquelle Miyazaki a fondé sa créature.
 
-<!-- fig 139 | image139.jpeg | Cerf du sanctuaire de Kasuga, période Muromachi, v.1500, couleur sur soie - Musée national de Tokyo - Tokyo, Japon -->
+![Cerf du sanctuaire de Kasuga, période Muromachi, v.1500, couleur sur soie - Musée national de Tokyo - Tokyo, Japon](fig-139.jpg)
 
-<!-- fig 140 | image140.jpeg | La Vision de saint Eustache, Pisanello, 65 × 53 cm, tempera sur bois, 1438-1442, National Gallery, Londres -->
+![La Vision de saint Eustache, Pisanello, 65 × 53 cm, tempera sur bois, 1438-1442, National Gallery, Londres](fig-140.jpg)
 
 Malgré tous ces appels vers l’extérieur, il faut revenir au réseau de références religieuses et folkloriques japonaises dans lequel le *kami* est inséré. Sa forme de cervidé est possiblement une réinterprétation cerf du sanctuaire de Kasuga \[Figure 139\]. Seulement, le Dieu-Cerf n’a pas de branche de *sakaki* sur le dos. À la place, il l’a doté de bois exubérants qui relèvent presque plus du végétal de l’animal, comme pour le fondre de manière organique dans la forêt dont il est le gardien. Notons au passage que ces bois foisonnants ne sont pas sans rappeler l'iconographie occidentale du cerf de saint Eustache, tel que Pisanello l'a immortalisé \[Figure 140\]. Le *sakaki* est un élément important dans de nombreux rituels shintō, et une croyance lui attribue le pouvoir de faciliter le voyage onirique[^74]. On comprend alors le geste de San qui a placé une pousse de *sakaki* au côté d’Ashitaka inanimé, comme pour accompagner son voyage incertain vers le monde des esprits. Et c’est de cette dimension rituelle que pourraient provenir les pouvoirs de génération et de régénération de la vie du *kami*.
 
-<!-- fig 141 | image141.png | Gros plan sur les effets des pas du Shishi-gami sur les végétaux -->
+![Gros plan sur les effets des pas du Shishi-gami sur les végétaux](fig-141.jpg)
 
 En effet, durant la période Yayoi (environ 800 av. J.-C. - 250 après J.-C.), les cloches en bronze *dōtaku*, utilisées lors de rituels agraires, étaient fréquemment ornées de représentations de cerfs, symboles de fertilité et de vie[^75]. Le sang de cerf était même répandu dans les rizières pour assurer une récolte abondante[^76].
 
-<!-- fig 142 | image142.jpeg | Illustration d'un deidarabotchi, faiseur de montagnes, [Yokai.com](https://yokai.com/daidarabotchi/) -->
+![Illustration d'un deidarabotchi, faiseur de montagnes, [Yokai.com](https://yokai.com/daidarabotchi/)](fig-142.jpg)
 
 Le processus créatif relève d'un syncrétisme savant. On pourrait synthétiser nos hypothèses ou nos mises en rapport de la manière suivante. Parti de la vision d'un géant gardien océanien dans *Mud Men*, il l'a réinscrite dans un cadre de pensée shintō-bouddhiste en dialoguant avec l'iconographie du cerf de Kasuga et le symbolisme des rituels de fertilité de l'époque Yayoi. Pour la forme nocturne, il puise dans le folklore japonais en choisissant le Deidarabotchi, le faiseur de montagnes. Cependant, il subvertit la tradition qui dépeint ce *yōkai* comme une créature massive qui fait trembler le sol à chacun de ses pas et lui préfère la légèreté éthérée du *kirin* tel que décrit dans des textes chinois. Enfin, il intègre des échos de la Bête de Kaiming, de l'art totémique africain (et océanien), et potentiellement de la figure de Kokopelli, dont la fonction symbolique et les attributs magiques correspondent à ceux du cerf japonais. Cette synthèse d'influences diverses ne produit pas un amalgame incohérent, mais bien une figure mythologique nouvelle.
 
@@ -284,21 +296,21 @@ Le processus créatif relève d'un syncrétisme savant. On pourrait synthétiser
 
 *Princesse Mononoké* met en scène un mythe fondateur (un récit des origines qui établit l’origine du monde, présente ses valeurs telles que perçues par la communauté qui a produit l’objet,…) qui a eu lieu dans un passé approximativement situé, et à ce titre, on a pu y consacrer une étude approfondie. *Nausicaä*, à l’inverse se situe dans un futur indéterminé. On pourrait penser que cette dimension futuriste, prospective, compromet la dimension mythique, en cela qu’une des définitions les plus courantes *mythe* implique les origines, le passé primordial. Mais dès l’entrée dans le film, au moment du générique, Miyazaki a créé un objet à la forme singulière, qui ancre d'emblée le récit dans une temporalité mythique : une imitation de tapisserie ancienne, et plus précisément, de la tapisserie de Bayeux. « Le réalisateur cite explicitement un « mélange \[...\] des peintures des manuels d'histoire de l'art et des tapisseries de Bayeux »[^77]. Le sujet de la broderie de reine Mathilde relève davantage de la légende que du mythe ; c'est de l'histoire écrite dans un registre épique. Néanmoins, on pose l’hypothèse que la filiation matérielle et référentielle directe avec l'une des œuvres textiles narratives les plus célèbres de l'histoire occidentale constitue un moyen de s’insérer dans une généalogie patrimoniale subtile, et contribue à *panthéoniser* les créatures de l’univers de Nausicaä. Le générique, riche de ce paratexte, devient un seuil et place le récit de *Nausicaä* dans un temps cyclique, quasi-religieux. Il charge au préalable le bestiaire qui s’y déploie d’une aura de terreur sacrée[^78].
 
-<!-- fig 143 | image143.png | Première image de la tapisserie : un ange et les armoiries tolmèques -->
+![Première image de la tapisserie : un ange et les armoiries tolmèques](fig-143.jpg)
 
-<!-- fig 144 | image144.png | Septième image de la tapisserie : un nouvel ordre du vivant se met en place, on voit un Omu, les fungi de la Fukai, et un humain qui joue avec un insecte -->
+![Septième image de la tapisserie : un nouvel ordre du vivant se met en place, on voit un Omu, les fungi de la Fukai, et un humain qui joue avec un insecte](fig-144.jpg)
 
-<!-- fig 145 | image145.png | Huitième image de la tapisserie : les humains fuient vers un ange bleu qui plane vers la forêt de la Figure 144 -->
+![Huitième image de la tapisserie : les humains fuient vers un ange bleu qui plane vers la forêt de la Figure 144](fig-145.jpg)
 
 Qu’est-ce qui nous permet de parler de filiation directe, au-delà de la déclaration de l’auteur ? D’abord, le caractère explicite de la citation. En termes de structure, Miyazaki a repris plusieurs formes d’organisation de la broderie de la reine Mathilde. Il a transposé la division tripartite. L’ouvrage textile du XIème siècle comporte un bande narrative centrale d'une hauteur de 33 à 34 cm, encadrée en haut et en bas par deux bordures plus étroites de 7 à 8 cm de hauteur[^79]. En plus d’avoir repris les proportions, l’animateur a inséré les mêmes types de motifs dans les marges : des animaux ou des créatures, séparés par des volutes végétales (il a repris la forme des arabesques en chrisme de l’original pour séparer les créatures des marges). Seulement, il n’est pas certain que ces formes animales marginales occupent la même fonction de commentaire ou de support au jugement moral des scènes principales.
 
-<!-- fig 146 | image146.png | Quatrième image de la tapisserie : le Dieu-guerrier ravage les villes par le feu, les marges se remplissent de squelettes -->
+![Quatrième image de la tapisserie : le Dieu-guerrier ravage les villes par le feu, les marges se remplissent de squelettes](fig-146.jpg)
 
-<!-- fig 147 | image147.png | Extrait de la broderie de la Reine Mathilde où on voit la marge inférieure se remplir des cadavres démembrés des soldats de la bataille d'Hastings -->
+![Extrait de la broderie de la Reine Mathilde où on voit la marge inférieure se remplir des cadavres démembrés des soldats de la bataille d'Hastings](fig-147.jpg)
 
 On peut noter qu’il a repris et adapté certaines logiques de composition. Par exemple, au fil de la bataille d’Hastings, la marge inférieure se vide d’animaux pour devenir un cimetière à corps humains, parfois sans membres, parfois à l’état de squelette \[Figure 147\]. Pareillement, Miyazaki a rempli les marges de squelettes stylisés \[Figure 146\] et de corps humains comme flottants dans une marge devenue cercueil en coupe transversale \[Figure 150\]. Pour séquencer les épisodes, isoler des tableaux dans le défilement, il a également repris les motifs architecturaux \[Figure 144\]\[Figure 145\] de la broderie d’origine \[Figure 152\].
 
-<!-- fig 148 | image148.png | Seconde image de la tapisserie : les vaisseaux humains tentent de gagner le ciel -->
+![Seconde image de la tapisserie : les vaisseaux humains tentent de gagner le ciel](fig-148.jpg)
 
 Ensuite, on relève une citation directe, qui peut paraître anecdotique parce que de petite taille, mais qui ne l’est pas si on considère qu’il a fait le choix de l’intégrer alors que le motif n’a pas de lien évident avec l’univers du film : la comète de la \[Figure 148\]. La comète de Halley est passée proche de la terre entre le 24 avril et le 1er mai 1066, soit quelques mois après l’avènement d’Harold. L’élément figure dans la 32<sup>e</sup> scène de la broderie, éclairé par l'inscription, ISTI MIRANT STELLA, « Ceux-ci admirent l'étoile ». D’ailleurs, en parlant d’inscription, ajoutons que Miyazaki a également intégré des inscriptions à sa tapisserie dans une langue cryptique. Il a écrit : « J’aime les inscriptions étranges sur les peintures – les inscriptions celtes sur les peintures, ou sur les tapisseries de Bayeux » [^80]. Et effectivement, tout du long, on perçoit des mots dans un alphabet inconnu. On voit déjà en quoi ces reprises contribuent à la temporalité mythique dont nous parlions, mais il nous faut maintenant aborder des éléments plus précis de la proposition de Miyazaki pour avancer. Ce dernier commente en ces termes sa propre réalisation :
 
@@ -310,25 +322,25 @@ Voyons quelles techniques il utilise pour concrétiser son intention. Si on s’
 
 Même si la technique n’est pas la même, étant donné qu’il a peint sur du tissu, les couleurs ont été absorbées et leur teinte est mate, elles n’ont pas le brillant des couleurs du reste de son animation. L’imitation tissu donne du relief et contribue à l’effet artisanal du résultat. Enfin, du côté des couleurs, il emploie une palette terreuse composée d’ocres, de bruns, de nuances rouille, avec des touches de bleu et de blanc, et l’ensemble rappelle les vieux tissus. On pourrait qualifier ce travail sur le support de *vernis mythique*, au sens où il imite les supports sur lesquels nous sont parvenus de vieilles illustrations de mythes et légendes.
 
-<!-- fig 149 | image149.png | Sixième image de la tapisserie : les insectes volants et les spores volent au-dessus des ruines des villes et des squelettes humains -->
+![Sixième image de la tapisserie : les insectes volants et les spores volent au-dessus des ruines des villes et des squelettes humains](fig-149.jpg)
 
 Le dialogue des médiums produit un résultat intéressant et inattendu. L’animation est légitimée et le regard sur la broderie est renouvelé, il met en exergue son potentiel narratif. Le choix de la progression en travelling à partir du la sixième image \[Figure 149\], vers la droite, dans le sens de lecture de la broderie de la reine Mathilde, révèle en image tout le potentiel proto-cinématographique de cet artéfact médiéval[^83] : l’image est loin d’être statique, elle comporte une progression visuelle et narrative, les séquences sont délimitées par des motifs architecturaux ou végétaux réguliers, il y a des techniques de dessin ingénieuses pour représenter les mouvements et les changements d’état des personnages. Le montage du film d’animation révèle déjà la richesse de montage de la broderie dont il s’inspire.
 
-<!-- fig 150 | image150.png | Cinquième image de la tapisserie : la chute des hommes et des animaux -->
+![Cinquième image de la tapisserie : la chute des hommes et des animaux](fig-150.jpg)
 
 On peut désormais procéder à l’étude des motifs animaux qui nous intéressent avec à l’appui l’éclairage de ces analyses formelles. La tapisserie de Bayeux compte 994 animaux (dont 202 chevaux et mules, et 55 chiens)[^84], et quelques études ont relevé la présence de fables animalières antiques et médiévales[^85]. La version de Miyazaki, quant à elle, raconte un changement de règne dans l’ordre du vivant, une radiation évolutive, un cataclysme qui a mené à la domination taxonomique des *insectes*. Alors que les humains de la civilisation avancée du passé occupent le registre central jusqu’à la chute des hommes et des animaux de ce monde \[Figure 150\], un renversement s’opère, et les insectes commencent à poindre dans la marge supérieure \[Figure 149\] puis à peupler complètement la bande du milieu par la suite.
 
-<!-- fig 151 | image151.png | Troisième image de la tapisserie : des humains s’affairent autour du corps du Dieu-guerrier, pas encore assemblé -->
+![Troisième image de la tapisserie : des humains s’affairent autour du corps du Dieu-guerrier, pas encore assemblé](fig-151.jpg)
 
-<!-- fig 152 | image152.png | Extrait de la broderie de la Reine Mathilde où on voit des soldats discuter avec le roi dans son palais -->
+![Extrait de la broderie de la Reine Mathilde où on voit des soldats discuter avec le roi dans son palais](fig-152.jpg)
 
 Ce changement est provoqué par une créature humanoïde dont la forme suscite notre intérêt. On la voit en train d’être assemblée \[Figure 151\], puis on la voit incendier le monde \[Figure 146\]. Denis Cavallaro la qualifie en ces termes :
 
 > Le Démon du Feu manifeste des caractéristiques précolombiennes mêlées à des éléments de masques de *matsuri* et d'icônes classiques du grotesque et du carnavalesque[^86].
 
-<!-- fig 153 | image153.jpeg | Culture Paracas, détail d'une bordure textile funéraire provenant de la Nécropole de Paracas, représentant un motif d'homme volant. Datation : 450–175 av. J.-C. -->
+![Culture Paracas, détail d'une bordure textile funéraire provenant de la Nécropole de Paracas, représentant un motif d'homme volant. Datation : 450–175 av. J.-C.](fig-153.jpg)
 
-<!-- fig 154 | image154.jpeg | Labret serpent aztèque en alliage d'or avec langue articulée. Daté entre 1300 et 1520 ap. J.-C. L’ornement labial, représente un serpent prêt à frapper. Actuellement conservé au Metropolitan Museum of Art, New York. -->
+![Labret serpent aztèque en alliage d'or avec langue articulée. Daté entre 1300 et 1520 ap. J.-C. L’ornement labial, représente un serpent prêt à frapper. Actuellement conservé au Metropolitan Museum of Art, New York.](fig-154.jpg)
 
 En plus de redoubler la mention au corpus occidental via les grotesques, cette analyse renvoie à des éléments de l’art méso-américain et vers des artéfacts religieux japonais : les masques *tengu* ou les masques d’*oni* dont les couleurs prédominantes sont souvent le bleu et le rouge, comme le Dieu-guerrier. L’effet de *personnification* dont Miyazaki parlait passe donc en partie par de nouveaux emprunts à des arts visuels étrangers. Après quelques recherches, on a découvert quelques éléments qui nous incitent à confirmer la source. Déjà, l’empire qui prend le contrôle du Dieu-guerrier dans *Nausicaä* s’appelle l’empire Tolmèque. Or, si les Incas, les Mayas et les Aztèques sont les civilisations méso-américaines les plus connues du grand public, elles ont été précédées par les Olmèques (environ 1200 av. J.-C. et 400 av. J.-C.) et les Toltèques (environ 900 ap. J.-C. et 1150/1200 ap. J.-C.) sont considérés comme les prédécesseurs des Aztèques. Premier indice, Tolmèque semble être un mot-composé créé par Miyazaki à partir de ces deux noms.
 
@@ -354,7 +366,7 @@ Première stratégie : comme le médium souffre encore d’un manque de légiti
 
 Le processus est le suivant : il y a une référence commune simulée à l’intérieur même du film, médiée par un livre de divinités. La surprise liée à l’apparition de la créature de l’auteur est immédiatement suivie d’une reconnaissance. Cette technique n’est pas isolée. On la retrouve dans *Le Château dans le ciel* (même si le processus n’implique pas de créature). La première découverte de l’île volante de Laputa passe par l’image d’un livre.
 
-<!-- fig 155 | image155.png | Mahito est sur le point d'ouvrir Shika no Ō Kin'ō, qu'on pourrait traduire par Le Roi-cerf doré -->
+![Mahito est sur le point d'ouvrir Shika no Ō Kin'ō, qu'on pourrait traduire par Le Roi-cerf doré](fig-155.jpg)
 
 Pareillement, dans Le Garçon et le Héron, Mahito ouvre un livre après avoir été confronté aux premières manifestations surnaturelles au bord du lac. C’est l’occasion de noter une auto-référence, une référence interne à l’œuvre de l’auteur. Impossible de ne pas penser au *Shishi-gami* de *Princesse Mononoké* en voyant l’image de couverture \[Figure 155\] titrée en japonais *Le Roi-cerf doré*. Comme une sorte de consécration du processus, Miyazaki a fabriqué lui-même de toute pièce un livre qui concrétise la déification d’une de ses créatures.
 
@@ -388,7 +400,7 @@ Au-delà de la charge sacrée apportée par ces indications *a priori*, on peut 
 >
 > Chaque jour ils font retentir (cette symphonie) devant Humbaba[^97].
 
-<!-- fig 156 | image156.jpeg | Frans Snyders, Concert des Oiseaux, vers 1630-1640, huile sur toile, 136,5 x 240 cm. Musée de l'Ermitage, Saint-Pétersbourg. -->
+![Frans Snyders, Concert des Oiseaux, vers 1630-1640, huile sur toile, 136,5 x 240 cm. Musée de l'Ermitage, Saint-Pétersbourg.](fig-156.jpg)
 
 Le motif du concert des animaux qu’on identifie déjà ici a connu une longue fortune. Si on devait tenter de créer un *soundscape* à partir de ce passage, il faudrait superposer de multiples pistes et trouver d’ingénieuses solutions de mixage pour donner au chant de chaque animal la chance de se faire entendre ; pour ne pas obtenir une cacophonie inaudible. En 1987, le bio acousticien Bernie Krause a formulé *l’hypothèse de la niche acoustique*. Elle stipule que dans un écosystème, les chants des animaux s’agencent de telle sorte à produire une « symphonie de sons naturels où chaque voix de créature fait partie intégrante d'un orchestre d'animaux »[^98]. Selon cette théorie, les espèces d’oiseaux, afin de minimiser la concurrence dans l'émission de leurs signaux sonores, se répartissent distinctement les fréquences disponibles sur l'ensemble du spectre auditif. Chacune occupe une niche acoustique. Avant que la science ne rationnalise cet agencement, le phénomène avait quelque chose de miraculeux, et sa représentation relevait d’une célébration du bon ordonnancement de la nature par une force divine \[Figure 156\]. La composition de la peinture de Snyders ci-dessus est organisée autour du motif central d’une chouette, autour duquel s’agencent dans un mouvement circulaire un grand nombre d’espèces d’oiseaux. La chouette joue un rôle de chef d’orchestre et semble coordonner les chants des autres volatiles. Quoi qu’il en soit, dans Gilgamesh, le *vacarme* sublime établit l’aura sacrée du lieu.
 
@@ -402,7 +414,7 @@ Le franchissement de ces limites, dans un sens, et/ou dans l’autre, représent
 
 Pour le comprendre, il faut introduire la notion de « *déférence* »[^103]. Il s'agit d'une marque de respect qui se traduit par des actes de soumission volontaire. Ici, la déférence n'est pas seulement un sentiment, mais un ensemble de comportements (discours, rituels, gestes) par lesquels les personnages se conforment aux règles des espaces sacrés, et reconnaissent l'autorité et le pouvoir des entités qui les peuplent. Les deux protagonistes font preuve de respect et se plient aux règles imposées par des espaces qu’ils reconnaissent. Autrement dit, l’attitude des protagonistes humains contribue à la sacralisation du bestiaire en cela qu’ils reconnaissent les espaces sacrés et adoptent une posture respectueuse des règles de ces espaces. Lorsque Nausicaä se précipite hors de la forêt, elle piétine par inadvertance un insecte qui somnolait et elle s’en excuse. Le rituel accompli par Ii-sama, la chamane du village Emishi, implique un discours chargé de déférences à l’égard de la divinité maudite. Lorsque Ashitaka implore Nago de cesser son carnage ou lorsqu’il demande aux *kodama* la permission d’entrer dans la forêt, il s’exprime dans un langage poli. Yupa, quant à lui, n’a pas respecté ces coutumes tacites, et les Ômus ont enragé.
 
-<!-- fig 157 | image157.png | Nausicaä traverse une rivière profonde de la Fukai à dos d'Omu -->
+![Nausicaä traverse une rivière profonde de la Fukai à dos d'Omu](fig-157.jpg)
 
 Pour finir cette étude de l’animation comme écrin d’un bestiaire sacré, arrêtons-nous justement sur le cas des Ômus, quintessence de la créature sacrée au côté du *Shishi-gami*. En guise de détour éclairant, on peut mobiliser leur lien avec les vers des sables de l’univers de *Dune* (1965) de Frank Herbert. Les vers sont colossaux. Leur cycle de vie complexe, du plancton des sables aux truites des sables puis au ver adulte, a ceci de particulier que leurs métamorphoses successives se nourrissent de la précédente (les vers se nourrissent de plancton). C’est-à-dire qu’ils se situent simultanément au sommet et à la base de la chaîne alimentaire. Ils sont les créateurs perpétuels de l’univers désertique d’Arrakis, l’unité et toutes les parties de son écosystème. Toutes ces caractéristiques ont amené les Fremen (les habitants de cette planète) à les révérer comme des divinités créatrices[^104].
 
@@ -669,6 +681,8 @@ En aval de la création, enfin, la question de la réception se complexifie à l
 - <span class="smallcaps">Okada</span>, Toshio, « Nausicaä of the Valley of the Wind: The Cel Picture of Ohmu - OTAKING Seminar \#263 English DUB », *YouTube*, 16 mai 2020, <https://www.youtube.com/watch?v=EMBnCdkJttI>
 
 - Vintage Synth Explorer, « Yamaha DX7 », 5 mai 2017, <https://www.vintagesynth.com/yamaha/dx7>
+
+*Sauf mention contraire, les images tirées des films et des mangas de Hayao Miyazaki sont © Studio Ghibli.*
 
 [^1]: « New myths for the millennium: Japanese animation », *art. cit.*, p. 33.
 

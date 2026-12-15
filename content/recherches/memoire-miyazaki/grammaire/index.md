@@ -11,7 +11,7 @@ Si on veut aller du général au particulier, de l’omniprésent au détail ; 
 
 > Il s’agit d’une guerre plus ou moins ouverte avec ses actions de guérilla (les expéditions de San et des trois loups), sa résistance passive (les singes qui replantent des arbres la nuit venue) et son affrontement final (l’assaut des sangliers)[^1].
 
-<!-- fig 1 | image2.png | La carte de l'univers de Nausicaä au début de chaque tome du manga -->
+![La carte de l'univers de Nausicaä au début de chaque tome du manga](fig-001.jpg)
 
 Lorsqu’on regarde la carte de l’univers de *Nausicaä*, la Fukai, - la Mer de la Décomposition, la forêt fongique peuplée d’insectes - s’apparente à un empire parmi les empires \[Figure 1\]. Elle est en extension constante, et mène des assauts sur les territoires frontaliers agressifs.
 
@@ -29,17 +29,23 @@ Dans cette citation, <span class="smallcaps">Montero-Plata</span> parle de prota
 
 La violence chez Miyazaki ne se cantonne pas à la suggestion ; elle est fréquemment exposée avec une crudité qui interpelle. Le sang s'écoule, les blessures sont ostensibles, la souffrance physique est rendue avec acuité. Cette monstration directe, qui prend ses distances avec les euphémismes courants dans l'animation destinée au grand public, participe à une démarche qui refuse d'aseptiser les conflits. Comme dans les deux films le non-humain est en guerre contre les humains, les deux camps s’infligent des violences terribles : membres sectionnés, corps transpercés, soufflés. Pour organiser notre approche, nous procéderons par échelle. On commence par les plans large, les violences à petite échelle, puis on analyse les plans rapprochés des corps avant d’aller jusqu’à la grande échelle des attaques de la matière elle-même. L’esthétique du choc trouve une expression paroxystique dans la représentation des explosions qui anéantissent tant les corps que les environnements. Arrêtons-nous sur deux couples d’images.
 
-<!-- diptyque -->
-<!-- fig 2 | image3.png | Le vaisseau des survivants de Pejitei explose, et les vers qui le rongeaient sont projetés dans le paysage par le souffle enflammé. -->
-<!-- fig 3 | image4.png | Les sangliers d’Okkoto explosent à la chaîne sur les mines des défenses humaines -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Le vaisseau des survivants de Pejitei explose, et les vers qui le rongeaient sont projetés dans le paysage par le souffle enflammé.](fig-002.jpg)
+
+![Les sangliers d’Okkoto explosent à la chaîne sur les mines des défenses humaines](fig-003.jpg)
+
+{{< /figures >}}
 
 Les créatures sont soufflées. Dans les deux cas, le plan est large, il semble avant tout cadrer un paysage. À cause de cette distance, les vers mutants qui rongeaient le vaisseau et les sangliers sont réduits à l’état de silhouettes noires sur fond de déflagration. Dans *Nausicaä*, ils sont si lointains qu’on ne pourrait pas dire ce que représentent les petits traits noirs dans les flammes si on n’avait pas vu les insectes auparavant \[Figure 2\]. Dans *Princesse Mononoké*, le niveau de sophistication de la composition donne un aspect grotesque à l’image \[Figure 3\].
 
-<!-- diptyque -->
-<!-- fig 4 | image5.png | Kushana contemple l'explosion causée par le tir du Dieu Guerrier, qui ressemble à un champignon nucléaire -->
-<!-- fig 5 | image6.png | Le Shishi-gami, à la recherche de sa tête, dévaste la Forêt des Cèdres et les alentours dont le village des Forges -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Kushana contemple l'explosion causée par le tir du Dieu Guerrier, qui ressemble à un champignon nucléaire](fig-004.jpg)
+
+![Le Shishi-gami, à la recherche de sa tête, dévaste la Forêt des Cèdres et les alentours dont le village des Forges](fig-005.jpg)
+
+{{< /figures >}}
 
 Toujours à l’échelle des plans larges, Michaël Delavaud ouvre un article sur l’animateur en se demandant : « Dans quelle mesure la bombe A a-t-elle littéralement irradié le cinéma de Hayao Miyazaki ? »[^6]. Et en effet, l’iconographie de l’explosion atomique est invasive dans les films de l’auteur. Si on s’en tient à notre corpus, on trouve deux occurrences. Elles mettent en avant la réciprocité de la violence entre l’humain et le non-humain, puisque chacun des camps déploie une arme de destruction massive. Dans *Nausicaä*, c’est le Dieu-guerrier dont le projectile provoque une sorte de dôme nucléaire sur les Ômus en train de charger \[Figure 4\]. On retrouve la même image après le tir du robot gardien de Laputa dans *Le château dans le ciel*. L’image a résonné dans les mémoires en 2011 lors de l’accident de la centrale nucléaire de Fukushima.
 
@@ -47,18 +53,21 @@ Toujours à l’échelle des plans larges, Michaël Delavaud ouvre un article su
 
 Dans *Princesse Mononoké*, c’est le Dieu-Cerf qui rase les paysages \[Figure 5\]. On pourrait rétorquer que l’image ne s’inscrit pas dans l’iconographie traditionnelle des bombes atomiques. Il semble qu’elle introduise la dimension la plus insidieuse et invasive de cette arme : les radiations. Delavaud écrit : « la pluie de spores \[dans la Fukai\] rappelle sans équivoque la *pluie noire* qui suivit les bombardements atomiques, pluie cendreuse, radioactive qui fut déjà le sujet d’un film majeur du cinéma japonais moderne, Pluie Noire de Shoei Imamura (1989) »[^8]. Le terme pluie noire décrit avec justesse le cataclysme déclenché par le *kami* décapité, mais c’est surtout sa propriété de corruption immédiate des formes de vie qui nous incite à tisser le parallèle avec la radioactivité. Miyazaki a comme inventé un équivalent *naturel* au summum de la puissance de destruction humaine. L’étendue de cette violence est telle qu’on la qualifie d’environnementale au sens où tout le milieu la subit.
 
-<!-- fig 6 | image7.jpeg | Moro subit à bout portant la déflagration d'une des armes à feu des Tatara -->
+![Moro subit à bout portant la déflagration d'une des armes à feu des Tatara](fig-006.jpg)
 
 S’il n’y avait que des représentations distantes, on pourrait penser que Miyazaki met en scène une violence purement graphique, esthétique, qu’il trouve des dispositifs pour ne pas l’incarner ; pour la faire voir sans trop la faire sentir, - mais il expose aussi la violence de près. De fait, plutôt que d’atténuer, la mise à distance semble compléter un panorama pour intégrer la violence à toutes les échelles, de l’individu, au collectif, en allant jusqu’à l’environnement lui-même. Le tir à bout portant qui frappe Moro de plein fouet est stupéfiant \[Figure 6\]. Visuellement, il semble qu’elle explose de l’intérieur. Son corps est courbé, son expression crispée, et dans l’alentour sombre de brume et de nuit, ce rayonnement rouge qui émane d’elle évoque une grande violence charnelle. On utilise le terme *charnel* plutôt que *corporel*, car il semble que de tels excès de violence rapportent les corps des créatures à leur chair voire à l’état de viande. L'usage du terme « chair » nous renvoie à une distinction théologique. Contrairement à l'iconographie divine occidentale, souvent caractérisée par l'immatérialité, l'immortalité ou la transcendance lumineuse, les *kami* de Miyazaki sont des êtres d'immanence radicale. Ils sont faits de sang et de tissus. Cette violence graphique est comme nécessaire pour attester de leur vulnérabilité : un morceau de fer forgé par l'industrie humaine suffit à déchirer le tissu divin. La « monstration crue » ne relève donc pas du gore gratuit, mais d'une preuve ontologique : la divinité peut être réduite à l'état de cadavre, le sacré peut pourrir.
 
-<!-- diptyque -->
-<!-- fig 7 | image8.jpeg | Nago de profil court dans la Forêt incendiée; il monte une pente vers la gauche -->
-<!-- fig 8 | image9.png | Nago tatari-gami poursuit Ashitaka dans la forêt, vue de profil pendant qu'il descend une pente vers la droite -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Nago de profil court dans la Forêt incendiée; il monte une pente vers la gauche](fig-007.jpg)
+
+![Nago tatari-gami poursuit Ashitaka dans la forêt, vue de profil pendant qu'il descend une pente vers la droite](fig-008.jpg)
+
+{{< /figures >}}
 
 Dans la \[Figure 7\], Nago court dans la forêt en feu, certainement à cause des tirs des Tatara. Le contraste entre l’arrière-plan rougeoyant et le premier plan ombragé par une silhouette sombre reprend la même typologie que la \[Figure 3\]. Cette image est d’autant plus forte dans le cas de Nago qu’elle trouve un écho interne antérieur dans le film. Littéralement, la violence l’a transformé, et symboliquement, elle a opéré une conversion, un changement de direction qui a fait du *kami* une divinité maudite, vengeresse, mortifère, mue par la fureur \[Figure 8\].
 
-<!-- fig 9 | image10.jpeg | Okkoto, blessé après l’assaut qu’il a livré, est escorté par San jusqu’au Shishi-gami -->
+![Okkoto, blessé après l’assaut qu’il a livré, est escorté par San jusqu’au Shishi-gami](fig-009.jpg)
 
 Ensuite, il y a la crudité des corps ensanglantés. Dans les comparaisons des formes de violence entre deux studios ou entre deux films, on manque rarement de demander « Est-ce que ça saigne ? ». En l’occurrence, oui, abondamment, et de plusieurs couleurs. On pense à Okkoto dont le pelage blanc est couvert de rouge après la bataille \[Figure 9\]. Ce colosse ensanglanté, au moment de devenir un *tatari-gami*, produit même des vers rouges (et non noirs comme ceux de Nago) comme s’ils s’étaient formés à partir de son propre sang. Haku le dragon de *Chihiro* et Hauru l’homme-oiseau du film *Le château ambulant* reviennent de leurs missions couverts de sang ; le bébé Omu dans *Nausicaä* est parcouru de petits ruisseaux bleus de sang, et l’héroïne sera intégralement couverte de son sang. En somme, notre animateur aurait certainement montré le cadavre saignant de la mère de Bambi. Sans doute aussi l’entrée de la balle dans sa chair. Comme dans *Pompoko* (1994) de Isao Takahata, Miyazaki joue d’une certaine oscillation entre le réalisme et la personnification pour intensifier l’expérience de la souffrance. Par exemple, les *kami* sont *personnifiés*. Ils parlent, ils sont gigantesques, Moro a deux queues, Okkoto est aveugle. Les animaux qui les accompagnent ne le sont pas, et peu de choses les distinguent morphologiquement des animaux biologiques qui les inspirent. Les *tanuki* de Takahata défendent également leur territoire contre l’expansion humaine via l’urbanisation rapide. L’animateur joue avec les conventions de représentation des créatures pour créer un dispositif qui intensifie la représentation des violences.
 
@@ -72,11 +81,11 @@ La représentation de la violence n’est ni caricaturale ni atténuée, ils son
 
 Voilà quelques-uns des symptômes visuels de la violence les plus marquants. Sans quitter la dimension esthétique, abordons la question des origines de la violence. Cela est rendu possible par la manière dont la violence s’origine et s’incarne dans la forme. Si on veut remonter au plus loin des origines du mal. Il semble que la violence attaque jusqu’à la stabilité de la matière même. Cette hypothèse se fonde à deux endroits différents pour *Nausicaä* et *Princesse Mononoké*. Il y a trois différences majeures entre les deux films : l’échelle, le rythme, et la finalité. Commençons par une nuance, pour signifier que ce motif récurrent chez Miyazaki n’est pas univoque. Par exemple, la Fukai, en tant que protagoniste, est un agent qui déstabilise la matière, et son nom en français (La Mer de la Corruption) et en anglais (*Sea of Decay*) le donnent à entendre. C’est un processus sur le temps long, spatialement étendu, qui a débuté bien avant le début du film. À l’échelle environnementale voire planétaire, cette forêt fongique et bactérienne digère la matière vivante et inerte pour se constituer.
 
-<!-- fig 10 | image11.png | La poupée rongée par les spores et les champignons de la Fukai se désintègre au toucher -->
+![La poupée rongée par les spores et les champignons de la Fukai se désintègre au toucher](fig-010.jpg)
 
 Le ton est donné dès le prologue. La poupée que maître Yupa saisit en visitant la maison d’un village abandonné se décompose dans ses mains au contact \[Figure 10\]. La matière a été vidée de sa substance. Cette déstabilisation est intégrale et extensive. Même les Ômus, lorsqu’ils meurent, sont recouverts de spores, ou plutôt, les spores qu’ils véhiculaient se nourrissent de leur carcasse pour grandir. Donc, si destruction il y a, cette dernière est au service d’une génération : la croissance de la Fukai.
 
-<!-- fig 11 | image12.jpeg | Le bras d'Ashitaka touché par l'appendice véreux de Nago tatari-gami -->
+![Le bras d'Ashitaka touché par l'appendice véreux de Nago tatari-gami](fig-011.jpg)
 
 Dans *Princesse Mononoké*, la déstabilisation est plus localisée, plus rapide, et plus concrètement liée à un moteur du mal : la haine, la fureur. Le film s’ouvre sur une violence de ce type. Nago est rongé jusqu’à l’os par le *tatari-gami* \[Figure 69\], c’est la chair instable du *kami* qui est attaquée, et le mal se propage. Sa chair bouillante, bouillie, se décompose. D’abord, les orbites se renfoncent dans des tissus sanguinolents, puis diverses strates de tissus apparaissent, jusqu’à ce qu’il ne reste plus que les os. Sa chair, entièrement ponctionnée, était devenue une substance vide. La mort de ce *kami* signe la fin de sa résistance contre cette décomposition. Durant le processus, il est recouvert par une couche de matière véreuse, grouillante, visqueuse : une « viscosité \[proliférant\] » au contact \[Figure 11\][^11]. Justement, la transmission de ce mal à la chair d’Ashitaka lance l’action.
 
@@ -88,24 +97,27 @@ Même si on dégage de ce panorama plusieurs origines, il y en a une qui a souve
 
 Dans les deux films, le bestiaire de Miyazaki est souvent un bestiaire qui engloutit, ou plutôt, qui menace d’engloutir. Le ratio engloutissement/engloutissement feint ou suggéré est faible, c’est-à-dire que par rapport au nombre de fois où le geste est montré, le nombre d’entités englouties est plutôt bas. Toujours est-il que la menace est visuellement omniprésente, au point de devenir angoisse. Voyons comment l’effet se construit.
 
-<!-- diptyque -->
-<!-- fig 12 | image13.jpeg | Mei vue en contre-plongée depuis l'intérieur de la gueule de Totoro, dans l'encadrement de ses grandes dents -->
-<!-- fig 13 | image14.jpeg | Plan rapproché sur le rire diabolique de Mei dont la bouche ressemble à la gueule de Totoro -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Mei vue en contre-plongée depuis l'intérieur de la gueule de Totoro, dans l'encadrement de ses grandes dents](fig-012.jpg)
+
+![Plan rapproché sur le rire diabolique de Mei dont la bouche ressemble à la gueule de Totoro](fig-013.jpg)
+
+{{< /figures >}}
 
 Même les documentaires animaliers construisent une image des animaux qu’ils représentent par le montage. Si le film est composé de cinquante minutes où le lion est à l’assaut d’une proie, gueule ouverte, ou s’il représente le lion en train de dormir ou d’étaler son inaction, on obtient deux résultats diamétralement opposés, et deux images différentes d’un même animal[^13]. Si on fait la même chose avec les créatures de Miyazaki, la gueule ouverte est une signature importante, un trait de construction non négligeable. La \[Figure 12\] nous offre une vue en contre-plongée de Mei depuis l'intérieur de la gueule de Totoro qui baille, encadrée par ses grandes dents. Celles-ci font presque la taille de la petite fille. L'image convoque directement l'imaginaire des contes pour enfants, où la créature monstrueuse (l'ogre, le loup) dissimulée sous une douce apparence s'apprête à engloutir l'héroïne imprudente. Mais ici, la menace est doublement désamorcée. D'abord, les dents de Totoro, comparées à celles de Moro ou à la gueule des insectes de Nausicaä, sont lisses, presque inoffensives, plus adaptées à un herbivore qu'à un carnassier. Dans la foulée, la \[Figure 13\] reprend dans un registre comique le dispositif. Mei elle-même, la bouche ouverte de manière exagérée semble singer la dentition de Totoro. Cet écho crée une connivence et neutralise la crainte.
 
-<!-- fig 14 | image15.jpeg | Kai (ou Kui ?) tient la tête de Nausicaä dans son bec -->
+![Kai (ou Kui ?) tient la tête de Nausicaä dans son bec](fig-014.jpg)
 
 Ce type de désamorçage n'est pas isolé. Lorsque Nausicaä retrouve Kai et Kui, les *toriuma* (sortes de grands oiseaux autruches), l'un d'eux saisit la jeune fille dans sa gueule. On comprend rapidement que l'intention est affective. Pourtant, l’image a quelque chose de dérangeant. C'est que cette iconographie n'est pas toujours inoffensive. Même passive dans ces exemples, sa récurrence contribue à créer une atmosphère de menace diffuse d’omni-dévoration potentielle.
 
-<!-- fig 15 | image16.png | Kaonashi attire puis dévore sa première victime avare d’or -->
+![Kaonashi attire puis dévore sa première victime avare d’or](fig-015.jpg)
 
-<!-- fig 16 | image17.png | Plan rapproché sur la gueule béante d'un pélican qui engloutit de nombreux warawara d'un coup -->
+![Plan rapproché sur la gueule béante d'un pélican qui engloutit de nombreux warawara d'un coup](fig-016.jpg)
 
 Les protagonistes qui s'aventurent dans des milieux non-humains semblent constamment sous la menace d'être partiellement ou totalement engloutis, par des gueules ouvertement hostiles ou plus insidieusement dissimulées, comme celle du Sans-Visage (Kaonashi) dans *Le Voyage de Chihiro* qui ne fait apparaître une gueule dans son corps malléable qu’au moment où il engloutit la grenouille \[Figure 15\]. Pour donner un caractère angoissant à la menace, il faut la rendre virtuellement omniprésente. L’animateur utilise les créatures métamorphes pour faire apparaître des bouches là où il n’y en avait pas. Par exemple, Kaonashi, le Sans-Visage, attire sa première victime, un batracien employé des bains, en appliquant ce trope typique des contes où un personnage naïf et vulnérable suit et récolte une trainée de miettes de pain, de bonbons ou de pièces d’or - ce qui le conduit directement dans la gueule du loup, dans le ventre de l’ogre. La forme de Kaonashi est instable, il est composé d’une matière en mouvement, plus ou moins agitée selon les séquences. En l’occurrence, lorsqu’il est introduit, en marge, au milieu du pont qui sépare les bains du monde des humains, il n’a pas de bouche - seulement un masque à l’expression neutre. Cette première apparition désamorce faussement le danger pour mieux ménager le choc de l’engloutissement de la pauvre grenouille qui est tombée dans son piège. On trouve ces images dans toute la filmographie de l’auteur : le Héron dans *Le Garçon et le Héron* doit s’engloutir lui-même pour retrouver sa forme animale, on le voit engloutir un poisson, et les pélicans gobent les *warawara* par paquets \[Figure 16\].
 
-<!-- fig 17 | image18.jpeg | Première apparition de Yubaba la sorcière en gros plan sur sa bouche -->
+![Première apparition de Yubaba la sorcière en gros plan sur sa bouche](fig-017.jpg)
 
 La possibilité de se faire dévorer à tout instant, la menace de la dévoration plane au-dessus de la tête des personnages humains, comme une épée de Damoclès mise et remise en avant à maintes reprises. Même s’il s’agit d’un thème récurrent dans les contes pour enfants, il semble que Miyazaki porte à l’excès cette crainte, et suggère l’engloutissement dans toute la violence du geste à maintes reprises. Yubaba la sorcière a une énorme tête qui représente une bonne moitié de son corps, et sa première apparition est un gros plan sur sa bouche ouverte dévoilant des dents tout aussi grandes. Dans la continuité, elle fait signer à la jeune fille un contrat stipulant que si elle ne travaille pas elle sera, comme ses parents (ce qui confirme la performativité de cette menace), métamorphosée en cochon, puis mangée.
 
@@ -113,10 +125,13 @@ Il est important de s’arrêter sur cette question pour deux raisons principale
 
 > Le tigre ne peut que vous dévorer ; le poulpe, horreur ! vous aspire. Il vous tire à lui et en lui, et, lié, englué, impuissant, vous vous sentez lentement vidé dans cet épouvantable sac, qui est un monstre. Au-delà du terrible, être mangé vivant, il y a l’inexprimable, être bu vivant[^15].
 
-<!-- diptyque -->
-<!-- fig 18 | image19.jpeg | Plan frontal rapproché sur la gueule ouverte et les dents acérée de Moro pendant qu'elle charge le convoi Tatara -->
-<!-- fig 19 | image20.jpeg | Vue de profil sur la gueule démesurément ouverte de Moro déployant des dents tout aussi démesurées -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Plan frontal rapproché sur la gueule ouverte et les dents acérée de Moro pendant qu'elle charge le convoi Tatara](fig-018.jpg)
+
+![Vue de profil sur la gueule démesurément ouverte de Moro déployant des dents tout aussi démesurées](fig-019.jpg)
+
+{{< /figures >}}
 
 Toujours sur le plan esthétique, on peut presque dire que la ligne rôde. La ligne droite, nette, qui tranche sur les courbes typiques des dessins animés destinés à de jeunes publics. Le cadrage de Moro qui charge \[Figure 18\] nous met la puce à l’oreille. Il est centré sur la gueule du loup en pleine charge, ou plutôt, légèrement désaxé de sorte que la limite supérieure s’arrête en dessous des yeux. Cette compartimentation est presque une métonymie qui réduit la créature à sa gueule ouverte, à cette rangée de dents bien aiguisées. Le second plan \[Figure 19\], est une exagération grotesque. L’ouverture de la gueule ouverte à se fendre qui déploie de grands crocs occupe tout l’espace. Elle suggère presque une férocité jouissive.
 
@@ -126,10 +141,13 @@ Toujours sur le plan esthétique, on peut presque dire que la ligne rôde. La li
 
 Miyazaki créé des mises en scène qui suggèrent la réintégration de l’humain au sein de la « biomasse partageable »[^17]. Il réactive l’idée que l’humain peut être mangé, que son corps est viande (comme il a rapporté le corps des créatures à leur chair par sa manière de représenter les violences qu’il subit). Dans *Princesse Mononoké*, on note trois transgressions qui impliquent la dévoration d’un humain encore vivant. Il y a le moment où Moro tient la tête d’Ashitaka dans sa gueule, prête à le croquer. Dans la foulée, la discussion entre les singes et les loups au sujet du fait de dévorer Ashitaka. Enfin, dans le dénouement, le moment où la tête volante de Moro arrache le bras de dame Eboshi. En voyant ces images, on se demande, au-delà de leur effet, ce que peut-être leur finalité. Miyazaki, au moment où il a réalisé *Nausicaä* et *Princesse Mononoké*, élaborait dans ses films ses réflexions sur la nature et l’écosystème. Il a une position de préservation, de défense de la nature. Alors pourquoi représenter une nature féroce, sauvage, plutôt que la nature enchanteresse de Totoro par exemple ? À quelle pensée écologique se rattachent de tels choix visuels et narratifs ?
 
-<!-- diptyque -->
-<!-- fig 20 | image21.png | Ernest Thompson Seton, Awaited in Vain, or The Triumph of the Wolves, 1892, National Scouting Museum -->
-<!-- fig 21 | image22.jpeg | Moro tient la tête d’Ashitaka dans sa gueule -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Ernest Thompson Seton, Awaited in Vain, or The Triumph of the Wolves, 1892, National Scouting Museum](fig-020.jpg)
+
+![Moro tient la tête d’Ashitaka dans sa gueule](fig-021.jpg)
+
+{{< /figures >}}
 
 Pour le comprendre, établissons une analogie avec un tableau de Ernest Thompson Seton : *La longue attente* ou *Le triomphe des loups.* À l’origine de ce tableau, Seton, en voyage d’étude artistique à Paris, avait lu dans un journal un article sur un bûcheron des Pyrénées connu pour chasser les loups tueurs de moutons. Un soir, le bûcheron des Pyrénées n'est pas rentré dans son chalet. Le lendemain matin, il est retrouvé mort, apparemment tué par des loups. Au premier plan, au centre de l’image, un loup a la gueule entièrement déployée sur le crâne d’un cadavre fraîchement dépecé et encore sanglant. À l’arrière-plan, dans un lointain brumeux, une silhouette de loup assis contemple au loin une chaumière dont le foyer fume encore. Le premier titre, *La longue attente*, invite à une interprétation d’une ironie cruelle. La famille attendra en vain le retour de la personne qui vient de se faire dévorer par cette meute de loup. Pourquoi une telle image ? On entre en empathie avec la famille du bûcheron. Pourquoi inscrire cette figure du loup mangeur d’hommes, déjà brutale en elle-même, dans une composition pathétique où un loup repu scrute sereinement une famille sur le point d’apprendre la perte d’un de ses membres ?
 
@@ -141,7 +159,7 @@ Si ce détour nous a permis de mieux poser le problème, et de comprendre que jo
 
 Si on le remet dans son contexte, le photogramme de la \[Figure 21\] semble assumer trois fonctions. D’abord, il construit une altérité bestiale contre l’image de la bestialité candide et familière. Il s’agit du premier geste violent qu’une créature exerce sur un corps humain dans le film, auquel sont consacrés plusieurs plans. Moro secoue la tête d’Ashitaka qu’elle tient dans ses crocs comme le font les carnivores qui tentent de déchiqueter leurs proies. L’enjeu est de redonner à la nature sauvage sa pleine férocité. À ce moment précis, on sent que Moro et les loups ne sont pas des adjuvants simples et lissés qui vont servir d’interlocuteur entre les humains et la nature. Leur haine et la facilité qu’ils ont à déployer instantanément un si haut niveau de brutalité les replace à distance du spectateur avec lequel la connivence est aussitôt rompue. Dans ce film, comme dans la plupart des films de Miyazaki, une créature devient adjuvante ou opposante dépendamment des circonstances et des personnages avec lesquels elle interagit.
 
-<!-- fig 22 | image23.jpeg | Les singes réclament aux loups le corps d'Ashitaka pour le dévorer -->
+![Les singes réclament aux loups le corps d'Ashitaka pour le dévorer](fig-022.jpg)
 
 Deuxièmement, si l’image du geste rappelle à l’homme sa vulnérabilité d'être vivant, comme nous l’avons montré avec Seton, elle pousse San au paroxysme de son conflit identitaire. Elle se trouve en effet dans une position liminale inconfortable, à la frontière de l'humain et du loup. Cette dualité est soulignée par les villageois des Forges qui la nomment « *mononoke* ». Ce terme définit littéralement l’esprit de la chose ou la chose possédée, et par extension, le monstre.
 
@@ -161,7 +179,7 @@ Premièrement, il est en quête d’altérités non-humaines avec lesquelles nou
 
 > Du point de vue technique également, peu importe la façon dont nous modifions la forme des reptiles ou des mammifères, il ne s'agit que d'une collection de parties familières. Il m'a semblé que la combinaison d'insectes et d'arthropodes pourrait plus facilement aboutir à des créatures que nous n'avons aucun moyen de reconnaître. Je voulais que cette forme résiste à l'empathie[^23].
 
-<!-- fig 23 | image24.png | Plan large où on voit Nausicaä, en bas à gauche, minuscule face à la mue d'un Omu -->
+![Plan large où on voit Nausicaä, en bas à gauche, minuscule face à la mue d'un Omu](fig-023.jpg)
 
 L’hybridation inter-espèces est la plus répandue. En tant qu’il s’agit d’une compilation à partir d’observations du réel, le merveilleux qu’elle produit est *discret*, c’est-à-dire qu’il semble prolonger le réel de manière presque continue. En termes taxinomiques, les Omu se situent quelque part entre les *Armadillidiidae*, les limules, les mille-pattes, les araignées, les blattes, les nautiles, les cloportes, les trilobites, voire les pieuvres lorsqu’ils sortent leurs tentacules jaunes afin de soigner ou de communiquer par télékinésie.
 
@@ -171,12 +189,15 @@ Alors que Miyazaki était réticent quant aux hybridations impliquant des taxons
 
 Prenons, par exemple, le *Shishi-gami*, qui est également le fruit d’une hybridation inter-espèces. Malgré le nom français qui lui a été donné, exception faite des bois, et peut-être de la silhouette, qui évoque pour qui le veut bien, le cerf sika japonais, le *Dieu-Cerf* ne semble pas devoir grand-chose au cervidé. Première curiosité : ses yeux. Ils ne sont pas situés sur les côtés de sa tête comme chez la plupart des cervidés et des herbivores. Les proies ont généralement les yeux sur les côtés, ce qui leur offre une vision panoramique leur permettant de prévenir l’arrivée des prédateurs.
 
-<!-- fig 24 | image25.jpeg | Crâne de *Myotragus balearicus* -->
+![Crâne de *Myotragus balearicus*](fig-024.jpg)
 
-<!-- diptyque -->
-<!-- fig 25 | image26.jpeg | Les toriuma de maître Yupa -->
-<!-- fig 26 | image27.png | Vue d'artiste d'un Gastornis et échelle de taille par rapport à un être humain. Par Tim Bertelink -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Les toriuma de maître Yupa](fig-025.jpg)
+
+![Vue d'artiste d'un Gastornis et échelle de taille par rapport à un être humain. Par Tim Bertelink](fig-026.png)
+
+{{< /figures >}}
 
 Rares sont les herbivores dont les yeux sont placés à l’avant du visage, mais il y en a un \[Figure 24\] qui a fait couler l’encre des paléontologues, et qui a sans doute inspiré notre *kami* : le *Myotragus balearicus*[^25]. La forme du crâne, tout en longueur et légèrement triangulaire semble avoir inspiré celui du gardien de La Forêt des Cèdres. Ce n’est pas la seule créature à être le fruit d’un méli-mélo à partir de la structure d’animaux paléontologiques. Il semble que les *toriuma* de *Nausicaä* \[Figure 25\] pourraient appartenir au genre *Gastornis* \[Figure 26\], à tel point que c’est le nom qui a été donné à l’espèce dans la traduction allemande du film[^26].
 
@@ -188,20 +209,23 @@ Autre méthode d’hybridation : la duplication des appendices. Rajouter des ap
 
 Il y a un point commun aux créatures déjà mentionnées que nous n’avons pas évoqué : leur taille. Les écarts scalaires (agrandissement ou rétrécissement de la forme animale d’origine) sont un autre marqueur du merveilleux. Les créatures sont plus grandes que la moyenne de l’espèce animale à laquelle on les rapporte. Jiko-bo prévient Ashitaka : « On m'a dit que les bêtes qui s'y trouvent sont toutes des géants, comme à l'aube des temps ». Blaise <span class="smallcaps">Zagalia</span> va jusqu’à suggérer une typologie où la puissance magique est fonction de la taille[^28]. La forme nocturne du *Shishi-gami*, qualifiée de *Deidarabotchi*, faiseur de montagnes, dépasse de loin en taille le plus haut des arbres de l’impressionnante Forêt des Cèdres. Au début de *Nausicaä*, un *zoom out* partant de Nausicaä pour cadrer la mue d’un Omu donne la mesure de son échelle gigantesque \[Figure 23\] . Il en va de même pour Totoro, le Chat-bus, Haku dragon, le Roi des perruches. Réciproquement, à partir d’un certain seuil de petitesse, les créatures entrent également dans le registre merveilleux du petit peuple \[II.C.1\]. On pense aux *kodama*, aux *susuwatari*, aux *warawara*, au renard écureuil, à Bō et Kashira une fois rapetissés par la sorcière.
 
-<!-- fig 27 | image28.png | Le dispositif manuel créé pour produire l'impression de mouvement lors du déplacement des Ômus, présenté par Toshio Okada. [https://www.youtube.com/watch?v=EMBnCdkJttI](https://www.youtube.com/watch?v=EMBnCdkJttI) -->
+![Le dispositif manuel créé pour produire l'impression de mouvement lors du déplacement des Ômus, présenté par Toshio Okada. [https://www.youtube.com/watch?v=EMBnCdkJttI](https://www.youtube.com/watch?v=EMBnCdkJttI)](fig-027.jpg)
 
 L’effort moyen porté à la reconstitution des qualités de mouvement des créatures par les animateurs du studio Ghibli donne la mesure de l’importance accordée par l’équipe au rendu des propriétés de mouvement de chaque être. En raison des limites techniques des années 1980s en matière d’animation par ordinateur, l’équipe a inventé un prototype mécanique \[Figure 27\] pour animer les Ômus. Celui-ci visait à rendre compte avec précision des phases de contraction musculaire successives à l’origine de sa reptation.
 
-<!-- fig 28 | image29.jpeg | Le Géant d'Ichibōzu de la province de Hizen (Hizen no kuni ichibōzu 肥前の国市坊主). Extrait du Rekkoku-kaidan-kikigaki-zōshi (列国怪談聞書帖, Recueil de contes de fantômes entendus à travers les provinces), 1802. -->
+![Le Géant d'Ichibōzu de la province de Hizen (Hizen no kuni ichibōzu 肥前の国市坊主). Extrait du Rekkoku-kaidan-kikigaki-zōshi (列国怪談聞書帖, Recueil de contes de fantômes entendus à travers les provinces), 1802.](fig-028.jpg)
 
-<!-- fig 29 | image30.jpeg | Le Deidarabotchi s'apprête à reprendre sa forme de cervidé en vue du rituel de réanimation d'Ashitaka -->
+![Le Deidarabotchi s'apprête à reprendre sa forme de cervidé en vue du rituel de réanimation d'Ashitaka](fig-029.jpg)
 
 Parfois, on remarque certains choix de l’auteur en identifiant l’écart entre une de ses créatures et son inspiration. Le *Shishi-gami*, par exemple, a une présence cinétique déroutante, très légère voire éthérée qui rappelle le *kirin* chinois. Cependant, l’inspiration folklorique dont le nom a été repris pour qualifier sa forme de géant translucide (Deidarabotchi, le faiseur de montagnes \[Figure 28\]) a une présence qui convoque des valeurs inverses. Il est si lourd qu’il modifie la topographie à chacun de ses pas, et il engendre des tremblements de terre en déplaçant des montagnes. À l’inverse, la version de Miyazaki est si éthérée qu’on se demande si son corps est à l’état liquide ou solide, lorsqu’il progresse en silence dans la forêt \[Figure 29\].
 
-<!-- diptyque -->
-<!-- fig 30 | image31.jpeg | Totoro attend le bus sous la pluie au côté de Mei et Satsuki -->
-<!-- fig 31 | image32.jpeg | Chihiro attend dans l’ascenseur au côté d'une créature imposante -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Totoro attend le bus sous la pluie au côté de Mei et Satsuki](fig-030.jpg)
+
+![Chihiro attend dans l’ascenseur au côté d'une créature imposante](fig-031.jpg)
+
+{{< /figures >}}
 
 On peut reprendre la dialectique développée par Florent Barrère entre « le chêne et l’hêtre », entre le noueux massif et le svelte éthéré[^29], pour qualifier ce travail des contrastes dans la composition des créatures. Dans les plans devenus mythiques de *Totoro* \[Figure 30\] et de *Chihiro* \[Figure 31\] où les protagonistes se retrouvent à patienter dans une séquence muette au côté de deux hybrides avec lesquels leur corps frêle contraste ; on comprend toute la puissance statique des créatures composites. *Statique* au sens où leur seule forme, par contraste à une forme standard étalon (ici, les jeunes protagonistes), suffit à instaurer un espace intemporel, un temps suspendu, une rupture de rythme.
 
@@ -209,7 +233,7 @@ On peut reprendre la dialectique développée par Florent Barrère entre « le 
 
 Revenons à la citation de départ de cette partie. Pourquoi ce souhait de créer une résistance à l’empathie ? Cette démarche anti-anthropomorphique entraîne plusieurs conséquences. D’abord, elle contraint à l’invention d’une expressivité nouvelle. En effet, souvent, les créatures les plus composites ne parlent pas : qu’il s’agisse des Ômus, du *Shishi-gami* quelle que soit sa forme, des *tatari-gami*. L’auteur évite de lisser par des paroles ou par des topos de la psychologie humaine les interactions avec ces créatures. En conséquence, ces figures restent ambiguës, insolites, et difficile à appréhender. Cet effet, qui repose majoritairement sur leur morphologie, produit des contraintes qui influencent la progression dramatique. La communication avec ces altérités distantes est systématiquement un enjeu. Dans *Nausicaä*, l’effort de communication avec les Ômus permet à l’héroïne d’empêcher le cataclysme final. Dans *Princesse Mononoké*, Ii-sama, Ashitaka, San, Eboshi, et même les *kami* Moro et Okkoto se livrent à l’interprétation du comportement du *Shishi-gami*.
 
-<!-- fig 32 | image33.jpeg | Photo du visage de Falkor, le dragon de The Neverending Story (1984) © Neue Constantin Film / Bavaria Studios / Westdeutscher Rundfunk / Warner Bros -->
+![Photo du visage de Falkor, le dragon de The Neverending Story (1984) © Neue Constantin Film / Bavaria Studios / Westdeutscher Rundfunk / Warner Bros](fig-032.jpg)
 
 > 
 >
@@ -217,14 +241,17 @@ Revenons à la citation de départ de cette partie. Pourquoi ce souhait de crée
 
 Contre ces apparences lisses, ces substances animales vidées et re-remplies de psychologie humaine, on pourrait s’attendre à ce que Miyazaki retranche tout ce qui se rapproche de près ou de loin de l’humain dans la composition de ces créatures. Mais il suffit de regarder le visage du *Shishi-gami* pour comprendre que ce n’est pas si simple.
 
-<!-- diptyque -->
-<!-- fig 33 | image34.png | Dessin préparatoire pour la face du Dieu-Cerf, extrait de L'art de Princesse Mononoké, Hayao Miyazaki, Grenoble, Glénat, 2020 -->
-<!-- fig 34 | image35.jpeg | Vue de face du Dieu-Cerf devant une pousse de sakaki -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Dessin préparatoire pour la face du Dieu-Cerf, extrait de L'art de Princesse Mononoké, Hayao Miyazaki, Grenoble, Glénat, 2020](fig-033.jpg)
+
+![Vue de face du Dieu-Cerf devant une pousse de sakaki](fig-034.jpg)
+
+{{< /figures >}}
 
 En comparant le dessin préparatoire \[Figure 33\] à la version finale \[Figure 34\], on remarque qu’à l’origine, le *kami* ressemblait à un humain, un centaure ou un elfe à la carnation blanche. Étant assez proche de notre référentiel psychologique, on pouvait même lui prêter une personnalité au premier coup d’œil : par exemple, « il a des traits altiers quoique retenus ». Ce premier état intermédiaire constitue un repère précieux pour analyser le résultat final. La structure du crâne est plus triangulaire, la pilosité faciale est accentuée ; il a substitué des pupilles humaines aux pupilles horizontales des herbivores ; le visage semble peint à l’argile rouge et maquillé de traits noirs ; les yeux ont également été remplis d’un rouge profond.
 
-<!-- fig 35 | image36.jpeg | Le Kaimeijū dans Mud Men (1981) de Daijiro Moroboshi -->
+![Le Kaimeijū dans Mud Men (1981) de Daijiro Moroboshi](fig-035.jpg)
 
 Le manga *Mud Men* (1981) de Daijiro Moroboshi, source d’inspiration visuelle importante de *Princesse Mononoké*, représente une créature qu’on est tenté d’inscrire dans la même typologie : le Kaimeijū \[Figure 35\]. Il s’agit également d’un figure sacrée qui assume une fonction de gardien. La bête est tout aussi déconcertante que le *Shishi-gami* : elle a un corps de tigre et un visage humain entouré d’autres petits visages humains. On y voit des ruptures qui créent des obstacles à l’appréhension immédiate au profit de la perplexité ; autant de choix qui érigent le *Shishi-gami* en « animal-chamane »[^31] par excellence. C’est une créature composite tant du point de vue des couleurs (son visage est rouge, il a le pelage brun rouge des cerfs sika à l’exception de la sorte de fourrure blanche qui part de l’encolure jusqu’au ventre en passant par le poitrail, et ses pattes tirent sur deux nuances de vert) que de l’anatomie (il a des pattes de gallinacé, des bois qui tirent plus vers la ramure végétale que vers des bois de cerf, un visage de primate aux allures de totem peint). Et pour finir, il a deux formes, c’est un métamorphe. Tout ou presque le désigne en tant qu’altérité radicale. Cette transformation en une sorte de totem à l’expression figée ; ce passage du visage humain au masque anthropomorphique limite notre capacité à appréhender son intériorité à partir de son apparence. La créature est moins sondable. Si le sacré se caractérise en partie par une délimitation spatiale, un espace dont la limite ne doit pas être franchie[^32] ; par cette caractérisation, le *kami* gagne en sacralité en cela qu’il est impénétrable.
 
@@ -242,31 +269,37 @@ Ce détour par l'histoire et l'anthropologie des religions est essentiel pour sa
 
 Le *Shishi-gami* incarne le paroxysme de cet écart taxinomique par la couleur. Sa composition chromatique défie toute classification naturaliste pour un cervidé : le rouge intense de son visage-masque, la blancheur spectrale de son pelage ventral et de sa pilosité faciale.
 
-<!-- fig 36 | image37.png | La première apparition du Shishi-gami au milieu de sa harde, dans un entre-deux arbres baigné de lumière dorée -->
+![La première apparition du Shishi-gami au milieu de sa harde, dans un entre-deux arbres baigné de lumière dorée](fig-036.jpg)
 
 Au-delà de la pigmentation des créatures elles-mêmes, l'analyse peut s'étendre aux manifestations chromatiques et lumineuses de l’environnement de leurs apparitions. Ces phénomènes ne sont pas de simples effets esthétiques ; ils semblent consubstantiels à la nature et à la puissance des êtres merveilleux. Dès le prologue, le *tatari-gami* Nago ne se contente pas d'être une masse noire : il apporte littéralement l'ombre, assombrit le ciel et la forêt sur son passage, nimbe la scène d’obscurité. On peut spéculer et dire qu’il s’agit d’une métaphore de sa corruption, ou une manifestation plus littérale de sa puissance spirituelle négative, mais cela importe peu. Inversement, la première apparition du *Shishi-gami* dans sa forme diurne est baignée d'une lumière quasi surnaturelle \[Figure 36\]. Perçu en contre-plongée, il émerge d'un écrin de verdure irradié. Le tableau rappelle les icônes byzantines sur fond d'or : la lumière semble émaner de sa présence.
 
 Cette focalisation sur les codes chromatiques du merveilleux, particulièrement la manière dont la couleur sert à exprimer une forme de transcendance ou d'altérité sacrée, révèle par contraste le traitement que Miyazaki réserve aux figures animales issues du monde domestique. On voit une opposition systématique entre merveilleux et anti-merveilleux. La catégorie des bêtes domestiques est déjà présente dans les bestiaires médiévaux européens. Miyazaki les construit comme un repoussoir, c'est-à-dire un élément qui, par contraste, met en valeur les qualités d'un autre (ici les êtres merveilleux). Inversement, les qualités des êtres merveilleux miyazakiens mettent en exergue les aspects néfastes des rapports domestiques aux animaux.
 
-<!-- diptyque -->
-<!-- fig 37 | image38.png | Un des nombreux paysages enchantés que traverse Ashitaka lors de son voyage dans une nature idéalisée -->
-<!-- fig 38 | image39.png | Un des premiers plans sur les bouviers Tatara -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Un des nombreux paysages enchantés que traverse Ashitaka lors de son voyage dans une nature idéalisée](fig-037.jpg)
+
+![Un des premiers plans sur les bouviers Tatara](fig-038.jpg)
+
+{{< /figures >}}
 
 Dans *Princesse Mononoké*, la transition est brutale. Après qu'Ashitaka a traversé une nature enchantée, pittoresque, pastorale, magnifiée par des plans larges, une saturation colorée et la présence discrète de créatures - un torrent de boue fait irruption. Cette masse informe et bruyante marque une rupture visuelle et sonore radicale. Elle introduit une palette chromatique drastiquement différente : morne, terne, dominée par les bruns et les gris. Cette nouvelle gamme accompagne la révélation d'une autre modalité du rapport à l'animal. Les hommes des forges, dans leur entreprise d'exploitation des ressources, ont vraisemblablement défriché et brûlé le flanc de la montagne. C'est sur ce terrain dévasté que s'aventurent des bouviers avec leurs bêtes de somme. La mise en scène souligne la violence de cette interaction : les animaux sont maltraités, houspillés à coups de cravaches sonores et stridents. Ce rapport aux non-humains, celui de l'exploitation domestique brutale, dépourvue d'affect, est littéralement *décoloré*. L'effet de contraste avec la forêt luxuriante confère immédiatement une tonalité pesante, oppressive, à l'univers des Forges et à la condition animale qui y règne. L'animal y est réduit à sa pure fonctionnalité. Sa vitalité est niée.
 
-<!-- fig 39 | image40.jpeg | Des créatures imaginaires très proches des bœufs. Photogramme extrait du film Le château dans le ciel -->
+![Des créatures imaginaires très proches des bœufs. Photogramme extrait du film Le château dans le ciel](fig-039.jpg)
 
 Cette esthétique de la servitude n'est pas isolée chez l’auteur. On la retrouve, sous des formes diverses, dans des œuvres antérieures. Les dessins de *Shuna no Tabi* (1983), en français, *Le Voyage de Shuna*, présentent des créatures de trait imaginaires, mais fortement inspirées des bœufs[^42]. Leurs attributs visuels sont modifiés – la forme des cornes, par exemple – et ils arborent des ornementations rouges et oranges. Ces parures, bien que rappelant des pratiques cérémonielles rurales traditionnelles japonaises qui pourraient suggérer une forme de valorisation, s'inscrivent néanmoins dans un contexte de labeur éreintant. On retrouve ces mêmes créatures dans *Le Château dans le ciel* \[Figure 39\].
 
-<!-- fig 40 | image41.png | Les cavaliers Tolmèques à dos de toriuma en armure, chargent. Extrait du manga, 3,112 -->
+![Les cavaliers Tolmèques à dos de toriuma en armure, chargent. Extrait du manga, 3,112](fig-040.jpg)
 
 De même, dans *Nausicaä de la Vallée du Vent* (1984), les *toriuma* de maître Yupa, Kai et Kui, se distinguent par leur individualité. Ils sont nommés, possèdent un lien privilégié avec leur cavalier. Leur traitement visuel contraste avec celui des *toriuma* de l'armée Tolmèque \[Figure 40\]. Ces derniers sont des destriers en armure, non individualisés, interchangeables, agissant comme de simples prolongements de la volonté guerrière de leurs cavaliers. Leur design et leurs couleurs, souvent sombres et métalliques, soulignent leur fonction d'outils de guerre plutôt que d'êtres vivants singuliers.
 
-<!-- diptyque -->
-<!-- fig 41 | image42.jpeg | Un messager de l'empereur devant les murs des Forges, à califourchon sur un cheval intégralement noir et harnaché de rouge -->
-<!-- fig 42 | image43.jpeg | Yakkuru et Ashitaka font une pause dans leur long voyage initial. -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Un messager de l'empereur devant les murs des Forges, à califourchon sur un cheval intégralement noir et harnaché de rouge](fig-041.jpg)
+
+![Yakkuru et Ashitaka font une pause dans leur long voyage initial.](fig-042.jpg)
+
+{{< /figures >}}
 
 Cette dialectique se poursuit avec les montures de *Princesse Mononoké*. La relation entre Ashitaka et Yakkuru, son élan rouge, est dépeinte sous le signe de la symbiose. Leurs mouvements s'accordent en une chorégraphie fluide qui donne une forme visuelle à leur interdépendance. Yakkuru manifeste à plusieurs reprises des signes d'attachement et fait preuve d'initiatives autonomes, motivées par l'affection ou la protection d'Ashitaka. Son harnachement est minimaliste, fonctionnel sans être contraignant \[Figure 42\]. Symboliquement, quand San le lui retire alors qu’Ashitaka est inanimé, il reste au côté de son cavalier. À l'opposé, les autres cavaliers, notamment les samouraïs au service de Dame Eboshi ou les chasseurs de Jiko-bō, montent des chevaux à la robe uniformément noire, dont l'harnachement est souvent d'un rouge intense et agressif (comme les bœufs imaginaires de *Shuna* et du *Château dans le ciel*). Leurs mouvements semblent plus contraints, moins organiques, et leurs regards sont fréquemment tendus et injectés de sang.
 
@@ -300,11 +333,11 @@ Pour saisir la spécificité de l'immersion chez Miyazaki, il est nécessaire de
 
 Avant de continuer, il convient de noter que les deux films que nous avons choisi d’étudier conduisent à produire des analyses qui ne sont pas généralisables à l’ensemble du bestiaire. Miyazaki y a exploré la notion d’altérité comme nulle part ailleurs, dans une situation conflictuelle, et dans des univers bien moins métamorphiques que la moyenne. Les frontières entre les êtres sont marquées ; même si on a vu via la haine et qu’on verra via le manger sympathique \[II.B.2\] qu’il existe des circulations entre ces frontières. Il faut noter que dans *Ponyo*, *Chihiro*, *Porco Rosso*, *Le Château ambulant* et *Le Garçon et le Héron* où prédominent les lignes courbes et les porosités formelles et ontologiques entre les êtres, la notion d’altérité est friable. L’enjeu est au contraire de mettre en scène les passerelles et l’unité profonde des formes vivantes. Les tentatives d’appréhender et de faire droit à l’altérité à l’écran sont donc propres à ces deux films, et même au sein de ces deux films, ou trouvera quelques nuances. Maintenant que la précaution est prise, essayons de situer ces deux films sur le gradient approximatif que nous avons présenté.
 
-<!-- fig 43 | image44.jpeg | Plan en focalisation interne à Nausicaä : elle tient la cornée d'un Omu à bout de bras et regarde les spores danser à travers. Extrait du film -->
+![Plan en focalisation interne à Nausicaä : elle tient la cornée d'un Omu à bout de bras et regarde les spores danser à travers. Extrait du film](fig-043.jpg)
 
 Y a-t-il des tentatives, chez Miyazaki, de reconstituer le point de vue animal ? Des tentatives de reconstituer la perception d’un milieu par une créature ? Il semble que non, du moins, pas directement, au sens le plus fort du terme. Par exemple, il n’y aucun plan en focalisation interne du point de vue d’un animal ou d’une créature. Pourtant, certains passages semblent y faire référence. On pense à l’incursion initiale de Nausicaä dans la Fukai au début du film où elle s’allonge sur la carapace de la mue d’un Omu. Dans le manga (et non dans le film étonnamment), alors qu’elle regarde à travers la cornée de l’Omu la danse des spores de *mushigoyashi* \[Figure 43\], dans un plan en focalisation interne, elle se demande : « Je me demande comment les Ômus voient le monde à travers quatorze yeux pareils ». Autrement, on peut chercher des équivalents indirects. Par exemple, parfois, par effet de succession, des plans apparemment en focalisation zéro qui suivent directement un plan rapproché sur une créature, ou un traveling panoramique vers une créature, semblent rendre indirectement le point de vue de cette créature. Les exemples sont bien plus nombreux. On pense au moment où les *kodama*, perchés sur la cime des cèdres, regardent dans la direction où le marcheur nocturne (*Shishi-gami*) est sur le point d’apparaître. La cérémonie, le rituel de guérison, est pour ainsi dire perçu par ces derniers. De la même manière, la courte scène où le *Shishi-gami* s’avance sur fond noir, faisant naître et mourir des touffes d’herbe à chacun de ses pas, semble être perçue du point de vue de Yakkuru, la monture d’Ashitaka.
 
-<!-- fig 44 | image45.jpeg | Les kodama, perchés sur des branches au premier plan, observent le passage des protagonistes en arrière-plan -->
+![Les kodama, perchés sur des branches au premier plan, observent le passage des protagonistes en arrière-plan](fig-044.jpg)
 
 Il y a deux incursions majeures dans la Forêt des Cèdres par des protagonistes humains : celle où Ashitaka porte un bouvier blessé, et celle où Yakkuru porte Ashitaka inanimé. Dans les deux cas, la mise en scène du cortège qui serpente en arrière-plan, derrière des groupes de *kodama* nichés sur des branches au premier plan \[Figure 44\], relève d'une rhétorique visuelle animétique. Par le jeu de la composition multiplane, Miyazaki inverse la hiérarchie anthropocentrique habituelle.
 
@@ -314,24 +347,27 @@ Ici, la technique du *sliding* (glissement) isole les humains dans une couche d'
 
 Dans *Princesse Mononoké*, il y en a beaucoup lors du voyage initial d’Ashitaka vers Izumo, puis à nouveau lors des incursions forestières, avec des inserts représentant des *kodama* dans toutes sortes de positions et d’attitudes. Ci-dessous, quelques exemples extraits de la filmographie de l’auteur.
 
-<!-- diptyque -->
-<!-- fig 45 | image46.jpeg | L’image d’un escargot en train de gravir la tige d’une plante au premier plan ; derrière, on voit le satoyama de la préfecture de Saitama. Extrait de Mon Voisin Totoro. -->
-<!-- fig 46 | image47.jpeg | Des grues du japon stylisées volent au premier plan, tandis qu’à l’arrière plan on voit les ruines de Laputa recouvertes de végétation. Extrait de Le Château dans le ciel -->
-<!-- /diptyque -->
+{{< figures >}}
 
-<!-- fig 47 | image48.jpeg | Pendant que Mei et Satsuki attendent le bus sous la pluie, un plan de détail, où une grenouille fixe la caméra virtuelle. Extrait de Mon Voisin Totoro -->
+![L’image d’un escargot en train de gravir la tige d’une plante au premier plan ; derrière, on voit le satoyama de la préfecture de Saitama. Extrait de Mon Voisin Totoro.](fig-045.jpg)
+
+![Des grues du japon stylisées volent au premier plan, tandis qu’à l’arrière plan on voit les ruines de Laputa recouvertes de végétation. Extrait de Le Château dans le ciel](fig-046.jpg)
+
+{{< /figures >}}
+
+![Pendant que Mei et Satsuki attendent le bus sous la pluie, un plan de détail, où une grenouille fixe la caméra virtuelle. Extrait de Mon Voisin Totoro](fig-047.jpg)
 
 Pour accéder à l’altérité animale, il faut se départir de l’humain. Ce mouvement est un geste de décentrement. Voyons quelles formes cinématographiques ce geste prend chez Miyazaki. Premier constat, il est souvent plus fort dans *Nausicaä* que dans *Princesse Mononoké*, où les protagonistes restent le plus souvent au centre de l’attention visuelle et au centre des compositions. Le ton est donné dès la scène inaugurale. Alors que maître Yupa marche à travers un village entièrement recouvert par les spores de la Fukai, tous les plans fixes se concentrent sur la flore en mouvement, tous les balayages miment la forme verticale des *mushigoyashi* qui s’élèvent, et aucun traveling ne suit directement le protagoniste humain (même si bien sûr, son avancée motive ces plans).
 
-<!-- fig 48 | image49.png | Photogramme extrait de La planète sauvage (1973) de René Laloux -->
+![Photogramme extrait de La planète sauvage (1973) de René Laloux](fig-048.jpg)
 
 Cette manière de faire, et la forme alien donnée à cette flore rappellent à s’y méprendre celle de *La planète sauvage* (1973) de René Laloux. L’humain paraît petit, recadré et remis à l’échelle à la manière d’un insecte rampant sur le tronc d’un chêne centenaire - insignifiant au milieu de formes de vie plus exubérantes et plus complexes. Cet effet est repris à nouveau au moment où Nausicaä découvre la mue du Omu. Le corps de l’héroïne est la mesure étalon qui sert de faire valoir au gigantisme de cette forme de vie \[Figure 23\].
 
-<!-- fig 49 | image50.jpeg | Nausicaä fait face à l'orée de la Fukai -->
+![Nausicaä fait face à l'orée de la Fukai](fig-049.jpg)
 
 Ensuite, analysons la première incursion de Nausicaä dans la forêt. Avant même de commencer, la démarche est encadrée par deux éléments importants à prendre en compte. Le premier est relatif aux couleurs. Lorsque Nausicaä vêtue de bleu, fait face à la forêt bleutée depuis le sable jaune du désert, l’écho chromatique créé un appel \[Figure 49\]. La protagoniste semble déjà prête à se fondre dans cet espace. Le second est relatif à sa démarche. Elle est en recherche, elle vient prélever des échantillons pour ses expériences, elle enquête sur cette nature. On observe une observatrice, ou plus précisément, une pisteuse. Et cette posture fait qu’elle tente de ne pas interférer avec le territoire qu’elle explore (en plus de la dissuasion constituée par les formes monstrueuses croisées ci et là). De façon encore plus prononcée que dans *Princesse Mononoké*, la séquence fait exister la verticalité par l’élévation des fungi de la Fukai : ils sont colossaux et enveloppants. Les plans sont très rapprochés ou encombrés au point qu’on ne voit la protagoniste que par moments, dans l’embrasure de deux épaisses agglomérations de fungus. On est pris dans la forêt. Cet encadrement fait exister un hors champ potentiellement foisonnant de formes de vies qui observent la traversée de la protagoniste.
 
-<!-- fig 50 | image51.png | Nausicaä a été absorbée à l’intérieur d’un Omu qui l’a protégée d’une charge massive de son espèce. Extrait du manga, 6,21 -->
+![Nausicaä a été absorbée à l’intérieur d’un Omu qui l’a protégée d’une charge massive de son espèce. Extrait du manga, 6,21](fig-050.jpg)
 
 Pour finir, notons que le degré d’immersion dans les mondes animaux atteint par *Nausicaä* manga n’est pas égalé par le film (mais ce serait l’objet d’une étude à part entière). Par exemple, l’intégration va jusqu’à l’absorption complète de l’héroïne. Celle-ci est absorbée par les Ômus \[Figure 50\], il y a bien plus d’inserts qui s’engouffrent dans des paysages non-humains pullulants de vie où les protagonistes ne s’aventurent jamais, et l’intelligence collective de la Fukai prend des formes beaucoup plus sophistiquées que dans le film.
 
@@ -349,29 +385,37 @@ Au cours la première incursion de Nausicaä dans la Fukai, il y a quelques scè
 
 Si l'exploration d'une agentivité individuelle chez les créatures miyazakiennes ouvre une première brèche dans une conception purement réactive du bestiaire, c'est véritablement à l'échelle collective que l'œuvre de Miyazaki déploie une vision de la nature comme entité agissante, dotée d'une puissance qui dépasse la somme de ses parties. C’est peut-être en ce dernier point que se manifeste le plus le soubassement de théorie animiste qui anime l’auteur. Nous entendons montrer que la sentience-souffrance est dépassée par une iconographie du vitalisme, par une certaine construction de la nature en un écosystème exubérant de vie, de puissance vitale - par une conscience collective et autonome. Les exemples sont innombrables dans *Nausicaä* où la logique atteint son apogée. La Fukai est une puissance vitale caractérisée par la résilience. Elle est inspirée par deux entités réelles mélangées. D’une part, « En 1950 et 1960, la pollution au mercure de la baie de Minamata fut, selon les dires de Miyazaki, l'événement majeur qui lui inspira Nausicaä »[^59]. Il fut fasciné par la capacité des organismes à persister dans un milieu corrompu par des déchets chimiques, à s’adapter rapidement aux conditions dégradées en développant de nouvelles formes. D’autre part, il est vraisemblable que son nom « Mer de la Corruption » en français, « Sea of Decay » en anglais, vient de la Syvach, un ensemble de marais et de lagunes peu profonds situés au nord-est de la Crimée. L’hypothèse est que la *transformation active* de l’environnement est une forme d’agentivité du bestiaire de l’animateur.
 
-<!-- fig 51 | image52.png | Illustration-croquis de Miyazaki inséré au début de chaque tome de Nausicaä manga. Il illustre le processus de croissance de la Fukai par les mushigoyashi. -->
+![Illustration-croquis de Miyazaki inséré au début de chaque tome de Nausicaä manga. Il illustre le processus de croissance de la Fukai par les mushigoyashi.](fig-051.jpg)
 
 Le mécanisme de la Fukai dans le film est bien moins complexe que dans le manga, et il est utile ici d’introduire quelques éléments de ce corpus. Cette expansion inexorable, la dissémination des spores ou la transformation des carcasses d'insectes en nouveaux foyers de croissance - processus que Miyazaki a lui-même schématisé \[Figure 51\], trahissent une volonté de penser cette dynamique de manière systémique et pose la question de son intentionnalité. Il y a une sorte de dialectique narrative en trois temps. D’abord, on pense que la Fukai est un écosystème hostile ; sur les cartes, on dirait un équivalent naturel d’une puissance impériale comme les Tolmèques ou les Dork. Elle envoie ses troupes pour grignoter le territoire. Quiconque tente d’y entrer s’expose à une riposte violente. Ensuite, Nausicaä introduit un nouveau rapport avec ce monde. Sa recherche la conduit à découvrir la fonction régénératrice de cet environnement. La Fukai régénère les sols pollués et stériles par les Sept jours de feu. Dans les premiers territoires investis par cette forêt, l’air est pur et la pollution a été recyclée en cristaux. Mais le manga a poursuivi la logique jusqu’à introduire un retournement dialectique. La Fukai est une technologie biologique créée par les anciennes civilisations, créée en dernier recours pour rétablir des conditions de vie propice aux humains dans le temps long. Les pistes sont alors multiples. Cet écosystème n’est-il qu’un instrument au service d’une fin ? Un système technique ? Ou bien, à l’instar de la souche de fungus génétiquement modifiée par les Dork qui s’est émancipée, la Fukai s’est-elle autonomisée pour devenir un écosystème comme les autres ? Nausicaä déclare, dans son dialogue avec le tombeau : « Un écosystème ayant un but à accomplir voit son existence aller contre-nature », ce qui rend difficile de classer la Fukai dans la catégorie *nature*. Le retournement étant d’ampleur globale, il concerne également les humains. À l’issue du film, ils sont contraints d’accepter une sorte d’agentivité réactive. Les rôles sont inversés. En effet, leur corps s’est adapté à la pollution, et l’air pur des territoires assainis par la Fukai n’est pas vivable pour eux.
 
-<!-- planche-4 -->
-<!-- fig 52 | image53.png | Des vers innombrables rongent la coque du vaisseau des survivants de Pejitei -->
-<!-- fig 53 | image54.png | Un raz-de-marée d'Omu aux yeux rouges dont les corps reflètent le rouge des explosions, charge les troupes de Kushana -->
-<!-- fig 54 | image55.png | Le fungus génétiquement modifié par les Dork s’étend pour atteindre les vaisseaux de la flotte. Extrait de Nausicaä manga, 4,131 -->
-<!-- fig 55 | image56.png | Une entité végétale croît exponentiellement pour saisir au vol le cavalier volant. Extrait Arzach (1975) de Moebius -->
-<!-- /planche-4 -->
+{{< figures >}}
+
+![Des vers innombrables rongent la coque du vaisseau des survivants de Pejitei](fig-052.jpg)
+
+![Un raz-de-marée d'Omu aux yeux rouges dont les corps reflètent le rouge des explosions, charge les troupes de Kushana](fig-053.jpg)
+
+![Le fungus génétiquement modifié par les Dork s’étend pour atteindre les vaisseaux de la flotte. Extrait de Nausicaä manga, 4,131](fig-054.jpg)
+
+![Une entité végétale croît exponentiellement pour saisir au vol le cavalier volant. Extrait Arzach (1975) de Moebius](fig-055.jpg)
+
+{{< /figures >}}
 
 Cette puissance collective se manifeste, dans les deux films, avec une force visuelle saisissante à travers l'imagerie du grouillement, de la nuée, de l'essaim. Ces représentations ne sont pas de simples illustrations d'une abondance par la multitude. Elles constituent une véritable rhétorique de la force collective. Toutefois, pour comprendre l'impact viscéral de cette force, il faut observer la physique spécifique de l'animation employée. Dans la représentation du raz-de-marée des Ômus \[Figure 53\], Miyazaki emploie ce que Thomas Lamarre identifie comme une caractéristique de la « machine animétique » : la gestion du poids par le glissement des plans. Contrairement à l'animation des protagonistes humains (Nausicaä, Ashitaka) ou de certaines créatures mentionnées (Teto, Yakkuru), qui repose sur une décomposition articulée du mouvement (légèreté, flexibilité), la masse des Ômus est souvent traitée comme un bloc compact, un cellulo richement détaillé qui glisse inexorablement sur le décor ou vers la caméra. Cette économie de mouvement, loin d'être un défaut, confère aux créatures une inertie visuelle, une lourdeur ontologique[^60]. Les Ômus ne courent pas ; ils déferlent. Ce glissement de strates rigides crée une sensation de friction et de densité matérielle que l'animation complète image par image peinerait à rendre. La technique incarne le concept d’une nature-objet qui pèse de tout son poids sur le cadre de l’histoire. La multitude des vers sur la coque du vaisseau de Pejitei \[Figure 52\] ou la croissance fulgurante du champignon \[Figure 54\] participent de cette même logique : ce n'est plus l'agrégation d'actions individuelles, mais l'irruption d'une force tectonique, où l'agentivité n'est plus localisée dans un sujet, mais étalée sur toute la surface de l'image.
 
-<!-- diptyque -->
-<!-- fig 56 | image57.png | San est presque entièrement recouverte par les vers sanglants d'Okkoto tatari-gami -->
-<!-- fig 57 | image58.png | Les Ômus réunissent leurs tentacules jaunes pour ramener Nausicaä à la vie -->
-<!-- /diptyque -->
+{{< figures >}}
 
-<!-- fig 58 | image59.jpeg | Un plan qui montre l'ampleur du déchaînement des vers tentaculaires du tatari-gami de Nago -->
+![San est presque entièrement recouverte par les vers sanglants d'Okkoto tatari-gami](fig-056.jpg)
+
+![Les Ômus réunissent leurs tentacules jaunes pour ramener Nausicaä à la vie](fig-057.jpg)
+
+{{< /figures >}}
+
+![Un plan qui montre l'ampleur du déchaînement des vers tentaculaires du tatari-gami de Nago](fig-058.jpg)
 
 Cette force est ambivalente. Elle est mortifère, à l’image de la corruption qui consume Okkoto sous la forme de vers dans *Princesse Mononoké* \[Figure 56\], de la seconde peau déchaînée de Nago *tatari-gami* \[Figure 58\]. À l’inverse, elle est aussi génératrice. On pense aux tentacules dorés des Ômus qui ressuscitent Nausicaä \[Figure 57\], à la cérémonie de soin au cours de laquelle le *Shishi-gami* insuffle un nouveau souffle de vie à Ashitaka au milieu de la foule de *kodama*. Cette dualité problématise toute tentative d'attribuer une moralité simple à cette agentivité collective ; elle apparaît plutôt comme une force vitale brute, amorale, dont les effets sont relatifs au contexte et à la perspective. Voilà une nouvelle façon d’arriver à la conclusion que les créatures de Miyazaki ne sont ni bonnes ni mauvaises, qu’elles sont parfaitement réversibles, parcourues de forces changeantes, et évolutives.
 
-<!-- fig 59 | image60.png | Mahito est recouvert de grenouilles et entouré par le chœur de poissons. Photogramme extrait du film Le Garçon et le Héron -->
+![Mahito est recouvert de grenouilles et entouré par le chœur de poissons. Photogramme extrait du film Le Garçon et le Héron](fig-059.jpg)
 
 Plus troublante encore est la manière dont Miyazaki met en scène la fusion, voire l'absorption de l'individu au sein de cette collectivité agissante. Lorsque San est submergée par les entités grouillantes qui animent Okkoto \[Figure 56\], lorsque Mahito, dans *Le Garçon et le Héron*, se retrouve recouvert par une marée de crapauds au seuil d'un autre monde \[Figure 59\], lorsque dans le manga, Nausicaä est littéralement absorbée par un Omu \[Figure 50\], qu’elle fait corps avec ce dernier avant de devenir aux yeux des humains la déesse de la forêt.
 
@@ -379,9 +423,9 @@ Cette vision d'une nature douée d'une agentivité collective, voire d'une forme
 
 ### Cosmopolitiques : vers une diplomatie multinaturaliste
 
-<!-- fig 60 | image61.jpeg | Ashitaka pose son pied à côté de l'empreinte de pas gigantesque de Moro et de celle plus petite de San -->
+![Ashitaka pose son pied à côté de l'empreinte de pas gigantesque de Moro et de celle plus petite de San](fig-060.jpg)
 
-<!-- fig 61 | image62.jpeg | Moro et Ashitaka discutent avant l'assaut final des sangliers -->
+![Moro et Ashitaka discutent avant l'assaut final des sangliers](fig-061.jpg)
 
 Les paragraphes qui suivent reposent sur une hypothèse ontologique forte : chez Miyazaki, la capacité à produire des signes n'est pas une simple convention d'animation, mais le marqueur d’un monde spécifique. Au cinéma, la représentation du langage non-humain pose un défi qui dépasse l'esthétique pour toucher à la philosophie : comment donner voix à une altérité sans la réduire à une simple projection de nos propres catégories ? Pour répondre à cette question, il convient de dépasser le naturalisme occidental (tel que défini par Philippe Descola) qui postule une unicité de la nature et une multiplicité des cultures ; pour adopter la grille de lecture de l'animisme. Dans ce schéma, c'est l'inverse qui prévaut : une unité de l'esprit (tous les êtres ont une âme, une intentionnalité) et une diversité des corps, des natures[^61].
 
@@ -399,24 +443,27 @@ Il évoque la temporalité à part de sa langue qui nécessite de prendre beauco
 
 Pour obtenir un tel niveau de décentrement anthropomorphique chez Miyazaki, il faut chercher ailleurs d’autres sémioses alternatives, au sens de tout processus de production, de transmission et d'interprétation de signes et de significations. Il s’agit de reconnaître et de valoriser des systèmes de signes qui ne reposent pas sur le langage articulé humain, sans pour autant les qualifier d’infra-langages. Cette démarche trouve un écho dans l'appel d'Eduardo Kohn, cité par Zhang, à « forger ce qu'il nomme des pidgins trans-espèces, c'est-à-dire des manières nécessairement imparfaites de communiquer à travers les espèces, au service d'une cosmopolitique multispécifique »[^65]. *Nausicaä de la vallée du vent* est plus exemplaire que *Princesse Mononoké* en la matière. L’altérité de la Fukai et de ses insectes y est poussée à son paroxysme : ils ne possèdent pas de langage humain compréhensible, hormis de rares fulgurances télépathiques perçues par Nausicaä. La communication des Ômus, notamment leur interaction avec le bébé torturé ou l’organisation collective des nuées d’insectes, relèvent de *réseaux de signes matériels* auxquels les humains demeurent largement extérieurs. Nous n’accédons pas au sens de ces échanges, nous ne comprenons pas leurs mécanismes internes. C’est une forme de communication qui se donne dans sa radicale opacité. L’opacité est surtout signifiante (les mots, les sons, les ondes ; les moyens), car les signifiés nous sont parfois accessibles, comme on l’a vu, grâce à des intermédiaires (Nausicaä pour les émotions des Ômus, Moro pour l’émotion de la forêt).
 
-<!-- fig 62 | image63.png | La patte d'un héron accrochée sur le bureau de Miyazaki pendant qu'il dessinait le story board du film Le garçon et le héron (2023). Extrait du documentaire Miyazaki et le Héron (2025) -->
+![La patte d'un héron accrochée sur le bureau de Miyazaki pendant qu'il dessinait le story board du film Le garçon et le héron (2023). Extrait du documentaire Miyazaki et le Héron (2025)](fig-062.jpg)
 
 Dans les deux films, il faut prêter attention aux sémioses non-verbales comme le langage corporel de créatures comme Yakkuru, Kai et Kui, ou Teto, le renard-écureuil. Cela passe par l’observation méticuleuse des mouvements des animaux. Lorsqu’il dessine, Miyazaki accroche souvent des photos d’animaux sur son bureau \[Figure 62\] ; signe qu’il étudie attentivement les formes des animaux réels pour composer son bestiaire. Or, comme les créatures sont inventées, le défi est double : il faut également inventer leur langage corporel fondé sur la pantomime. À titre d’exemple :
 
 > Les jeunes assistants de Miyazaki n'ayant jamais eu de chien, ils ont dû se rendre à la clinique vétérinaire locale pour étudier la mécanique de la gueule d'un chien afin de pouvoir dessiner la scène où Chihiro donne une pilule de guérison au dragon Haku, exactement comme le réalisateur l'avait imaginée (source : DVD de *Spirited Away*, Disney Pictures 2004, Édition Spéciale, Disque 2)[^66].
 
-<!-- diptyque -->
-<!-- fig 63 | image64.jpeg | Teto terrifié, le poil hérissé, adopte une posture agressive à l'égard de Nausicaä -->
-<!-- fig 64 | image65.jpeg | Teto a les oreilles qui tombent et le regard qui retrouve de la rondeur après avoir mordu Nausicaä sans que celle-ci ne réagisse -->
-<!-- /diptyque -->
+{{< figures >}}
+
+![Teto terrifié, le poil hérissé, adopte une posture agressive à l'égard de Nausicaä](fig-063.jpg)
+
+![Teto a les oreilles qui tombent et le regard qui retrouve de la rondeur après avoir mordu Nausicaä sans que celle-ci ne réagisse](fig-064.jpg)
+
+{{< /figures >}}
 
 L’exemple de la première rencontre de Teto avec Nausicaä est exemplaire : la transition de la peur à la confiance se lit dans la posture, le mouvement des oreilles, jusqu’au léchage de la blessure infligée \[Figure 63\]\[Figure 64\]. Ces manifestations corporelles ne sont pas des réflexes dictés par l’instinct ; elles constituent un véritable langage, un échange signifiant. De même, les *kodama* communiquent par des pantomimes et des claquements de tête cacophoniques, tandis que les sangliers qui ne parlent pas (à l’exception du *kami* Okkoto), démontrent une capacité à communiquer entre eux, à s’organiser de manière collective et intentionnelle pour mener une charge contre les humains. Zhang mobilise la typologie des signes de Charles Peirce (index, icône, symbole) pour éclairer cette distinction : si le langage humain, en tant que système symbolique, opère souvent une « coupure avec la matérialité »[^67], les modes de communication non-humains s’ancrent davantage dans l’indexicalité (traces physiques) et l’iconicité (ressemblance)[^68]. Ils tissent des réseaux matériels de signes.
 
-<!-- fig 65 | image66.jpeg | Yakkuru dresse son jabot et esquisse un sourire fier lorsque San témoigne de sa surprise qu'il soit resté auprès de son maître alors qu'elle l’a libéré de son harnachement -->
+![Yakkuru dresse son jabot et esquisse un sourire fier lorsque San témoigne de sa surprise qu'il soit resté auprès de son maître alors qu'elle l’a libéré de son harnachement](fig-065.jpg)
 
 Parfois, le résultat est comique \[Figure 65\]. Les films restent des films d’animation héritiers d’une tradition fondée sur l’expressivité[^69].
 
-<!-- fig 66 | image67.jpeg | Yakkuru et un enfant de Moro communiquent pour éviter un affrontement -->
+![Yakkuru et un enfant de Moro communiquent pour éviter un affrontement](fig-066.jpg)
 
 Parfois, il est hautement symbolique. Analysons l’image de la figure \[Figure 66\]. Un loup du clan de Moro a été retrouvé sous des cadavres de sangliers et les bouviers Tatara sont effrayés. Les deux partis menacent de reprendre le combat. Yakkuru ne bouge pas, et vient au contact du loup. Au premier plan, au centre de l’image, ils se reniflent alors que leurs regards se croisent. « Yakkuru, via non pas le langage mais des formes de sémioses plus incarnées, est capable de communiquer avec succès à travers les barrières des espèces »[^70]. Dans le fond, bien au centre, les humains sont stupéfaits. Belle illustration de la notion de « pidgin trans-espèces »[^71]. L’élan a apaisé le loup et les humains. Or, dans le franchissement de cette barrière linguistique, les acteurs ne sont pas humains. Ces derniers ne sont pas représentés comme étant les plus à-mêmes à circuler à travers les différentes de strates de sémiose, et sont partiellement déchus de leur statut de maîtres du langage.
 
@@ -429,6 +476,8 @@ Le silence est investi d’une profonde signification.
 On pense aux apparitions du *Shishi-gami*, souvent nimbées de silence ou accompagnées seulement de sons naturels ténus. Ce silence n’est pas un vide, mais un plein, un espace où se manifeste une présence dont la nature et les intentions demeurent largement impénétrables, même pour les autres dieux animaux. Selon Zhang, « La représentation par Miyazaki de formes de communication qui opèrent au-delà de l’appréhension humaine génère une atmosphère de respect pour l’inconnu »[^78]. Le *Shishi-gami*, dont les motivations sont obscures même pour les autres *kami* animaux incarne cette altérité radicale. Le respect pour ce qui échappe à la saisie par l’intellect, cette « humilité épistémologique »[^79], pourrait constituer un des fondements de la pensée écologique de l’auteur. Il ne s'agit pas tant de tout comprendre que de reconnaître l'existence et l'agentivité de modes d'être qui nous dépassent. Ces supra-langages, qu'ils soient musicaux, sonores, émotionnels ou silencieux, jouent sur nos limites perceptives et cognitives en suggérant que la communication ne passe pas toujours par la signification articulée, et qu’il faut renoncer au primat de cette dernière pour apprendre à cohabiter d’autres mondes. L’animation, par sa capacité à rendre visible l'invisible et audible l'inaudible, devient alors un médium privilégié pour explorer ces frontières.
 
 On a parlé, dans l’introduction, de reconnaître le rôle actif du non-humain dans la constitution du monde en citant Donna Haraway. Les trois types d’analyses que nous avons mené ont davantage esquissé le fonctionnement que la constitution de mondes imaginaires . Or, on entend argumenter que le bestiaire est ancré dans les univers de l’auteur au-delà de la fonction ou des logiques visuelles.
+
+*Sauf mention contraire, les images tirées des films et des mangas de Hayao Miyazaki sont © Studio Ghibli.*
 
 [^1]: <span class="smallcaps">Zagalia</span>, « Le bestiaire fantastique dans la trilogie japonaise », *art. cit.*, p. 34.
 
