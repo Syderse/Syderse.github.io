@@ -25,6 +25,12 @@ image:
   focal_point: "Smart"
   caption: "Crédit image : Studio Ghibli"
 
+# Une pièce en plusieurs parties : compte pour une pièce dans les listes et
+# les flux (layouts/partials/functions/pieces.html). Pas de flux RSS propre.
+isolat: true
+outputs:
+  - html
+
 # Sous-pages : mise en page de lecture du mémoire (classe .memoire, sommaire h2-h3).
 cascade:
   params:
