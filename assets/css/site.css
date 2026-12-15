@@ -741,11 +741,12 @@ caption {
 
 /* --- Sidenotes Tufte, CSS pur (P09) -----------------------------------------
    Appel numéroté en exposant ; note repliée par défaut, ouverte au clic via une
-   case à cocher cachée (technique :checked, zéro JS). Sur écran étroit la note
-   s'insère en bloc dans le fil de lecture ; sur grand écran (≥ 76rem) elle
-   flotte dans la marge, à droite ou à gauche en alternance. Deux variantes :
-   « note » (sobre) et « comment » (voix de commentaire, libellé petites caps).
-   Différenciation par filet, italique et casse — jamais par un gris. */
+   case à cocher cachée (technique :checked, zéro JS). Sur grand écran (≥ 76rem)
+   elle flotte dans la marge, à droite ou à gauche en alternance ; sur écran
+   étroit elle se glisse sous la ligne de l'appel. Deux variantes : « note »
+   (sobre) et « comment » (voix de commentaire, libellé petites caps), cochée
+   d'office pour être ouverte dans la marge. Différenciation par filet,
+   italique et casse — jamais par un gris. */
 
 /* Le conteneur reste en ligne et n'altère pas le flux du texte. */
 .sidenote-ref {
@@ -785,11 +786,6 @@ caption {
   color: var(--link);
 }
 
-/* Note ouverte : l'appel se souligne franchement (repère visuel de l'état). */
-.sidenote-toggle:checked + .sidenote-call {
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-}
 
 /* Focus clavier visible : la case cachée reçoit le focus, on stylise l'appel. */
 .sidenote-toggle:focus-visible + .sidenote-call {
@@ -802,14 +798,34 @@ caption {
   display: none;
 }
 
-/* État ouvert — défaut (écran étroit) : bloc inséré dans le fil de lecture. */
-.sidenote-toggle:checked ~ .sidenote {
-  display: block;
-  margin: 0.7em 0;
-  padding: 0.5em 0.9em;
-  border-left: 2px solid var(--rule);
-  font-size: 0.92em;
-  line-height: 1.5;
+/* Écran étroit : tout est replié d'office, commentaires compris (leur case
+   cochée pour la marge s'y lit à l'envers : un toucher ouvre). La note ouverte
+   flotte en pleine largeur : elle se place sous la ligne de l'appel et le
+   paragraphe reprend après elle, sans ligne étirée ni ponctuation orpheline. */
+@media (width < 76rem) {
+  .sidenote-toggle:checked ~ .sidenote--note,
+  .sidenote-toggle:not(:checked) ~ .sidenote--comment {
+    display: block;
+    float: left;
+    clear: both;
+    width: 100%;
+    margin: 0.35em 0 0.7em;
+    padding: 0.4em 0 0.4em 0.9em;
+    border-left: 2px solid var(--rule);
+    font-size: 0.92em;
+    line-height: 1.5;
+    text-align: left;
+    hyphens: auto;
+  }
+  .sidenote-toggle:not(:checked) ~ .sidenote--comment {
+    border-left-color: var(--link);
+  }
+  /* Note ouverte : l'appel se souligne franchement (repère de l'état). */
+  .sidenote-toggle:checked + .sidenote-call--note,
+  .sidenote-toggle:not(:checked) + .sidenote-call--comment {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
 }
 
 /* Numéro de note : petit aplat d'encre (jaune pour la note, rose pour le commentaire). */
@@ -827,12 +843,6 @@ caption {
    petites capitales mono, filet et numéro en rouge. */
 .sidenote--comment {
   font-style: italic;
-}
-
-/* Filet rouge pour la voix de commentaire (scopé sous :checked pour primer le
-   filet par défaut, de spécificité supérieure). */
-.sidenote-toggle:checked ~ .sidenote--comment {
-  border-left-color: var(--link);
 }
 
 .sidenote--comment .sidenote-num {
@@ -855,7 +865,13 @@ caption {
    pour ne jamais déborder horizontalement. `clear` empêche tout chevauchement
    entre notes ouvertes successives, sans le moindre JS. */
 @media (min-width: 76rem) {
+  .sidenote-toggle:checked + .sidenote-call {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+
   .sidenote-toggle:checked ~ .sidenote {
+    display: block;
     float: right;
     clear: right;
     width: 12rem;
