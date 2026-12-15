@@ -3,7 +3,7 @@
   fig-NNN.ext, devient une figure numérotée : ![légende](fig-024.jpg)
   -> <figure id="fig-24"> + <img> WebP redimensionné (720 / 1200 px de large,
   srcset), width/height, lazy, alt = légende en texte brut ;
-  <figcaption>Fig. 24 — légende</figcaption>.
+  <figcaption>Fig. 24. légende</figcaption>.
 - Toute autre image garde le rendu Goldmark par défaut (<img>, dans un <p>
   si elle est seule) : rien ne change ailleurs sur le site.
 - sizes : pleine colonne de lecture, ou demi-colonne dans {{< figures >}}
@@ -29,7 +29,7 @@
     {{- $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) -}}
   {{- end -}}
 <img src="{{ $img.RelPermalink }}"{{ if gt (len $set) 1 }} srcset="{{ delimit $set ", " }}" sizes="{{ $sizes }}"{{ end }} width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
-<figcaption>Fig. {{ $n }} — {{ .Text | safeHTML }}</figcaption>
+<figcaption>Fig.&nbsp;{{ $n }}. {{ .Text | safeHTML }}</figcaption>
 </figure>
 {{- else -}}
   {{- if .IsBlock }}<p>{{ end -}}
