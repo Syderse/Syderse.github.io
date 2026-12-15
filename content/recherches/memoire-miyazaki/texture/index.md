@@ -1,6 +1,8 @@
 ---
 title: "II. Le bestiaire comme matière du monde : la notion de texture"
 weight: 30
+build:
+  publishResources: false
 ---
 
 Dans quelle mesure fabriquer un bestiaire et fabriquer un monde imaginaire participent-ils du même geste ? Nous allons explorer l’hypothèse quasi ontologique selon laquelle le bestiaire de Miyazaki est *constitutif de la texture* même des mondes imaginaires qu’il produit.

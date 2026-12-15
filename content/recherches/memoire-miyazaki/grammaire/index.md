@@ -1,6 +1,8 @@
 ---
 title: "I. Une nouvelle grammaire de la créature animée"
 weight: 20
+build:
+  publishResources: false
 ---
 
 ## A. *Nausicaä* et *Mononoké* : bestiaire guerrier, bestiaire violent ?

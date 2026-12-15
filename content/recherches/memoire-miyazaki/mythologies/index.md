@@ -1,6 +1,8 @@
 ---
 title: "III. Réécritures et mythologies : le bestiaire comme acte politique"
 weight: 40
+build:
+  publishResources: false
 ---
 
 > À l'approche du nouveau millénaire, la vérité mythologique a retrouvé une grande partie de sa légitimité. Partout dans le monde, les mythologies anciennes ont été ressuscitées, non pas en tant qu'artefacts, mais en tant que guides pour aider les créateurs de mythes contemporains dans leur effort pour créer de nouveaux mythes, de nouvelles vérités pour le vingt-et-unième siècle. Cela n'est nulle part plus vrai que dans l'industrie japonaise du manga (bande dessinée) et de l'anime (film d'animation)[^1].
