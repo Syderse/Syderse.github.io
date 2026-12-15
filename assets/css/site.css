@@ -2188,6 +2188,35 @@ caption {
   display: none;
 }
 
+/* Figures numérotées (render hook d'image) : des contenus, pas des objets.
+   Ni cadre ni ombre ; légende en petit corps sous l'image. Diptyques et
+   planches ({{< figures >}}) : deux colonnes, empilées sur écran étroit. */
+.figure {
+  margin-block: 1.75rem;
+}
+.figure img {
+  margin-inline: auto;
+}
+.figure figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.figures {
+  display: grid;
+  gap: 1.25rem;
+  margin-block: 1.75rem;
+}
+.figures .figure {
+  margin: 0;
+}
+@media (min-width: 36em) {
+  .figures {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
 /* --- Variantes de section ----------------------------------------------------
    Même base partout ; chaque section ajoute une seule petite touche. */
 
