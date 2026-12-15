@@ -641,10 +641,17 @@ caption {
   margin-bottom: 0;
 }
 
-/* --- Outils transversaux : niveau secondaire sous la nav de contenu ----------
-   Plus petit que les sections, sous un filet discret. Distinction par taille et
-   filet, jamais par un gris délavé. */
+/* --- Épiphénomènes et outils : niveau secondaire sous la nav de contenu ------
+   Sous un filet fin, une seule ligne : à gauche les épiphénomènes en serif
+   italique, chacun précédé d'un petit carré de l'encre de sa section ; à
+   droite les outils en mono. Pas de souligné au repos (il vient au survol),
+   pas de filets verticaux : la hiérarchie passe par la taille et l'italique. */
 .site-tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 2rem;
   margin-top: 0.6rem;
   padding-top: 0.6rem;
   border-top: 1px solid var(--rule);
@@ -653,61 +660,52 @@ caption {
   letter-spacing: 0.03em;
 }
 
-/* Marges et outils : texte à --fg, filet fin, pas de couleur de lien,
-   pour rester sous les sections. */
 .site-tools a,
 .site-tools a:visited {
-  display: inline-block;
   color: var(--fg);
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.15em;
+  text-decoration: none;
 }
 .site-tools a:hover,
 .site-tools a:focus-visible {
+  text-decoration: underline;
   text-decoration-thickness: 2px;
+  text-underline-offset: 0.18em;
 }
 
-.site-tools a + a {
-  margin-left: 0.5rem;
-  padding-left: 0.75rem;
-  border-left: 1px solid var(--rule);
+/* Épiphénomène : serif italique, carré d'encre devant. */
+.site-tools a.epi {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-style: italic;
+  letter-spacing: 0;
+}
+.site-tools a.epi::before {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 0.55em;
+  margin-right: 0.45em;
+  vertical-align: 0.05em;
+  background: var(--sec-ink);
+}
+.site-tools a.epi.is-current {
+  text-decoration: underline;
+  text-decoration-color: var(--sec-ink);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.2em;
 }
 
-.site-tools a.is-current {
-  text-decoration: none;
+/* Deux groupes (épiphénomènes, outils), écartés sur une ligne, l'un sous
+   l'autre quand la place manque. */
+.tools-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 1.4rem;
 }
-
-/* Les outils commencent après un filet plein : on change de registre. */
-.site-tools a.tools-first {
-  margin-left: 1rem;
-  padding-left: 1rem;
-  border-left-width: 2px;
-}
-
-@media (max-width: 32rem) {
-  .site-tools {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.25rem 0;
-  }
-  .site-tools a + a {
-    margin-left: 0;
-    padding-left: 0;
-    border-left: 0;
-  }
-  .site-tools a {
-    margin-right: 0.5rem;
-    padding-right: 0.75rem;
-    border-right: 1px solid var(--rule);
-  }
-  .site-tools a:last-of-type {
-    border-right: 0;
-  }
-  .site-tools a.tools-first {
-    margin-left: 0;
-    padding-left: 0;
-  }
+.site-tools a.is-current:not(.epi) {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
 }
 
 /* --- Fil d'Ariane (single) --------------------------------------------------
@@ -1188,7 +1186,7 @@ caption {
   background: var(--p-miel);
 }
 .site-tools .theme-toggle {
-  margin-left: 0.75rem;
+  margin-left: 0;
 }
 .theme-to-light { display: none; }
 :root[data-theme="dark"] .theme-to-dark  { display: none; }

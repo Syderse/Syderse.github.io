@@ -15,12 +15,16 @@
   {{/* Épiphénomènes et outils transversaux — niveau secondaire, sous un filet
        discret. Les épiphénomènes (veille, liens, forum) d'abord, puis les outils. */}}
   <nav class="site-tools" aria-label="Épiphénomènes et outils">
+    <span class="tools-group">
     {{- range .Site.Menus.marges }}
-      <a href="{{ .URL }}"{{ if hasPrefix $.RelPermalink .URL }} class="is-current" aria-current="{{ if eq $.RelPermalink .URL }}page{{ else }}location{{ end }}"{{ end }}>{{ .Name }}</a>
+      <a href="{{ .URL }}" class="epi sec-{{ trim .URL "/" | urlize }}{{ if hasPrefix $.RelPermalink .URL }} is-current" aria-current="{{ if eq $.RelPermalink .URL }}page{{ else }}location{{ end }}{{ end }}">{{ .Name }}</a>
     {{- end }}
-    <a href="/tags/" class="tools-first{{ if hasPrefix .RelPermalink "/tags/" }} is-current" aria-current="page{{ end }}">thésaurus</a>
+    </span>
+    <span class="tools-group">
+    <a href="/tags/" class="{{ if hasPrefix .RelPermalink "/tags/" }} is-current" aria-current="page{{ end }}">thésaurus</a>
     <a href="/fouiller/" class="tool-loupe{{ if hasPrefix .RelPermalink "/fouiller/" }} is-current" aria-current="page{{ end }}">{{ partial "loupe.html" }}fouiller</a>
     <a href="/solutions-imaginaires/" data-hasard>au hasard</a>
     {{ partial "theme-toggle.html" . }}
+    </span>
   </nav>
 </header>
