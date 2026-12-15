@@ -3,7 +3,8 @@
      le shortcode embed (même chemin miniatures/<id>-640.webp : un seul fichier
      publié, déjà en cache quand on ouvre la pièce). Une image featured.* du
      dossier de la pièce passe avant (pièce audio, ou visuel choisi) : c'est
-     aussi l'image d'aperçu au partage (seo.html). Renvoie false sinon. */}}
+     aussi l'image d'aperçu au partage (seo.html). À défaut, la pochette de la
+     série parente (voir plus bas). Renvoie false sinon. */}}
 {{ $thumb := false }}
 {{ $id := "" }}
 {{ with .Resources.GetMatch "featured.*" }}
@@ -27,5 +28,12 @@
     {{ $thumb = .Resize "640x webp q72" | resources.Copy (printf "miniatures/%s-640.webp" $id) }}
   {{ end }}
 {{ end }}
+{{ end }}
+{{/* Épisode sans image ni vidéo : la pochette de sa série (featured.* du
+     _index parent), même fichier réduit pour toute la série. */}}
+{{ if and (not $thumb) .Parent }}
+  {{ with .Parent.Resources.GetMatch "featured.*" }}
+    {{ $thumb = .Resize "640x webp q72" }}
+  {{ end }}
 {{ end }}
 {{ return $thumb }}
