@@ -273,10 +273,10 @@ dd {
   margin-inline-start: 1.5em;
 }
 
-/* --- Liens : toujours soulignés, jamais délavés -------------------------- */
+/* --- Liens : couleur du texte, toujours soulignés ; violet une fois visités. */
 
 a {
-  color: var(--link);
+  color: var(--fg);
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
@@ -1000,7 +1000,7 @@ caption {
   background: none;
   padding: 0;
   cursor: pointer;
-  color: var(--link);
+  color: var(--fg);
   font-family: inherit;
   font-size: inherit;
   text-decoration: underline;
