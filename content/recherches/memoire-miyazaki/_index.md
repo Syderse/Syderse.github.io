@@ -24,6 +24,11 @@ image:
   filename: featured.png
   focal_point: "Smart"
   caption: "Crédit image : Studio Ghibli"
+
+# Sous-pages : mise en page de lecture du mémoire (classe .memoire, sommaire h2-h3).
+cascade:
+  params:
+    memoire: true
 ---
 
 [↓ télécharger le document (PDF)](mémoire-mathieu-allag-bestiaire-miyazaki_compressed.pdf)

@@ -2217,6 +2217,28 @@ caption {
   }
 }
 
+/* Mémoire (params.memoire) : conventions d'un texte savant.
+   Citations longues en romain, un cran plus petites (l'italique y reste
+   lisible : titres d'œuvres, mots étrangers) ; bibliographie sans puces,
+   en retrait suspendu ; intertitres de troisième rang en italique. */
+.memoire blockquote {
+  font-style: normal;
+  font-size: 0.95em;
+}
+/* Appels de note : l'exposant n'écarte plus les lignes. */
+.memoire sup {
+  line-height: 0;
+}
+.memoire h4 {
+  font-style: italic;
+  font-weight: normal;
+}
+.memoire #bibliographie ~ ul {
+  list-style: none;
+  padding-inline-start: 1.5em;
+  text-indent: -1.5em;
+}
+
 /* --- Variantes de section ----------------------------------------------------
    Même base partout ; chaque section ajoute une seule petite touche. */
 

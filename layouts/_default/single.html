@@ -60,6 +60,9 @@
      Recherches : le sommaire reste ouvert en tête, pas de bouton flottant. */}}
 {{ if $hasToc }}{{ with .TableOfContents }}
   {{ $toc := . | replaceRE `HAHAHUGOSHORTCODE-?\d+s\d+HBHB` "" | safeHTML }}
+  {{/* Mémoire (params.memoire, cascade depuis son _index) : pas de h1 dans le
+       corps, le sommaire part des h2 et s'arrête aux h3. */}}
+  {{ if $.Params.memoire }}{{ $toc = $.Fragments.ToHTML 2 3 false }}{{ end }}
   {{ if $savant }}
     <nav class="article-sommaire" aria-label="Sommaire">
       <p class="fiche-h">sommaire</p>
@@ -76,7 +79,7 @@
 {{ end }}{{ end }}
 
 {{/* --- CONTENU — ne pas toucher à .Content ------------------------------- */}}
-<article class="measure article-prose">
+<article class="measure article-prose{{ if .Params.memoire }} memoire{{ end }}">
   {{ .Content }}
 </article>
 
