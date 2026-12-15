@@ -3,7 +3,7 @@
      Type-heavy, contraste franc, zéro gris, zéro fonte distante. */}}
 {{- $routes := slice
   (dict "href" "/" "label" "accueil")
-  (dict "href" "/solutions-imaginaires/" "label" "solutions imaginaires")
+  (dict "href" "/solutions-imaginaires/" "label" "gestes & opinions")
   (dict "href" "/ondes-pixels/" "label" "ondes & pixels")
   (dict "href" "/recherches/" "label" "recherches")
   (dict "href" "/rhizome-curieux/" "label" "rhizome curieux")
@@ -23,7 +23,7 @@
       {{- range $routes }}
       <li><a href="{{ .href }}">{{ .label }}</a></li>
       {{- end }}
-      <li><a href="/recherche/">chercher</a></li>
+      <li><a href="/fouiller/">fouiller</a></li>
       <li><a href="/solutions-imaginaires/" data-hasard>se perdre quelque part</a></li>
     </ul>
   </nav>

@@ -65,8 +65,9 @@ outputs:
 # NAVIGATION & MENUS
 # ===========================================================================
 menus:
+  # Sections de contenu : un seul registre, numéroté (01, 02, 03).
   main:
-    - name: solutions imaginaires
+    - name: gestes & opinions
       url: /solutions-imaginaires/
       weight: 10
     - name: recherches
@@ -75,15 +76,19 @@ menus:
     - name: ondes & pixels
       url: /ondes-pixels/
       weight: 30
+  # Épiphénomènes (veille, liens, forum) : ce qui se surajoute au contenu,
+  # hors numérotation, rangé avec les outils dans l'en-tête et dans une carte
+  # de l'accueil.
+  marges:
     - name: antenne radio
       url: /antenne-radio/
-      weight: 35
+      weight: 10
     - name: rhizome curieux
       url: /rhizome-curieux/
-      weight: 40
+      weight: 20
     - name: "'patafoin"
       url: /patafoin/
-      weight: 50
+      weight: 30
 
 # ===========================================================================
 # PAGE & CONTENT OPTIONS

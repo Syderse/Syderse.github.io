@@ -7,7 +7,7 @@
        propre flux (antenne-radio/list.rss.xml). */ -}}
 {{- $pages := .RegularPagesRecursive -}}
 {{- if .IsHome -}}
-  {{- $pages = where site.RegularPages "Section" "in" (slice "solutions-imaginaires" "ondes-pixels" "recherches" "rhizome-curieux") -}}
+  {{- $pages = where site.RegularPages "Section" "in" (slice "solutions-imaginaires" "ondes-pixels" "recherches") -}}
 {{- end -}}
 {{- $dated := slice -}}
 {{- range $pages }}{{ if not .PublishDate.IsZero }}{{ $dated = $dated | append . }}{{ end }}{{ end -}}

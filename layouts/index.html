@@ -3,7 +3,7 @@
      Une grille de cartes bordées à ombre dure sur papier quadrillé : sections,
      nouvelles entrées, au hasard, almanach, DOM, thésaurus. Tout est calculé au
      build ; le JS (almanach, DOM) ne fait qu'enrichir. Sans JS, rien ne casse. */}}
-{{ $contentSections := slice "solutions-imaginaires" "ondes-pixels" "recherches" "rhizome-curieux" }}
+{{ $contentSections := slice "solutions-imaginaires" "ondes-pixels" "recherches" }}
 {{ $now := now }}
 <div class="home">
 
@@ -23,8 +23,7 @@
     <div class="home-bar">
       <p id="almanach-line" class="home-dateline" hidden></p>
       <nav class="home-tools" aria-label="Outils">
-        <a href="/manuel/">manuel</a>
-        <a href="/recherche/" class="tool-loupe">{{ partial "loupe.html" }}fouiller</a>
+        <a href="/fouiller/" class="tool-loupe">{{ partial "loupe.html" }}fouiller</a>
         {{ partial "theme-toggle.html" . }}
       </nav>
     </div>
@@ -91,6 +90,23 @@
       <div class="card home-dom">
         {{ partial "dom.html" . }}
       </div>
+
+      {{/* Épiphénomènes : ce qui se surajoute au contenu (veille, liens,
+           forum), chacun dans l'encre de sa section, sans numéro. */}}
+      {{ with site.Menus.marges }}
+      <section class="card home-marges ink-menthe" aria-labelledby="marges-h">
+        <h2 class="card-h" id="marges-h">Épiphénomènes</h2>
+        <ul class="marges-list">
+          {{ range . }}
+            {{ $page := site.GetPage .URL }}
+            <li class="sec-{{ trim .URL "/" | urlize }}">
+              <a href="{{ .URL }}"><span class="hl hl-sec">{{ .Name }}</span></a>
+              {{ with $page }}{{ with .Description }}<span class="marges-desc">{{ . }}</span>{{ end }}{{ end }}
+            </li>
+          {{ end }}
+        </ul>
+      </section>
+      {{ end }}
 
       {{/* Almanach — entrée tirée au hasard (P16). Cachée sans JS. La carte
            n'apparaît qu'une fois l'almanach écrit : tant que data/almanach.yaml

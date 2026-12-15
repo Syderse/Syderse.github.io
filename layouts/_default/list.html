@@ -6,7 +6,8 @@
      pièce la plus récente). Sans sous-dossier (dossier lui-même), simple liste.
      Pièce isolée (isolat) : une page posée directement dans la section, ou un
      ensemble à sous-pages marqué isolat: true (une pièce en plusieurs parties,
-     pas une série). Dans ondes & pixels, les entrées sont des cartes à miniature. */}}
+     pas une série). Un sous-dossier peut porter un rayon (rayon: "carnet",
+     "presse", "jeu"…) affiché en kicker. Dans ondes & pixels, les entrées sont des cartes à miniature. */}}
 {{ $no := partial "functions/section-no.html" . }}
 {{ $cards := eq .Section "ondes-pixels" }}
 {{ $all := where .RegularPagesRecursive "Draft" false }}
@@ -15,7 +16,7 @@
 
   <header class="list-head page-head">
     <p class="page-kicker">
-      {{- if .IsSection }}{{ with .Parent }}{{ if not .IsHome }}<a href="{{ .RelPermalink }}">{{ partial "functions/titre.html" . }}</a> › {{ if $.Params.isolat }}pièce en {{ len $.Pages }} parties{{ else }}dossier{{ end }}{{ else }}section{{ end }}{{ end }}{{ end -}}
+      {{- if .IsSection }}{{ with .Parent }}{{ if not .IsHome }}<a href="{{ .RelPermalink }}">{{ partial "functions/titre.html" . }}</a> › {{ if $.Params.isolat }}pièce en {{ len $.Pages }} parties{{ else }}dossier{{ end }}{{ else }}{{ $.Params.kicker | default "section" }}{{ end }}{{ end }}{{ end -}}
     </p>
     {{ with $no }}<span class="page-no" aria-hidden="true">{{ . }}</span>{{ end }}
     <h1 class="list-title"><span class="hl hl-sec">{{ partial "functions/titre.html" . }}</span></h1>
@@ -40,7 +41,7 @@
     {{ if or (not .IsSection) .Params.isolat }}
       {{ $parts := cond .IsSection .Pages.ByWeight slice }}
       <article class="card isolat{{ if not $parts }} isolat--seul{{ end }}">
-        <p class="isolat-kicker">{{ with $parts }}pièce en {{ len . }} parties{{ else }}pièce isolée{{ end }}</p>
+        <p class="isolat-kicker">{{ with .Params.rayon }}{{ . }} · {{ end }}{{ with $parts }}pièce en {{ len . }} parties{{ else }}pièce isolée{{ end }}</p>
         <h2 class="isolat-title"><a href="{{ .RelPermalink }}">{{ partial "functions/titre.html" . }}</a></h2>
         {{ with .Description }}<p class="isolat-desc">{{ . }}</p>{{ end }}
         {{ with $parts }}
@@ -53,6 +54,7 @@
       </article>
     {{ else }}
     <section class="card dossier">
+      {{ with .Params.rayon }}<p class="isolat-kicker">{{ . }}</p>{{ end }}
       <h2 class="list-group-title">
         <a href="{{ .RelPermalink }}">{{ partial "functions/titre.html" . }}</a>
         <span class="list-group-count">{{ len .RegularPagesRecursive }} pièce{{ if gt (len .RegularPagesRecursive) 1 }}s{{ end }}</span>

@@ -143,6 +143,20 @@
   status = 301
   force = true
 
+# Page de fouille (Pagefind) : /recherche/ devient /fouiller/, pour ne plus
+# la confondre avec la section /recherches/.
+[[redirects]]
+  from = "/recherche/*"
+  to = "/fouiller/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/recherche"
+  to = "/fouiller/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/categories/*"
   to = "/tags/:splat"

@@ -8,15 +8,18 @@
   <nav class="site-nav" aria-label="Sections du site">
     {{- range .Site.Menus.main }}
       {{- $current := or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) (eq .URL (printf "/%s/" $.Section)) }}
-      <a href="{{ .URL }}"{{ if $current }} class="is-current" aria-current="{{ if $.IsMenuCurrent "main" . }}page{{ else }}location{{ end }}"{{ end }}><span>{{ .Name }}</span></a>
+      <a href="{{ .URL }}" class="sec-{{ trim .URL "/" | urlize }}{{ if $current }} is-current" aria-current="{{ if $.IsMenuCurrent "main" . }}page{{ else }}location{{ end }}{{ end }}"><span>{{ .Name }}</span></a>
     {{- end }}
   </nav>
 
-  {{/* Outils transversaux — niveau secondaire, sous un filet discret. */}}
-  <nav class="site-tools" aria-label="Outils">
-    <a href="/manuel/"{{ if hasPrefix .RelPermalink "/manuel/" }} class="is-current" aria-current="page"{{ end }}>manuel</a>
-    <a href="/tags/"{{ if hasPrefix .RelPermalink "/tags/" }} class="is-current" aria-current="page"{{ end }}>thésaurus</a>
-    <a href="/recherche/" class="tool-loupe{{ if hasPrefix .RelPermalink "/recherche/" }} is-current" aria-current="page{{ end }}">{{ partial "loupe.html" }}fouiller</a>
+  {{/* Épiphénomènes et outils transversaux — niveau secondaire, sous un filet
+       discret. Les épiphénomènes (veille, liens, forum) d'abord, puis les outils. */}}
+  <nav class="site-tools" aria-label="Épiphénomènes et outils">
+    {{- range .Site.Menus.marges }}
+      <a href="{{ .URL }}"{{ if hasPrefix $.RelPermalink .URL }} class="is-current" aria-current="{{ if eq $.RelPermalink .URL }}page{{ else }}location{{ end }}"{{ end }}>{{ .Name }}</a>
+    {{- end }}
+    <a href="/tags/" class="tools-first{{ if hasPrefix .RelPermalink "/tags/" }} is-current" aria-current="page{{ end }}">thésaurus</a>
+    <a href="/fouiller/" class="tool-loupe{{ if hasPrefix .RelPermalink "/fouiller/" }} is-current" aria-current="page{{ end }}">{{ partial "loupe.html" }}fouiller</a>
     <a href="/solutions-imaginaires/" data-hasard>au hasard</a>
     {{ partial "theme-toggle.html" . }}
   </nav>
