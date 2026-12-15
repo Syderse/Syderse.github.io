@@ -240,6 +240,33 @@
   })();
 `) -}}
 
+{{- /* compteur de visites GoatCounter (baseof), sans count.js ni cookie :
+       une requête d'image vers /count (doc : goatcounter.com/help/pixel).
+       Ne compte que sur le domaine de production (ni localhost, ni aperçus
+       Netlify), attend qu'une page préchargée soit vraiment affichée, et
+       signale les navigateurs pilotés (b=153, filtrés par GoatCounter). */ -}}
+{{- with site.Params.goatcounter -}}
+{{- $src = merge $src (dict "goatcounter" (printf `
+  (function () {
+    if (location.hostname !== %q) return;
+    function count() {
+      var e = encodeURIComponent;
+      new Image().src = 'https://%s.goatcounter.com/count?p=' + e(location.pathname) +
+        '&t=' + e(document.title) + '&r=' + e(document.referrer) +
+        '&s=' + [screen.width, screen.height, window.devicePixelRatio || 1].join(',') +
+        (navigator.webdriver ? '&b=153' : '') + '&rnd=' + Math.random().toString(36).slice(2);
+    }
+    if (document.visibilityState === 'prerender') {
+      document.addEventListener('visibilitychange', function f() {
+        if (document.visibilityState === 'prerender') return;
+        document.removeEventListener('visibilitychange', f);
+        count();
+      });
+    } else count();
+  })();
+` (urls.Parse site.BaseURL).Hostname .)) -}}
+{{- end -}}
+
 {{- /* configuration publique du forum (patafoin) */ -}}
 {{- $src = merge $src (dict "supabase" (printf "window.SUPABASE_CONFIG = %s;" (jsonify (dict "url" $sbURL "key" $sbKey)))) -}}
 {{- $out := dict -}}

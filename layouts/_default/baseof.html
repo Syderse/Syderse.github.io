@@ -27,5 +27,12 @@
 
   {{ block "scripts" . }}{{ end }}
 
+  {{/* Compteur de visites, seulement au build de production et si le code
+       GoatCounter est renseigné (params.goatcounter). Sans cookie : pas de
+       bandeau de consentement. */}}
+  {{- if and hugo.IsProduction site.Params.goatcounter }}
+  {{ partial "functions/inline-script.html" "goatcounter" }}
+  {{- end }}
+
 </body>
 </html>
