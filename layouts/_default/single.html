@@ -60,27 +60,21 @@
   </aside>
 {{ end }}
 
-{{/* --- PLAN : fallback <details> (no-JS) + bouton flottant (JS) -----------
-     Recherches : le sommaire reste ouvert en tête, pas de bouton flottant. */}}
-{{ if $hasToc }}{{ with .TableOfContents }}
-  {{ $toc := . | replaceRE `HAHAHUGOSHORTCODE-?\d+s\d+HBHB` "" | safeHTML }}
-  {{/* Mémoire (params.memoire, cascade depuis son _index) : pas de h1 dans le
-       corps, le sommaire part des h2 et s'arrête aux h3. */}}
-  {{ if $.Params.memoire }}{{ $toc = $.Fragments.ToHTML 2 3 false }}{{ end }}
-  {{ if $savant }}
-    <nav class="article-sommaire" aria-label="Sommaire">
-      <p class="fiche-h">sommaire</p>
-      {{ $toc }}
-    </nav>
-  {{ else }}
-  <details class="article-toc">
-    <summary>plan</summary>
-    <nav aria-label="Table des matières">{{ $toc }}</nav>
-  </details>
-  <button class="toc-btn" id="toc-btn" hidden
-          aria-label="Ouvrir le plan" aria-expanded="false">plan</button>
-  {{ end }}
-{{ end }}{{ end }}
+{{/* --- SOMMAIRE : ouvert en tête, sur deux rangs à partir du plus haut
+     intertitre présent (h1 dans les carnets, h2 ailleurs : pas de rang vide).
+     Le lien flottant « plan ↑ » y ramène, sans JS ; le retour du navigateur
+     ramène au passage quitté. */}}
+{{ if $hasToc }}
+  {{ $min := 6 }}
+  {{ range .Fragments.HeadingsMap }}{{ if lt .Level $min }}{{ $min = .Level }}{{ end }}{{ end }}
+  {{ $toc := .Fragments.ToHTML $min (add $min 1) false | replaceRE `HAHAHUGOSHORTCODE-?\d+s\d+HBHB` "" | safeHTML }}
+  {{/* ToHTML rend son propre <nav> : le cadre n'en ajoute pas un second. */}}
+  <div class="article-sommaire" id="sommaire">
+    <p class="fiche-h">sommaire</p>
+    {{ $toc }}
+  </div>
+  <a class="toc-btn" href="#sommaire">plan ↑</a>
+{{ end }}
 
 {{/* --- CONTENU — ne pas toucher à .Content ------------------------------- */}}
 <article class="measure article-prose{{ if .Params.memoire }} memoire{{ end }}">
@@ -100,8 +94,3 @@
 {{ end }}
 
 {{ end }}
-
-{{/* --- JS bouton plan flottant (uniquement si TOC existe) ------------------ */}}
-{{ define "scripts" }}{{ if and (ne .Params.toc false) (strings.Contains .TableOfContents "<li") (ne .Section "recherches") }}
-{{ partial "functions/inline-script.html" "toc" }}
-{{ end }}{{ end }}

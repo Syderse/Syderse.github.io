@@ -902,29 +902,29 @@ caption {
   }
 }
 
-/* --- Bouton flottant « plan » + panneau TOC ----------------------------------
-   JS révèle le bouton (hidden → visible) et crée le panneau dynamiquement.
-   Sans JS : le <details> statique en haut de l'article reste la seule entrée.
-   Placement bas-gauche pour éviter la barre de défilement et les sidenotes
-   droites (les plus fréquentes). Sidenotes gauches ouvertes : chevauchement
-   rare, bref, non bloquant — les deux éléments restent utilisables. */
+/* --- Lien flottant « plan ↑ » ----------------------------------------------
+   Ramène au sommaire ouvert en tête d'article (#sommaire), sans JS ni panneau.
+   Bas-gauche, à l'écart de la barre de défilement et des sidenotes droites. */
 
 .toc-btn {
   position: fixed;
-  bottom: 1.5rem;
-  left: 1.5rem;
+  bottom: 1.25rem;
+  left: 1.25rem;
   z-index: 20;
-  font-family: var(--serif);
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-variant: small-caps;
   letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 0.5rem 0.9rem;
   background: var(--bg);
   color: var(--fg);
+  text-decoration: none;
   border: 2px solid var(--rule);
   box-shadow: 4px 4px 0 var(--p-ciel);
-  padding: 0.55rem 1.1rem;
-  cursor: pointer;
-  line-height: 1;
+}
+
+.toc-btn:visited {
+  color: var(--fg);
 }
 
 .toc-btn:hover,
@@ -932,41 +932,6 @@ caption {
   background: var(--fg);
   color: var(--bg);
   outline: none;
-}
-
-.toc-float-panel {
-  position: fixed;
-  bottom: 4rem;
-  left: 1.5rem;
-  z-index: 20;
-  max-width: min(18rem, calc(42vw - 2rem));
-  max-height: calc(80vh - 4rem);
-  overflow-y: auto;
-  background: var(--bg);
-  border: 2px solid var(--rule);
-  box-shadow: 4px 4px 0 var(--p-ciel);
-  padding: 0.75rem 1rem;
-  font-size: 0.875rem;
-  line-height: 1.5;
-}
-
-.toc-float-panel nav ol,
-.toc-float-panel nav ul {
-  margin: 0;
-  padding-left: 1.2em;
-}
-
-.toc-float-panel nav li {
-  margin: 0.2em 0;
-}
-
-.toc-float-panel nav a {
-  color: var(--fg);
-  text-decoration: underline;
-}
-
-.toc-float-panel nav a:hover {
-  color: var(--link);
 }
 
 /* --- Corps de l'article : paragraphes justifiés avec césures ------------------ */
@@ -2102,23 +2067,9 @@ caption {
 .wide > .article-header,
 .wide > .fiche,
 .wide > .article-sommaire,
-.wide > .article-toc,
 .wide > .article-footer {
   max-width: calc(var(--measure) - 2rem);
   margin-inline: auto;
-}
-
-/* Plan sans JS : un cadre franc replié. */
-.article-toc {
-  margin-bottom: 2rem;
-  padding: 0.4rem 0.8rem;
-  border: 1.5px solid var(--rule);
-  font-size: 0.9rem;
-}
-.article-toc summary {
-  font-family: var(--mono);
-  font-size: 0.78rem;
-  cursor: pointer;
 }
 
 /* Titres dans la prose : lourds, sans encre, pour ne pas crier. */
@@ -2354,7 +2305,9 @@ sup[id^="fnref"] {
   margin: 0;
 }
 
+/* Sommaire ouvert en tête d'article (toutes sections), cible du lien « plan ↑ ». */
 .article-sommaire {
+  scroll-margin-top: 1rem;
   margin: 0 0 2.25rem;
   padding: 0.8rem 1rem;
   border: 2px solid var(--rule);
