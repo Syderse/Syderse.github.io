@@ -19,7 +19,10 @@
      et sauf toc: false dans le front matter (pages courtes). */}}
 {{ $hasToc := and (ne .Params.toc false) (strings.Contains .TableOfContents "<li") }}
 {{/* Poids lisible de la pièce jointe PDF, s'il y en a une. */}}
-{{ $pdf := .Resources.GetMatch "*.pdf" }}
+{{/* Partie d'un mémoire (params.memoire) : la notice et le PDF sont ceux du
+     mémoire entier, porté par la page parente. */}}
+{{ $n := cond (and .Params.memoire (not .IsSection)) .Parent . }}
+{{ $pdf := $n.Resources.GetMatch "*.pdf" }}
 {{ $pdfSize := "" }}
 {{ with $pdf }}
   {{ $ko := div (len .Content) 1024 }}
@@ -47,10 +50,11 @@
   <aside class="fiche card" aria-label="Notice">
     <p class="fiche-h">notice</p>
     <dl class="fiche-dl">
-      {{ with .Params.authors }}<dt>auteur</dt><dd>{{ delimit . ", " " et " }}</dd>{{ end }}
-      {{ with .Date }}{{ if not .IsZero }}<dt>réalisé</dt><dd><time datetime="{{ .Format "2006-01-02" }}">{{ time.Format ":date_long" . }}</time></dd>{{ end }}{{ end }}
-      {{ if and (not .PublishDate.IsZero) (ne (.PublishDate.Format "2006-01-02") (.Date.Format "2006-01-02")) }}<dt>en ligne</dt><dd><time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ time.Format ":date_long" .PublishDate }}</time></dd>{{ end }}
-      {{ with .Params.tags }}<dt>mots-clés</dt><dd>{{ partial "tag-labels.html" (dict "tags" . "class" "fiche-tags") }}</dd>{{ end }}
+      {{ if ne $n $ }}{{ $parts := $n.RegularPages.ByWeight }}{{ range $i, $p := $parts }}{{ if eq $p $ }}<dt>partie</dt><dd>{{ add $i 1 }} sur {{ len $parts }} de <a href="{{ $n.RelPermalink }}">{{ partial "functions/titre.html" $n }}</a></dd>{{ end }}{{ end }}{{ end }}
+      {{ with $n.Params.authors }}<dt>auteur</dt><dd>{{ delimit . ", " " et " }}</dd>{{ end }}
+      {{ with $n.Date }}{{ if not .IsZero }}<dt>réalisé</dt><dd><time datetime="{{ .Format "2006-01-02" }}">{{ time.Format ":date_long" . }}</time></dd>{{ end }}{{ end }}
+      {{ if and (not $n.PublishDate.IsZero) (ne ($n.PublishDate.Format "2006-01-02") ($n.Date.Format "2006-01-02")) }}<dt>en ligne</dt><dd><time datetime="{{ $n.PublishDate.Format "2006-01-02" }}">{{ time.Format ":date_long" $n.PublishDate }}</time></dd>{{ end }}
+      {{ with $n.Params.tags }}<dt>mots-clés</dt><dd>{{ partial "tag-labels.html" (dict "tags" . "class" "fiche-tags") }}</dd>{{ end }}
       {{ with $pdf }}<dt>document</dt><dd><a href="{{ .RelPermalink }}" target="_blank" rel="noopener">PDF</a>, {{ replace $pdfSize " " "&nbsp;" | safeHTML }}</dd>{{ end }}
     </dl>
   </aside>

@@ -28,7 +28,30 @@
     {{ end }}
   </header>
 
-  {{ if not .Sections }}
+  {{ if and (not .Sections) .Params.sommaire }}
+    {{/* Sommaire détaillé (sommaire: true, le mémoire Miyazaki) : chaque
+         partie et ses intertitres de premier rang, liés à leur ancre. */}}
+    <nav class="sommaire" aria-label="Sommaire">
+      <ol class="sommaire-parties">
+      {{ range .RegularPages.ByWeight }}
+        {{ $p := . }}
+        {{ $h2 := slice }}
+        {{ range .Fragments.Headings }}
+          {{ if eq .Level 2 }}{{ $h2 = $h2 | append . }}{{ end }}
+          {{ range .Headings }}{{ if eq .Level 2 }}{{ $h2 = $h2 | append . }}{{ end }}{{ end }}
+        {{ end }}
+        <li>
+          <a class="sommaire-partie" href="{{ .RelPermalink }}">{{ .Title }}</a>
+          {{ with $h2 }}
+          <ul>
+            {{ range . }}<li><a href="{{ $p.RelPermalink }}#{{ .ID }}">{{ .Title | safeHTML }}</a></li>{{ end }}
+          </ul>
+          {{ end }}
+        </li>
+      {{ end }}
+      </ol>
+    </nav>
+  {{ else if not .Sections }}
     {{ with .RegularPages }}{{ partial "list-entries.html" .ByWeight }}{{ end }}
   {{ else if not $cards }}
   {{/* Planche d'objets : chaque dossier en objet (cadre, ombre pleine de la

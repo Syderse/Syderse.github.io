@@ -2233,6 +2233,25 @@ caption {
   font-style: italic;
   font-weight: normal;
 }
+/* Sommaire détaillé d'une pièce en plusieurs parties (list.html,
+   sommaire: true) : parties en corps plus grand, intertitres dessous. */
+.sommaire {
+  max-width: var(--measure);
+  margin-inline: auto;
+}
+.sommaire-parties {
+  list-style: none; /* les titres portent déjà leur numéro (I, II, III) */
+  padding-inline-start: 0;
+}
+.sommaire-parties > li + li {
+  margin-top: 1rem;
+}
+.sommaire-partie {
+  font-size: 1.15em;
+}
+.sommaire ul {
+  margin-top: 0.35rem;
+}
 .memoire #bibliographie ~ ul {
   list-style: none;
   padding-inline-start: 1.5em;

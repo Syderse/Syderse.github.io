@@ -2,16 +2,19 @@
      Méta sobre, partage presse-papier, CTA Patafoin, articles liés, prev/next.
      Tout en liens texte ; aucune fonte distante, aucun gris. */}}
 <footer class="article-footer">
+  {{/* Partie d'un mémoire (params.memoire) : auteur et date du mémoire entier,
+       pas d'« à lire aussi », navigation dans l'ordre des parties. */}}
+  {{ $n := cond .Params.memoire .Parent . }}
 
   {{/* --- Méta : date, caractères, version Git — mono discret ------------- */}}
   <dl class="article-footer-meta">
-    {{ if not .Params.authors }}
+    {{ if not $n.Params.authors }}
     <dt>auteur</dt>
     <dd>presque-quelque-chose</dd>
     {{ end }}
 
     <dt>publié</dt>
-    <dd><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time></dd>
+    <dd><time datetime="{{ $n.Date.Format "2006-01-02" }}">{{ $n.Date.Format "2006-01-02" }}</time></dd>
 
     <dt>caractères</dt>
     <dd>{{ len .RawContent }}</dd>
@@ -43,7 +46,7 @@
     {{ $related = $sameSection | first 3 }}
   {{ end }}
 
-  {{ if gt (len $related) 0 }}
+  {{ if and (gt (len $related) 0) (not .Params.memoire) }}
   <section class="related">
     <h2 class="article-footer-head kicker">à lire aussi</h2>
     <ul class="related-list">
@@ -55,15 +58,25 @@
   {{ end }}
 
   {{/* --- Prev / next : deux liens texte ---------------------------------- */}}
-  <nav class="prevnext" aria-label="Navigation entre articles">
-    {{ with .PrevInSection }}
+  {{ $prev := .PrevInSection }}{{ $next := .NextInSection }}
+  {{ $kp := "précédent" }}{{ $kn := "suivant" }}
+  {{ if .Params.memoire }}
+    {{ $prev = false }}{{ $next = false }}{{ $kp = "partie précédente" }}{{ $kn = "partie suivante" }}
+    {{ $parts := .Parent.RegularPages.ByWeight }}
+    {{ range $i, $p := $parts }}{{ if eq $p $ }}
+      {{ if gt $i 0 }}{{ $prev = index $parts (sub $i 1) }}{{ end }}
+      {{ if lt (add $i 1) (len $parts) }}{{ $next = index $parts (add $i 1) }}{{ end }}
+    {{ end }}{{ end }}
+  {{ end }}
+  <nav class="prevnext" aria-label="{{ if .Params.memoire }}Parties du mémoire{{ else }}Navigation entre articles{{ end }}">
+    {{ with $prev }}
     <a class="card prevnext-prev" href="{{ .RelPermalink }}">
-      <span class="kicker">précédent</span>{{ .Title }}
+      <span class="kicker">{{ $kp }}</span>{{ .Title }}
     </a>
     {{ end }}
-    {{ with .NextInSection }}
+    {{ with $next }}
     <a class="card prevnext-next" href="{{ .RelPermalink }}">
-      <span class="kicker">suivant</span>{{ .Title }}
+      <span class="kicker">{{ $kn }}</span>{{ .Title }}
     </a>
     {{ end }}
   </nav>
