@@ -10,7 +10,7 @@
      "presse", "jeu"…) affiché en kicker. Dans ondes & pixels, les entrées sont des cartes à miniature. */}}
 {{ $no := partial "functions/section-no.html" . }}
 {{ $cards := eq .Section "ondes-pixels" }}
-{{ $all := where .RegularPagesRecursive "Draft" false }}
+{{ $all := partial "functions/pieces.html" (where .RegularPagesRecursive "Draft" false) }}
 {{ $dossiers := where .Sections "Params.isolat" "!=" true }}
 <div class="list{{ if .Sections }} list--dossiers{{ end }}">
 

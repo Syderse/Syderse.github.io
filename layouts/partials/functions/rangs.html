@@ -11,7 +11,10 @@
   {{ else }}
     {{ $last := .Date }}
     {{ if .IsSection }}
+      {{/* Pièce en plusieurs parties datée par son _index (le mémoire) : sa date. */}}
+      {{ if not (and .Params.isolat (not .Date.IsZero)) }}
       {{ with (where .RegularPagesRecursive "Draft" false).ByDate.Reverse }}{{ $last = (index . 0).Date }}{{ end }}
+      {{ end }}
     {{ end }}
     {{ $datees = $datees | append (dict "p" . "k" ($last.Format "2006-01-02")) }}
   {{ end }}

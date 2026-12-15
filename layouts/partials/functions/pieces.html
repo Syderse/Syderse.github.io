@@ -1,0 +1,17 @@
+{{/* Pièces d'une collection de pages : une page posée dans un ensemble marqué
+     isolat: true (une pièce en plusieurs parties, ex. le mémoire Miyazaki)
+     est remplacée par l'ensemble lui-même, compté une seule fois. Sert aux
+     listes qui comptent ou montrent des pièces : compte de l'accueil,
+     « Nouvelles entrées », flux RSS, article au hasard, compte de section.
+     Reçoit une collection de pages ; renvoie une collection de pages. */}}
+{{ $out := slice }}
+{{ $vus := dict }}
+{{ range . }}
+  {{ $p := . }}
+  {{ with .Parent }}{{ if .Params.isolat }}{{ $p = . }}{{ end }}{{ end }}
+  {{ if not (index $vus $p.Path) }}
+    {{ $vus = merge $vus (dict $p.Path true) }}
+    {{ $out = $out | append $p }}
+  {{ end }}
+{{ end }}
+{{ return $out }}
